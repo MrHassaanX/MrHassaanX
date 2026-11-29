@@ -129,9 +129,9 @@ def terminal_logo(cx, cy, h, a):
 
 def terminal(st):
     X0, IX = 40, 310
-    prompt = lambda y, a, cmd: (mono(X0, y, "hassaan@github", TEAL, a, 700) + mono(X0 + 14 * CW, y, ":~", BLUE, a)
-                                + mono(X0 + 16 * CW, y, "$", GREEN, a) + typed(X0 + 18 * CW, y, cmd, a + 0.3))
-    o = [prompt(88, 0.4, "whoami"), mono(X0, 114, NAME, TEXT, 1.9, 700), prompt(152, 2.6, "neofetch")]
+    prompt = lambda y, a, cmd: (mono(X0, y, "mr.stax@github", TEAL, a, 700) + mono(X0 + 14 * CW, y, ":- ~", BLUE, a)
+                                + mono(X0 + 18 * CW, y, "$", GREEN, a) + typed(X0 + 20 * CW, y, cmd, a + 0.3))
+    o = [prompt(88, 0.4, "whoami"), mono(X0, 114, NAME + " (Mr.Stax)", TEXT, 1.9, 700), prompt(152, 2.6, "neofetch")]
 
     N0 = 4.0
     o.append(mono(IX, 190, "MrHassaanX", "url(#g)", N0, 700) + mono(IX + 10 * CW, 190, "@github.com", MUTED, N0))
@@ -149,9 +149,9 @@ def terminal(st):
 
     o.append(prompt(412, 7.4, "uptime"))
     o.append(mono(X0, 438, st["uptime"], TEXT, 8.6, 700))
-    o.append(mono(X0, 476, "hassaan@github", TEAL, 9.4, 700) + mono(X0 + 14 * CW, 476, ":~", BLUE, 9.4)
-             + mono(X0 + 16 * CW, 476, "$", GREEN, 9.4))
-    o.append(f'<g opacity="0">{show(9.4)}<rect x="{X0 + 18 * CW}" y="462" width="{CW}" height="18" rx="1.5" fill="{TEAL}">'
+    o.append(mono(X0, 476, "mr.stax@github", TEAL, 9.4, 700) + mono(X0 + 14 * CW, 476, ":- ~", BLUE, 9.4)
+             + mono(X0 + 18 * CW, 476, "$", GREEN, 9.4))
+    o.append(f'<g opacity="0">{show(9.4)}<rect x="{X0 + 20 * CW}" y="462" width="{CW}" height="18" rx="1.5" fill="{TEAL}">'
              f'<animate attributeName="opacity" calcMode="discrete" dur="1.1s" repeatCount="indefinite" keyTimes="0;.55" values="1;0"/></rect></g>')
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Terminal: whoami, neofetch and uptime for {USER}">
@@ -165,7 +165,7 @@ def terminal(st):
 <rect x=".75" y=".75" width="958.5" height="518.5" rx="16" fill="url(#amb)"/>
 <path d="M1 44.5H959" stroke="{LINE}"/>
 <circle cx="28" cy="22" r="6" fill="#FF5F57"/><circle cx="48" cy="22" r="6" fill="#FEBC2E"/><circle cx="68" cy="22" r="6" fill="#28C840"/>
-<text x="480" y="27" text-anchor="middle" font-family="{SANS}" font-size="13" fill="{MUTED}">hassaan - zsh</text>
+<text x="480" y="27" text-anchor="middle" font-family="{SANS}" font-size="13" fill="{MUTED}">stax - zsh</text>
 {"".join(o)}
 </svg>'''
 
