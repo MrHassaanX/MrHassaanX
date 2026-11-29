@@ -114,13 +114,13 @@ A collection of configurations and resources for quickly setting up a basic Mine
 
 ## 🤝 Let's Connect
 
-<a href="https://nothassan.com"><img src="https://img.shields.io/badge/Portfolio-0C141A?style=for-the-badge&logo=googlechrome&logoColor=2FBF71" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://img.shields.io/badge/LinkedIn-0C141A?style=for-the-badge&logo=linkedin&logoColor=2AA5E0" alt="LinkedIn"></a>
-<a href="https://instagram.com/_ha.zzy__"><img src="https://img.shields.io/badge/Instagram-0C141A?style=for-the-badge&logo=instagram&logoColor=19C9B5" alt="Instagram"></a>
-<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w"><img src="https://img.shields.io/badge/YouTube-0C141A?style=for-the-badge&logo=youtube&logoColor=2FBF71" alt="YouTube"></a>
-<a href="mailto:asushassaan016@gmail.com"><img src="https://img.shields.io/badge/Email-0C141A?style=for-the-badge&logo=gmail&logoColor=2AA5E0" alt="Email"></a>
-<a href="https://buymeacoffee.com/mrstax"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-0C141A?style=for-the-badge&logo=buymeacoffee&logoColor=19C9B5" alt="Buy Me a Coffee"></a>
-<a href="https://discord.dog/761530359849812010"><img src="https://img.shields.io/badge/Discord-mr.stax-0C141A?style=for-the-badge&logo=discord&logoColor=2FBF71" alt="Discord"></a>
+<a href="https://nothassan.com"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://instagram.com/_ha.zzy__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="mailto:asushassaan016@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://buymeacoffee.com/mrstax"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+<a href="https://discord.dog/761530359849812010"><img src="https://img.shields.io/badge/Discord-mr.stax-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 
 <br><br>
 
