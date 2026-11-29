@@ -116,7 +116,7 @@ A collection of configurations and resources for quickly setting up a basic Mine
 
 <a href="https://nothassan.com" target="_blank"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="32" height="32" alt="Portfolio"></a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax" target="_blank"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mrstax" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="32" height="32" alt="LinkedIn"></a>
 &nbsp;&nbsp;
 <a href="https://instagram.com/_ha.zzy__" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>
 &nbsp;&nbsp;
