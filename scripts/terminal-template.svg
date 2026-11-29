@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Terminal: whoami, neofetch and uptime for MrHassaanX">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2AA5E0"/>
+      <stop offset=".5" stop-color="#19C9B5"/>
+      <stop offset="1" stop-color="#2FBF71"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2AA5E0" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#1E2B33"/>
+      <stop offset="1" stop-color="#2FBF71" stop-opacity=".7"/>
+    </linearGradient>
+    <radialGradient id="lg">
+      <stop offset="0" stop-color="#19C9B5" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#19C9B5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amb" cx=".88" cy=".1" r=".7">
+      <stop offset="0" stop-color="#19C9B5" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#19C9B5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".75" y=".75" width="958.5" height="518.5" rx="16" fill="#0C141A" stroke="url(#bd)" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="958.5" height="518.5" rx="16" fill="url(#amb)"/>
+  <path d="M1 44.5H959" stroke="#1E2B33"/>
+  <circle cx="28" cy="22" r="6" fill="#FF5F57"/>
+  <circle cx="48" cy="22" r="6" fill="#FEBC2E"/>
+  <circle cx="68" cy="22" r="6" fill="#28C840"/>
+  <text x="480" y="27" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#7E94A0">stax - zsh</text>
+  <text x="40" y="88" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="99" lengthAdjust="spacing" opacity="1">stax@github<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.0205;0.9641" values="0;1;0"/></text>
+  <text x="139" y="88" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2AA5E0" textLength="18" lengthAdjust="spacing" opacity="1">:~<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.0205;0.9641" values="0;1;0"/></text>
+  <text x="157" y="88" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2FBF71" textLength="9" lengthAdjust="spacing" opacity="1">$<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.0205;0.9641" values="0;1;0"/></text>
+  <clipPath id="c1">
+    <rect x="175" y="71" width="58" height="24">
+      <animate attributeName="width" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.0405;0.0451;0.0497;0.0544;0.0590;0.0636;0.9641" values="0;9;18;27;36;45;58;0"/>
+    </rect>
+  </clipPath>
+  <text x="175" y="88" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#E8F1F2" textLength="54" lengthAdjust="spacing" clip-path="url(#c1)">whoami</text>
+  <text x="40" y="114" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#E8F1F2" textLength="234" lengthAdjust="spacing" opacity="1">Mohammed Hassaan (Mr.Stax)<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.0974;0.9641" values="0;1;0"/></text>
+  <text x="40" y="152" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="99" lengthAdjust="spacing" opacity="1">stax@github<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.9641" values="0;1;0"/></text>
+  <text x="139" y="152" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2AA5E0" textLength="18" lengthAdjust="spacing" opacity="1">:~<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.9641" values="0;1;0"/></text>
+  <text x="157" y="152" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2FBF71" textLength="9" lengthAdjust="spacing" opacity="1">$<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.9641" values="0;1;0"/></text>
+  <clipPath id="c2">
+    <rect x="175" y="135" width="76" height="24">
+      <animate attributeName="width" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.1533;0.1579;0.1626;0.1672;0.1718;0.1764;0.1810;0.1856;0.9641" values="0;9;18;27;36;45;54;63;76;0"/>
+    </rect>
+  </clipPath>
+  <text x="175" y="152" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#E8F1F2" textLength="72" lengthAdjust="spacing" clip-path="url(#c2)">neofetch</text>
+  <text x="310" y="190" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="url(#g)" textLength="90" lengthAdjust="spacing" opacity="1">MrHassaanX<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2051;0.9641" values="0;1;0"/></text>
+  <text x="310" y="212" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#1E2B33" textLength="234" lengthAdjust="spacing" opacity="1">--------------------------<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2154;0.9641" values="0;1;0"/></text>
+  <text x="310" y="234" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="27" lengthAdjust="spacing" opacity="1">OS:<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2256;0.9641" values="0;1;0"/></text>
+  <text x="409" y="234" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#E8F1F2" textLength="126" lengthAdjust="spacing" opacity="1">GitHub Profile<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2256;0.9641" values="0;1;0"/></text>
+  <text x="310" y="256" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="45" lengthAdjust="spacing" opacity="1">Role:<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2359;0.9641" values="0;1;0"/></text>
+  <text x="409" y="256" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#E8F1F2" textLength="270" lengthAdjust="spacing" opacity="1">Developer • Programmer • Gamer<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2359;0.9641" values="0;1;0"/></text>
+  <text x="310" y="278" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="81" lengthAdjust="spacing" opacity="1">Learning:<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2462;0.9641" values="0;1;0"/></text>
+  <text x="409" y="278" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#E8F1F2" textLength="144" lengthAdjust="spacing" opacity="1">Machine Learning<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2462;0.9641" values="0;1;0"/></text>
+  <text x="310" y="300" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="54" lengthAdjust="spacing" opacity="1">Repos:<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2564;0.9641" values="0;1;0"/></text>
+  <text x="409" y="300" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#E8F1F2" textLength="9" lengthAdjust="spacing" opacity="1" id="stat-repos">-<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2564;0.9641" values="0;1;0"/></text>
+  <text x="310" y="322" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="54" lengthAdjust="spacing" opacity="1">Stars:<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2667;0.9641" values="0;1;0"/></text>
+  <text x="409" y="322" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#E8F1F2" textLength="9" lengthAdjust="spacing" opacity="1" id="stat-stars">-<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2667;0.9641" values="0;1;0"/></text>
+  <text x="310" y="344" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="90" lengthAdjust="spacing" opacity="1">Followers:<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2769;0.9641" values="0;1;0"/></text>
+  <text x="409" y="344" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#E8F1F2" textLength="9" lengthAdjust="spacing" opacity="1" id="stat-followers">-<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2769;0.9641" values="0;1;0"/></text>
+  <g opacity="1">
+    <animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2974;0.9641" values="0;1;0"/>
+    <rect x="310" y="354" width="28" height="14" rx="4" fill="#2AA5E0"/>
+    <rect x="344" y="354" width="28" height="14" rx="4" fill="#22B6D0"/>
+    <rect x="378" y="354" width="28" height="14" rx="4" fill="#19C9B5"/>
+    <rect x="412" y="354" width="28" height="14" rx="4" fill="#25C39A"/>
+    <rect x="446" y="354" width="28" height="14" rx="4" fill="#2FBF71"/>
+    <rect x="480" y="354" width="28" height="14" rx="4" fill="#8FE3A8"/>
+    <rect x="514" y="354" width="28" height="14" rx="4" fill="#E8F1F2"/>
+  </g>
+  <g opacity="1">
+    <animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2051;0.9641" values="0;1;0"/>
+    <defs>
+      <clipPath id="rv">
+        <rect x="49" y="163.0" width="230" height="218">
+          <animate attributeName="height" calcMode="linear" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2051;0.2564;0.9641;1.0000" values="0;0;218;218;0"/>
+        </rect>
+      </clipPath>
+      <mask id="lm" maskUnits="userSpaceOnUse" x="86.2" y="177.0" width="155.6" height="190">
+        <image x="86.2" y="177.0" width="155.6" height="190" id="logo-mask-image"/>
+      </mask>
+      <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2AA5E0"/>
+        <stop offset="1" stop-color="#2FBF71"/>
+      </linearGradient>
+      <linearGradient id="bm">
+        <stop offset="0" stop-color="#19C9B5" stop-opacity="0"/>
+        <stop offset=".5" stop-color="#C9FFF1"/>
+        <stop offset="1" stop-color="#19C9B5" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="sh">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+        <stop offset=".5" stop-color="#fff" stop-opacity=".8"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <circle cx="164" cy="272" r="120" fill="url(#lg)" opacity="0.75">
+      <animate attributeName="opacity" calcMode="linear" dur="4.4s" repeatCount="indefinite" keyTimes="0.0000;0.5000;1.0000" values="0.55;1;0.55"/>
+    </circle>
+    <circle cx="164" cy="272" fill="none" stroke="#19C9B5" stroke-width="1.5" r="30" opacity="0">
+      <animate attributeName="r" calcMode="linear" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2308;0.2974;1.0000" values="30;30;150;150"/>
+      <animate attributeName="opacity" calcMode="linear" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2308;0.2974;1.0000" values="0;0.6;0;0"/>
+    </circle>
+    <g opacity="0.7">
+      <animate attributeName="opacity" calcMode="linear" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2513;0.2923;1.0000" values="0;0;0.7;0.7"/>
+      <circle cx="164" cy="272" r="112" fill="none" stroke="url(#rg)" stroke-width="1.5" stroke-dasharray="2 9" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 164 272" to="360 164 272" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.5" fill="#19C9B5" cx="52" cy="272">
+        <animateMotion path="M0,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g clip-path="url(#rv)">
+      <g transform="translate(164 272)">
+        <g>
+          <animateTransform attributeName="transform" type="scale" calcMode="linear" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2051;0.2308;0.2487;0.9641;1.0000" values="0.8;0.8;1.06;1;1;0.8"/>
+          <g>
+            <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+            <g transform="translate(-164 -272)">
+              <image x="86.2" y="177.0" width="155.6" height="190" id="logo-image"/>
+              <g mask="url(#lm)">
+                <g transform="translate(0 177.0) skewX(-20) translate(0 -177.0)">
+                  <rect x="46.2" y="167.0" width="46" height="210" fill="url(#sh)" opacity="0">
+                    <animateTransform attributeName="transform" type="translate" calcMode="linear" dur="4.5s" repeatCount="indefinite" keyTimes="0;.38;1" values="0 0;306 0;306 0"/>
+                    <animate attributeName="opacity" values="1;1" dur="4.5s" repeatCount="indefinite"/>
+                  </rect>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <rect x="74" y="177.0" width="180" height="3" fill="url(#bm)" opacity="0">
+      <animate attributeName="y" calcMode="linear" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2051;0.2564;1.0000" values="177.0;177.0;367.0;367.0"/>
+      <animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.2051;0.2590" values="0;1;0"/>
+    </rect>
+  </g>
+  <text x="40" y="412" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="99" lengthAdjust="spacing" opacity="1">stax@github<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.3795;0.9641" values="0;1;0"/></text>
+  <text x="139" y="412" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2AA5E0" textLength="18" lengthAdjust="spacing" opacity="1">:~<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.3795;0.9641" values="0;1;0"/></text>
+  <text x="157" y="412" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2FBF71" textLength="9" lengthAdjust="spacing" opacity="1">$<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.3795;0.9641" values="0;1;0"/></text>
+  <clipPath id="c3">
+    <rect x="175" y="395" width="58" height="24">
+      <animate attributeName="width" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.3995;0.4041;0.4087;0.4133;0.4179;0.4226;0.9641" values="0;9;18;27;36;45;58;0"/>
+    </rect>
+  </clipPath>
+  <text x="175" y="412" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#E8F1F2" textLength="54" lengthAdjust="spacing" clip-path="url(#c3)">uptime</text>
+  <text x="40" y="438" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#E8F1F2" textLength="9" lengthAdjust="spacing" opacity="1" id="stat-uptime">-<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4410;0.9641" values="0;1;0"/></text>
+  <text x="40" y="476" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="99" lengthAdjust="spacing" opacity="1">stax@github<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4821;0.9641" values="0;1;0"/></text>
+  <text x="139" y="476" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2AA5E0" textLength="18" lengthAdjust="spacing" opacity="1">:~<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4821;0.9641" values="0;1;0"/></text>
+  <text x="157" y="476" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="400" fill="#2FBF71" textLength="9" lengthAdjust="spacing" opacity="1">$<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4821;0.9641" values="0;1;0"/></text>
+  <g opacity="1">
+    <animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4821;0.9641" values="0;1;0"/>
+    <rect x="175" y="462" width="9" height="18" rx="1.5" fill="#19C9B5" opacity="1">
+      <animate attributeName="opacity" calcMode="discrete" dur="1.1s" repeatCount="indefinite" keyTimes="0;.55" values="1;0"/>
+    </rect>
+  </g>
+</svg>
