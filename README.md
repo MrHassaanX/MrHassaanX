@@ -114,7 +114,7 @@ A collection of configurations and resources for quickly setting up a basic Mine
 
 ## 🤝 Let's Connect
 
-<a href="https://nothassan.com"><img src="https://cdn.simpleicons.org/safari/006CFF" width="32" height="32" alt="Portfolio"></a>
+<a href="https://nothassan.com"><img src="https://api.iconify.design/mdi/briefcase.svg?color=%2319C9B5" width="32" height="32" alt="Portfolio"></a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/mrstax"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="32" height="32" alt="LinkedIn"></a>
 &nbsp;&nbsp;
