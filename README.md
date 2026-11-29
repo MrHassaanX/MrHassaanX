@@ -28,11 +28,6 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 <tr>
 
 <td align="center">
-<img src="https://skillicons.dev/icons?i=c&theme=dark" width="50"><br>
-<sub><b>C</b></sub>
-</td>
-
-<td align="center">
 <img src="https://skillicons.dev/icons?i=java&theme=dark" width="50"><br>
 <sub><b>Java</b></sub>
 </td>
@@ -77,14 +72,14 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 <sub><b>Next.js</b></sub>
 </td>
 
-</tr>
-
-<tr>
-
 <td align="center">
 <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="50"><br>
 <sub><b>Node.js</b></sub>
 </td>
+
+</tr>
+
+<tr>
 
 <td align="center">
 <img src="https://skillicons.dev/icons?i=discordjs&theme=dark" width="50"><br>
@@ -94,6 +89,11 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 <td align="center">
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="50"><br>
 <sub><b>MySQL</b></sub>
+</td>
+
+<td align="center">
+<img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="50"><br>
+<sub><b>SQLite</b></sub>
 </td>
 
 <td align="center">
@@ -144,12 +144,12 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 
 | Development | Tools & Platforms |
 |:---:|:---:|
-| C | Git & GitHub |
-| Java | Docker |
-| Python | Linux |
-| PHP | VS Code |
-| JavaScript | Google Cloud |
-| HTML / CSS | Node.js |
+| Java | Git & GitHub |
+| Python | Docker |
+| PHP | Linux |
+| JavaScript / TypeScript | VS Code |
+| HTML / CSS | Google Cloud & AWS |
+| MySQL / SQLite | Node.js |
 | Machine Learning | AI Tools |
 
 </div>
