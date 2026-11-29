@@ -12,15 +12,11 @@
 
 ## 👋 Hey, I'm Hassaan
 
-I'm a **Developer • Programmer • Gamer** who enjoys building things, experimenting with technology, and turning ideas into projects.
+**Developer • Programmer • Gamer** — building across web, AI/ML, and cloud, turning random ideas into working projects.
 
-I like working across different areas of software development, from programming and web development to AI/ML and cloud technologies.
+<img src="https://img.shields.io/badge/🧠_Currently_Learning-Machine_Learning-0C141A?style=for-the-badge&labelColor=19C9B5" alt="Currently Learning Machine Learning">
 
-### 🧠 Currently Learning
-
-**Machine Learning**
-
-Learning the fundamentals, experimenting with models, and turning what I learn into projects.
+<br><br>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
