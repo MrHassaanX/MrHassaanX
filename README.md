@@ -6,15 +6,11 @@
 
 <img src="./assets/terminal.svg" alt="Terminal window with a neofetch-style summary of my GitHub profile" width="100%">
 
-<br>
-
-## 👋 Hey, I'm Hassaan
-
-I enjoy building across **web, cloud, and AI/ML**, experimenting with new tech, and turning ideas into real projects.
-
-<br>
+<br><br>
 
 <img src="./assets/divider.svg" width="100%" alt="">
+
+## ⚡ Tech Stack
 
 ## ⚡ Tech Stack
 
