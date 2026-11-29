@@ -114,7 +114,7 @@ A collection of configurations and resources for quickly setting up a basic Mine
 
 ## 🤝 Let's Connect
 
-<a href="https://nothassan.com"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="32" height="32" alt="Portfolio"></a>
+<a href="https://nothassan.com"><img src="https://cdn.simpleicons.org/safari/006CFF" width="32" height="32" alt="Portfolio"></a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/mrstax"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="32" height="32" alt="LinkedIn"></a>
 &nbsp;&nbsp;
@@ -127,7 +127,6 @@ A collection of configurations and resources for quickly setting up a basic Mine
 <a href="https://buymeacoffee.com/mrstax"><img src="https://cdn.simpleicons.org/buymeacoffee/FFDD00" width="32" height="32" alt="Buy Me a Coffee"></a>
 &nbsp;&nbsp;
 <a href="https://discord.dog/761530359849812010"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord"></a>
-
 <br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2AA5E0,50:19C9B5,100:2FBF71&height=100&section=footer" width="100%" alt="">
