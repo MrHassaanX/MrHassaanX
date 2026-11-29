@@ -3,12 +3,14 @@
 <img src="./assets/hero.svg" alt="Mohammed Hassaan: Developer, Programmer, Gamer" width="100%">
 
 <br>
+
 <img src="./assets/terminal.svg" alt="Terminal window with a neofetch-style summary of my GitHub profile" width="100%">
-<br><br>
+
+<br>
+
 ## 👋 Hey, I'm Hassaan
 
-**Developer • Programmer • Gamer** — building across web, cloud, and AI/ML.  
-Currently diving into **Machine Learning** and turning experiments into real projects.
+I enjoy building across **web, cloud, and AI/ML**, experimenting with new tech, and turning ideas into real projects.
 
 <br>
 
