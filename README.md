@@ -34,16 +34,12 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 
 ## 📊 GitHub Overview
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrHassaanX&theme=github_dark" width="100%" alt="GitHub Profile Summary">
+<img src="https://github-readme-stats.vercel.app/api?username=MrHassaanX&show_icons=true&bg_color=0C141A&border_color=1E2B33&title_color=2AA5E0&icon_color=19C9B5&text_color=E8F1F2&ring_color=2FBF71" width="49%" alt="GitHub Statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrHassaanX&layout=compact&bg_color=0C141A&border_color=1E2B33&title_color=2FBF71&text_color=E8F1F2" width="49%" alt="Top Languages">
 
 <br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&theme=github_dark" width="49%" alt="GitHub Statistics">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive Time">
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=MrHassaanX&theme=dark&background=0C141A&border=1E2B33&stroke=1E2B33&ring=19C9B5&fire=2FBF71&currStreakNum=E8F1F2&sideNums=E8F1F2&dates=7E94A0" width="100%" alt="GitHub Streak">
+<img src="https://streak-stats.demolab.com/?user=MrHassaanX&theme=dark&background=0C141A&border=1E2B33&stroke=1E2B33&ring=19C9B5&fire=2FBF71&currStreakNum=E8F1F2&sideNums=E8F1F2&dates=7E94A0&currStreakLabel=2AA5E0&sideLabels=19C9B5" width="100%" alt="GitHub Streak">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
