@@ -12,9 +12,7 @@
 
 ## ⚡ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=java,py,php,html,css,js,ts&theme=dark" alt="Languages"><br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,discordjs&theme=dark" alt="Frameworks"><br>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,docker,gcp,aws,gradle,photoshop&theme=dark" alt="Databases and tools">
+<img src="https://skillicons.dev/icons?i=java,py,php,html,css,js,ts,react,nextjs,nodejs,discordjs,mysql,sqlite,git,github,docker,gcp,aws,gradle,photoshop&theme=dark&perline=10" alt="Tech Stack">
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
