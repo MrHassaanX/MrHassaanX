@@ -8,15 +8,12 @@
 
 <br><br>
 
-<img src="./assets/divider.svg" width="100%" alt="">
-
 ## 👋 Hey, I'm Hassaan
 
-**Developer • Programmer • Gamer** — building across web, AI/ML, and cloud, turning random ideas into working projects.
+**Developer • Programmer • Gamer** — building across web, cloud, and AI/ML.  
+Currently diving into **Machine Learning** and turning experiments into real projects.
 
-<img src="https://img.shields.io/badge/🧠_Currently_Learning-Machine_Learning-0C141A?style=for-the-badge&labelColor=19C9B5" alt="Currently Learning Machine Learning">
-
-<br><br>
+<br>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
