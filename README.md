@@ -34,12 +34,12 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 
 ## 📊 GitHub Overview
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrHassaanX&theme=ocean_dark" width="100%" alt="GitHub Profile Summary">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrHassaanX&theme=github_dark&bg_color=0C141A&border_color=1E2B33&title_color=2AA5E0&text_color=E8F1F2&icon_color=19C9B5&chart_color=2FBF71" width="100%" alt="GitHub Profile Summary">
 
 <br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&theme=blue-green" width="49%" alt="GitHub Statistics">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&theme=vue-dark&utcOffset=5.5" width="49%" alt="Productive Time">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&theme=github_dark&bg_color=0C141A&border_color=1E2B33&title_color=2AA5E0&text_color=E8F1F2&icon_color=19C9B5&chart_color=2FBF71" width="49%" alt="GitHub Statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&theme=github_dark&bg_color=0C141A&border_color=1E2B33&title_color=19C9B5&text_color=E8F1F2&icon_color=2AA5E0&chart_color=2FBF71&utcOffset=5.5" width="49%" alt="Productive Time">
 
 <br><br>
 
