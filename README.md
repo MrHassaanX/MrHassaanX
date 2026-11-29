@@ -114,19 +114,19 @@ A collection of configurations and resources for quickly setting up a basic Mine
 
 ## 🤝 Let's Connect
 
-<a href="https://nothassan.com" target="_blank"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="32" height="32" alt="Portfolio"></a>
+<a href="https://nothassan.com"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="32" height="32" alt="Portfolio"></a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="32" height="32" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="32" height="32" alt="LinkedIn"></a>
 &nbsp;&nbsp;
-<a href="https://instagram.com/_ha.zzy__" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>
+<a href="https://instagram.com/_ha.zzy__"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>
 &nbsp;&nbsp;
-<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w" target="_blank"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube"></a>
+<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube"></a>
 &nbsp;&nbsp;
-<a href="mailto:asushassaan016@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"></a>
+<a href="mailto:asushassaan016@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"></a>
 &nbsp;&nbsp;
-<a href="https://buymeacoffee.com/mrstax" target="_blank"><img src="https://cdn.simpleicons.org/buymeacoffee/FFDD00" width="32" height="32" alt="Buy Me a Coffee"></a>
+<a href="https://buymeacoffee.com/mrstax"><img src="https://cdn.simpleicons.org/buymeacoffee/FFDD00" width="32" height="32" alt="Buy Me a Coffee"></a>
 &nbsp;&nbsp;
-<a href="https://discord.dog/761530359849812010" target="_blank"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord"></a>
+<a href="https://discord.dog/761530359849812010"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord"></a>
 
 <br><br>
 
