@@ -59,8 +59,8 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/?repos=MrHassaanX%2F*&type=date&legend=top-left">
-<img src="https://api.star-history.com/image?repos=MrHassaanX/StaxStudio,MrHassaanX/StaxOne,MrHassaanX/SolaceRanks&timeline=all" width="100%" alt="Star History">
+<a href="https://www.star-history.com/?repos=MrHassaanX/SolaceRanks,MrHassaanX/Drive-Sentry,MrHassaanX/QuackDesk&type=date&legend=top-left">
+<img src="https://api.star-history.com/image?repos=MrHassaanX/SolaceRanks,MrHassaanX/Drive-Sentry,MrHassaanX/QuackDesk&type=date&legend=top-left" width="100%" alt="Star History">
 </a>
 
 <img src="./assets/divider.svg" width="100%" alt="">
@@ -71,20 +71,20 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 <tr>
 <td width="50%" valign="top">
 
-### 🎥 StaxStudio
+### 🛡️ Drive-Sentry
 
-A lightweight, Windows-first, open-source screen recording and live-streaming application.
+A drive monitoring and security utility for tracking and protecting file system changes.
 
-<a href="https://github.com/MrHassaanX/StaxStudio"><img src="https://img.shields.io/badge/View_Repository-0C141A?style=for-the-badge&logo=github&logoColor=19C9B5" alt="StaxStudio repository"></a>
+<a href="https://github.com/MrHassaanX/Drive-Sentry"><img src="https://img.shields.io/badge/View_Repository-0C141A?style=for-the-badge&logo=github&logoColor=19C9B5" alt="Drive-Sentry repository"></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 StaxOne
+### 🦆 QuackDesk
 
-An intelligent desktop assistant that understands, organizes, searches, and manages files using natural language.
+A desktop workspace and productivity tool built for a clean, fast workflow.
 
-<a href="https://github.com/MrHassaanX/StaxOne"><img src="https://img.shields.io/badge/View_Repository-0C141A?style=for-the-badge&logo=github&logoColor=19C9B5" alt="StaxOne repository"></a>
+<a href="https://github.com/MrHassaanX/QuackDesk"><img src="https://img.shields.io/badge/View_Repository-0C141A?style=for-the-badge&logo=github&logoColor=19C9B5" alt="QuackDesk repository"></a>
 
 </td>
 </tr>
