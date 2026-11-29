@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-USER, NAME = "MrHassaanX", "Mohammed Hassaan"
+USER, NAME = "MrHassaanX", "Mohammed Hassaan", "Mr.Stax"
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets"
 FALLBACK = dict(repos="-", stars="-", followers="-", uptime="-")  # used if the API is unreachable
