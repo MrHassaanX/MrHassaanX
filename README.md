@@ -34,12 +34,12 @@ Learning the fundamentals, experimenting with models, and turning what I learn i
 
 ## 📊 GitHub Overview
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrHassaanX&theme=radical" width="100%" alt="GitHub Profile Summary">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrHassaanX&theme=ocean_dark" width="100%" alt="GitHub Profile Summary">
 
 <br><br>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&theme=blue-green" width="49%" alt="GitHub Statistics">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&theme=algolia&utcOffset=5.5" width="49%" alt="Productive Time">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&theme=vue-dark&utcOffset=5.5" width="49%" alt="Productive Time">
 
 <br><br>
 
