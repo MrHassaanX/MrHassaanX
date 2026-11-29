@@ -27,5 +27,7 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          author: MrHassaanX <vvce24cseaiml0110@vvce.ac.in>
+          committer: MrHassaanX <vvce24cseaiml0110@vvce.ac.in>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

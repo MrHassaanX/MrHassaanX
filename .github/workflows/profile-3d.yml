@@ -26,8 +26,8 @@ jobs:
 
       - name: Commit generated calendar
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
+          git config user.name "MrHassaanX"
+          git config user.email "vvce24cseaiml0110@vvce.ac.in"
           git add -A .
           if git commit -m "Update 3D contribution calendar"; then
             git push
