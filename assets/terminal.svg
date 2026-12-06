@@ -171,7 +171,7 @@
     </rect>
   </clipPath>
   <text x="175" y="412" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#E8F1F2" textLength="54" lengthAdjust="spacing" clip-path="url(#c3)">uptime</text>
-  <text x="40" y="438" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#E8F1F2" textLength="153" lengthAdjust="spacing" opacity="1" id="stat-uptime">3 years, 288 days<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4410;0.9641" values="0;1;0" />
+  <text x="40" y="438" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#E8F1F2" textLength="153" lengthAdjust="spacing" opacity="1" id="stat-uptime">3 years, 289 days<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4410;0.9641" values="0;1;0" />
   </text>
   <text x="40" y="476" font-family="'SFMono-Regular','JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#19C9B5" textLength="99" lengthAdjust="spacing" opacity="1">stax@github<animate attributeName="opacity" calcMode="discrete" dur="19.5s" repeatCount="indefinite" keyTimes="0.0000;0.4821;0.9641" values="0;1;0" />
   </text>
