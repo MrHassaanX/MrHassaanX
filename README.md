@@ -116,5 +116,5 @@ A collection of configurations and resources for quickly setting up a basic Mine
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2AA5E0,50:19C9B5,100:2FBF71&height=100&section=footer" width="100%" alt="">
 
 <sub>Thanks for stopping by. ⭐</sub>
-
+ 
 </div>
