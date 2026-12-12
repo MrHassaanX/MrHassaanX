@@ -19,6 +19,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Generate top-language SVG
+        run: node .github/scripts/generate-language-card.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit only the generated language card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/top-languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: refresh top languages card"
+          git push
       - uses: gfazioli/glancecard@8eab9f066bebba342f461e134f36322faf03abfd # pinned
         with:
           profile: MrHassaanX
