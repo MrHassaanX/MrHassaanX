@@ -30,7 +30,7 @@ jobs:
         run: node .github/scripts/generate-language-card.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit only the generated language card
+      - name: Commit only the generated SVG cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
