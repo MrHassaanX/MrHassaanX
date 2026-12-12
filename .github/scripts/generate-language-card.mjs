@@ -67,3 +67,19 @@ const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" vi
 const fs = await import("node:fs/promises");
 await fs.mkdir("assets", { recursive: true });
 await fs.writeFile("assets/top-languages.svg", svg, "utf8");
+
+const glancecard = await fs.readFile("glancecard/profile-dark.svg", "utf8");
+const starsMatch = glancecard.match(/<text[^>]*class="value disp">([^<]*)<\\/text>\\s*<text[^>]*class="label disp">Stars<\\/text>/);
+if (!starsMatch) throw new Error("Could not find Glancecard's public star total.");
+const starCount = esc(starsMatch[1].trim());
+const starsSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-labelledby="title desc">' +
+  '<title id="title">GitHub stars</title><desc id="desc">' + starCount + ' stars across public repositories.</desc>' +
+  '<defs><linearGradient id="g"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient><radialGradient id="glow"><stop stop-color="#143f47"/><stop offset="1" stop-color="#0C141A"/></radialGradient></defs>' +
+  '<rect x="1" y="1" width="558" height="142" rx="18" fill="url(#glow)" stroke="#1E2B33" stroke-width="2"/>' +
+  '<path d="M20 22h14M20 22v14M540 22h-14M540 22v14" stroke="url(#g)" stroke-width="2"/>' +
+  '<path d="m75 45 7 14 15 2-11 10 3 15-14-7-13 7 3-15-11-10 15-2z" fill="none" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>' +
+  '<text x="124" y="58" fill="#9BB3BE" font-family="Consolas,monospace" font-size="12" letter-spacing="3">GITHUB STARS</text>' +
+  '<text x="124" y="105" fill="#E8F1F2" font-family="Arial,sans-serif" font-size="42" font-weight="750">' + starCount + '</text>' +
+  '<text x="166" y="103" fill="#9BB3BE" font-family="Arial,sans-serif" font-size="15">across public repositories</text>' +
+  '<text x="540" y="124" text-anchor="end" fill="#55717a" font-family="Consolas,monospace" font-size="9" letter-spacing="1">GLANCECARD · UPDATED DAILY</text></svg>';
+await fs.writeFile("assets/glancecard-stars.svg", starsSvg, "utf8");
