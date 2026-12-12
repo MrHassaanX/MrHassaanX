@@ -4,11 +4,20 @@
 <linearGradient id="b" x1="0" x2="1"><stop stop-color="#0B1A21"/><stop offset=".56" stop-color="#0D2025"/><stop offset="1" stop-color="#07171B"/></linearGradient>
 <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1a343d" stroke-width=".7"/></pattern>
 <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<style>
+@keyframes trace{to{stroke-dashoffset:-52}}
+@keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.flow{stroke-dasharray:7 8;animation:trace 5s linear infinite}
+.pulse{animation:breathe 2.4s ease-in-out infinite}
+.float{transform-box:fill-box;transform-origin:center;animation:float 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.flow,.pulse,.float{animation:none!important}}
+</style>
 <rect width="1200" height="150" rx="20" fill="url(#b)"/><rect width="1200" height="150" rx="20" fill="url(#p)" opacity=".55"/>
 <rect x="1" y="1" width="1198" height="148" rx="19" fill="none" stroke="#2b515a" stroke-width="2"/>
 <ellipse cx="1050" cy="72" rx="145" ry="76" fill="#0e685c" opacity=".16" filter="url(#blur)"/>
 
-<g transform="translate(42 35)"><rect width="80" height="80" rx="23" fill="#07141a" stroke="#28616a" stroke-width="2"/><path d="M18 30h44v32H18zM18 32l22 18 22-18" fill="none" stroke="url(#a)" stroke-width="2.7" stroke-linejoin="round"/></g>
-<text x="151" y="66" fill="#F0F7F8" font-family="Arial,sans-serif" font-size="33" font-weight="800" letter-spacing="2">LET’S CONNECT</text><text x="154" y="95" fill="#A7C0C8" font-family="Consolas,monospace" font-size="11" letter-spacing="1.7">HAVE AN IDEA?  LET’S MAKE IT REAL.</text><path d="M154 119h395" stroke="url(#a)" stroke-width="2"/>
-<g transform="translate(710 42)" fill="none" stroke="url(#a)" stroke-width="2"><circle cx="38" cy="32" r="28" opacity=".8"/><circle cx="156" cy="32" r="28" opacity=".8"/><circle cx="274" cy="32" r="28" opacity=".8"/><path d="M66 32h62m56 0h62" stroke-dasharray="5 6"/><path d="M30 32h16M38 24v16M148 25l16 14m-16 0 16-14M266 32h16m-8-8v16"/></g>
+<g class="float" transform="translate(42 35)"><rect width="80" height="80" rx="23" fill="#07141a" stroke="#28616a" stroke-width="2"/><path d="M18 30h44v32H18zM18 32l22 18 22-18" fill="none" stroke="url(#a)" stroke-width="2.7" stroke-linejoin="round"/></g>
+<text x="151" y="66" fill="#F0F7F8" font-family="Arial,sans-serif" font-size="33" font-weight="800" letter-spacing="2">LET’S CONNECT</text><text x="154" y="95" fill="#A7C0C8" font-family="Consolas,monospace" font-size="12" letter-spacing="1.2">HAVE AN IDEA?  LET’S MAKE IT REAL.</text><path class="flow" d="M154 119h395" stroke="url(#a)" stroke-width="2"/>
+<g class="float" transform="translate(710 42)" fill="none" stroke="url(#a)" stroke-width="2"><circle class="pulse" cx="38" cy="32" r="28" opacity=".8"/><circle class="pulse" cx="156" cy="32" r="28" opacity=".8"/><circle class="pulse" cx="274" cy="32" r="28" opacity=".8"/><path class="flow" d="M66 32h62m56 0h62" stroke-dasharray="5 6"/><path d="M30 32h16M38 24v16M148 25l16 14m-16 0 16-14M266 32h16m-8-8v16"/></g>
 <text x="1150" y="137" text-anchor="end" fill="#68818A" font-family="Consolas,monospace" font-size="9" letter-spacing="2">07 — CONTACT</text></svg>
