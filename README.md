@@ -57,8 +57,8 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <p align="center"><img src="./assets/glancecard-stars.svg" width="100%" alt="Total GitHub stars from Glancecard"></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center">COMMITS</h3>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MrHassaanX&amp;bg_color=0C141A&amp;color=E8F1F2&amp;line=19C9B5&amp;point=2FBF71&amp;area=true&amp;hide_border=true&amp;custom_title=Commit%20Activity" width="100%" alt="Commit activity"></p>
+<h3 align="center">COMMITS (UTC +5:30)</h3>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour in UTC plus 5:30"></p>
 </td>
 </tr>
 </table>
@@ -68,8 +68,8 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <div align="center"><strong>TOP LANGUAGES</strong></div>
 <p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
 
-<h3 align="center">PRODUCTIVE TIME &amp; STREAK</h3>
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="49%" alt="Productive time"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="49%" alt="GitHub contribution streak"></p>
+<h3 align="center">GITHUB STREAK</h3>
+<p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="70%" alt="GitHub contribution streak"></p>
 
 <img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats">
 <p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="LeetCode stats in the blue, teal, and green brand palette"></a></p>
