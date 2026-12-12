@@ -87,7 +87,7 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 ---
 
 <h3 align="center">GitHub Trophies</h3>
-<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Commits,-Issues,-Reviews&column=8&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Issues,-Reviews&column=8&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
 
 ---
 
