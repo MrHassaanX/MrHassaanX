@@ -22,6 +22,6 @@ jobs:
       - uses: gfazioli/glancecard@8eab9f066bebba342f461e134f36322faf03abfd # pinned
         with:
           profile: MrHassaanX
-          sections: hero,tiles,activity,stars,commits
+          sections: stars
           theme: both
           time-zone: Asia/Kolkata
