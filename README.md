@@ -53,12 +53,7 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=kgnio&theme=midnight" width="100%" alt="GitHub profile stats card"></p>
 
 <h3 align="center">GitHub Stars</h3>
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./glancecard/profile-dark.svg">
-<img src="./glancecard/profile-light.svg" width="100%" alt="GitHub stars and star history">
-</picture>
-</p>
+<p align="center"><img src="./assets/glancecard-stars.svg" width="70%" alt="Total GitHub stars, refreshed daily with Glancecard"></p>
 
 <div align="center"><strong>TOP LANGUAGES</strong></div>
 <p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
