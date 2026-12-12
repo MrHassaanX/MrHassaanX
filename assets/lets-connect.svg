@@ -8,7 +8,7 @@
 </defs>
 <rect width="1200" height="150" rx="22" fill="url(#wash)"/><rect width="1200" height="150" rx="22" fill="url(#grid)" opacity=".62"/>
 <rect x="1" y="1" width="1198" height="148" rx="21" fill="none" stroke="#25434b" stroke-width="2"/>
-<path d="M24 114h120l20-20h28m984 20h-112l-20-20h-28" fill="none" stroke="url(#brand)" stroke-width="2" opacity=".72"/>
+<path d="M24 114h16m700-37h42l16-15h62l16 15h42l16-15h62l16 15h104" fill="none" stroke="url(#brand)" stroke-width="2" opacity=".72"/>
 <rect x="42" y="39" width="70" height="70" rx="20" fill="#09151b" stroke="#28616a" stroke-width="1.5"/>
 <path d="M12 30h10l8-10h12l8 10h10 M30 30v12" transform="translate(51 49)" fill="none" stroke="url(#brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="77" cy="39" r="3" fill="#19C9B5"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
