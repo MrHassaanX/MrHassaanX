@@ -3,10 +3,9 @@
 <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Hassaan — Developer, Programmer, Gamer">
 
 <p align="center">
-<a href="https://nothassan.com"><img src="https://img.shields.io/badge/PORTFOLIO-0C141A?style=for-the-badge&logo=googlechrome&logoColor=19C9B5" alt="Portfolio"></a>
-<a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0C141A?style=for-the-badge&logo=github&logoColor=2AA5E0" alt="Projects"></a>
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://img.shields.io/badge/LINKEDIN-0C141A?style=for-the-badge&logo=linkedin&logoColor=19C9B5" alt="LinkedIn"></a>
-
+<a href="https://nothassan.com"><img src="https://cdn.simpleicons.org/GoogleChrome/19C9B5" width="22" height="22" alt=""/> Portfolio</a>&nbsp;&nbsp;
+<a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://cdn.simpleicons.org/Github/2AA5E0" width="22" height="22" alt=""/> Projects</a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://cdn.simpleicons.org/LinkedIn/19C9B5" width="22" height="22" alt=""/> LinkedIn</a>
 </p>
 
 </div>
@@ -14,6 +13,8 @@
 <img src="./assets/about-me.svg" width="100%" alt="About me">
 
 I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new technologies, and learning by shipping projects. I work across Java, Python, PHP, and the web, and I’m growing my skills in backend systems, cloud-native tools, and product development. When I’m away from the keyboard, I’m probably gaming.
+
+---
 
 <img src="./assets/featured-projects.svg" width="100%" alt="Featured projects">
 
@@ -44,9 +45,13 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 </td></tr></table>
 
+---
+
 <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack">
 
 <p align="center"><img src="https://skillicons.dev/icons?i=java,py,php,html,css,js,ts,react,nextjs,nodejs,mysql,docker,fastapi,supabase,kubernetes&theme=dark" alt="Java, Python, PHP, HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, MySQL, Docker, FastAPI, Supabase, and Kubernetes"></p>
+
+---
 
 <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity">
 
@@ -65,22 +70,33 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&amp;theme=midnight" width="100%" alt="Mohammed Hassaan's GitHub profile stats card"></p>
 
+---
+
 <div align="center"><strong>TOP LANGUAGES</strong></div>
 <p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
 
+<hr>
 <h3 align="center">GITHUB STREAK</h3>
 <p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="70%" alt="GitHub contribution streak"></p>
+
+---
 
 <img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats">
 <p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="LeetCode stats in the blue, teal, and green brand palette"></a></p>
 
+---
+
 <h3 align="center">GitHub Trophies</h3>
-<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Commits&column=7&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Commits,-Issues,-Reviews&column=7&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
+
+---
 
 <img src="./assets/contribution-snake.svg" width="100%" alt="Contributions">
-<hr style="border:0;border-top:2px solid #19C9B5">
+<hr>
 <p align="center"><img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Night green 3D contribution calendar"></p>
 <p align="center"><img src="./assets/github-space-shooter.gif" width="100%" alt="GitHub contribution space shooter game"></p>
+
+---
 
 <img src="./assets/lets-connect.svg" width="100%" alt="Let's connect">
 <p align="center">

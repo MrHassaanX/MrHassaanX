@@ -1,22 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
-<title id="title">FEATURED PROJECTS</title><desc id="desc">TOOLS  ·  EXPERIMENTS  ·  IDEAS MADE REAL</desc>
-<defs>
- <linearGradient id="brand" x1="0" x2="1"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
- <linearGradient id="wash" x1="0" x2="1"><stop stop-color="#10212a"/><stop offset=".56" stop-color="#0a171d"/><stop offset="1" stop-color="#0c2220"/></linearGradient>
- <linearGradient id="scan"><stop stop-color="#2AA5E0" stop-opacity="0"/><stop offset=".5" stop-color="#19C9B5" stop-opacity=".16"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></linearGradient>
- <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1c3b43" stroke-width=".7"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="15"/></filter>
-</defs>
-<rect width="1200" height="150" rx="20" fill="url(#wash)"/><rect width="1200" height="150" rx="20" fill="url(#grid)" opacity=".78"/>
-<ellipse cx="970" cy="75" rx="175" ry="110" fill="#0d665b" opacity=".2" filter="url(#glow)"/>
-<rect x="1" y="1" width="1198" height="148" rx="19" fill="none" stroke="#28515a" stroke-width="2"/>
-<path d="M0 124h22m0 0h90l18-18h29m822-31h55l14-14h42l14 14h52l14-14h38l14 14h72" fill="none" stroke="url(#brand)" stroke-width="2" opacity=".82"/>
-<rect x="36" y="36" width="78" height="78" rx="21" fill="#08151a" stroke="#28616a" stroke-width="1.5"/>
-<path d="M10 16 30 5l20 11v23L30 50 10 39z M10 16l20 12 20-12M30 28v22" transform="translate(56 55)" fill="none" stroke="url(#brand)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="75" cy="36" r="3" fill="#19C9B5"><animate attributeName="r" values="2;4;2" dur="2.3s" repeatCount="indefinite"/></circle>
-<text x="148" y="67" fill="#f0f7f8" font-family="Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="2.3">FEATURED PROJECTS</text>
-<text x="150" y="96" fill="#a7c0c8" font-family="Consolas,monospace" font-size="12" letter-spacing="2.2">TOOLS  ·  EXPERIMENTS  ·  IDEAS MADE REAL</text>
-<rect x="148" y="118" width="390" height="2" rx="1" fill="#1c333a"/><rect x="148" y="118" width="90" height="2" rx="1" fill="url(#brand)"><animate attributeName="x" values="148;448;148" dur="7s" repeatCount="indefinite"/></rect>
-<rect x="-220" y="2" width="220" height="146" fill="url(#scan)"><animate attributeName="x" values="-220;1200;-220" dur="13s" repeatCount="indefinite"/></rect>
-<text x="1150" y="128" text-anchor="end" fill="#67818a" font-family="Consolas,monospace" font-size="9" letter-spacing="2">WORK / SELECTED  /  01</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
+<title id="t">FEATURED PROJECTS</title><desc id="d">Selected tools and experiments built by Mohammed Hassaan.</desc>
+<defs><linearGradient id="a" x1="0" x2="1"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop stop-color="#0B1A21"/><stop offset=".56" stop-color="#0D2025"/><stop offset="1" stop-color="#07171B"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1a343d" stroke-width=".7"/></pattern>
+<filter id="blur"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<rect width="1200" height="150" rx="20" fill="url(#b)"/><rect width="1200" height="150" rx="20" fill="url(#p)" opacity=".55"/>
+<rect x="1" y="1" width="1198" height="148" rx="19" fill="none" stroke="#2b515a" stroke-width="2"/>
+<ellipse cx="1050" cy="72" rx="145" ry="76" fill="#0e685c" opacity=".16" filter="url(#blur)"/>
+
+<text x="44" y="66" fill="#F0F7F8" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="1.8">FEATURED PROJECTS</text><text x="47" y="95" fill="#A7C0C8" font-family="Consolas,monospace" font-size="11" letter-spacing="1.7">SELECTED BUILDS  /  OPEN SOURCE</text>
+<path d="M46 119h360" stroke="#203A43" stroke-width="2"/><path d="M46 119h72" stroke="url(#a)" stroke-width="2"/>
+<g font-family="Consolas,monospace"><g transform="translate(480 35)"><rect width="150" height="80" rx="12" fill="#09171d" stroke="#28515a"/><text x="16" y="25" fill="#19C9B5" font-size="10">01 / TOOL</text><text x="16" y="53" fill="#E8F1F2" font-size="13">DRIVE-SENTRY</text><path d="M16 65h84" stroke="url(#a)"/></g>
+<g transform="translate(648 35)"><rect width="150" height="80" rx="12" fill="#09171d" stroke="#28515a"/><text x="16" y="25" fill="#19C9B5" font-size="10">02 / DESKTOP</text><text x="16" y="53" fill="#E8F1F2" font-size="13">QUACKDESK</text><path d="M16 65h84" stroke="url(#a)"/></g>
+<g transform="translate(816 35)"><rect width="150" height="80" rx="12" fill="#09171d" stroke="#28515a"/><text x="16" y="25" fill="#19C9B5" font-size="10">03 / GAME</text><text x="16" y="53" fill="#E8F1F2" font-size="13">SOLACERANKS</text><path d="M16 65h84" stroke="url(#a)"/></g>
+<g transform="translate(984 35)"><rect width="172" height="80" rx="12" fill="#09171d" stroke="#28515a"/><text x="16" y="25" fill="#19C9B5" font-size="10">04 / STARTER</text><text x="16" y="53" fill="#E8F1F2" font-size="13">SERVER SETUP</text><path d="M16 65h104" stroke="url(#a)"/></g></g>
+<text x="1150" y="137" text-anchor="end" fill="#68818A" font-family="Consolas,monospace" font-size="9" letter-spacing="2">02 — SELECTED WORK</text></svg>
