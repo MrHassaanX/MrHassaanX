@@ -50,13 +50,13 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity">
 
-<table>
+<table border="1" bordercolor="#29434B" cellpadding="12" cellspacing="0" width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-right:2px solid #19C9B5">
 <h3 align="center">GitHub Stars</h3>
 <p align="center"><img src="./assets/glancecard-stars.svg" width="100%" alt="Total GitHub stars from Glancecard"></p>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-left:2px solid #19C9B5">
 <h3 align="center">COMMITS (UTC +5:30)</h3>
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour in UTC plus 5:30"></p>
 </td>
@@ -77,7 +77,8 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <h3 align="center">GitHub Trophies</h3>
 <p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Commits&column=7&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
 
-<img src="./assets/contribution-snake.svg" width="100%" alt="Contribution game">
+<img src="./assets/contribution-snake.svg" width="100%" alt="Contributions">
+<hr style="border:0;border-top:2px solid #19C9B5">
 <p align="center"><img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Night green 3D contribution calendar"></p>
 <p align="center"><img src="./assets/github-space-shooter.gif" width="100%" alt="GitHub contribution space shooter game"></p>
 

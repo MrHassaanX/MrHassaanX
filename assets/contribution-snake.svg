@@ -1,21 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
-<title id="title">CONTRIBUTION GAME</title><desc id="desc">A LITTLE PLAYFUL TAKE ON MY CONTRIBUTION GRAPH</desc>
+<title id="title">CONTRIBUTIONS</title><desc id="desc">CONSISTENCY  ·  COLLABORATION  ·  BUILT IN PUBLIC</desc>
 <defs>
  <linearGradient id="brand" x1="0" x2="1"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
- <linearGradient id="shine"><stop stop-color="#2AA5E0" stop-opacity="0"/><stop offset=".5" stop-color="#19C9B5" stop-opacity=".28"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></linearGradient>
- <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#18323a" stroke-width=".8"/></pattern>
- <radialGradient id="wash"><stop stop-color="#123943"/><stop offset="1" stop-color="#0a151b"/></radialGradient>
+ <linearGradient id="wash" x1="0" x2="1"><stop stop-color="#10212a"/><stop offset=".56" stop-color="#0a171d"/><stop offset="1" stop-color="#0c2220"/></linearGradient>
+ <linearGradient id="scan"><stop stop-color="#2AA5E0" stop-opacity="0"/><stop offset=".5" stop-color="#19C9B5" stop-opacity=".16"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1c3b43" stroke-width=".7"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="15"/></filter>
 </defs>
-<rect width="1200" height="150" rx="22" fill="url(#wash)"/><rect width="1200" height="150" rx="22" fill="url(#grid)" opacity=".62"/>
-<rect x="1" y="1" width="1198" height="148" rx="21" fill="none" stroke="#25434b" stroke-width="2"/>
-<path d="M24 114h16m700-37h42l16-15h62l16 15h42l16-15h62l16 15h104" fill="none" stroke="url(#brand)" stroke-width="2" opacity=".72"/>
-<rect x="42" y="39" width="70" height="70" rx="20" fill="#09151b" stroke="#28616a" stroke-width="1.5"/>
-<path d="M10 38h8v-8h8v8h8v-8h8v8h8v-8h8" transform="translate(51 49)" fill="none" stroke="url(#brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="77" cy="39" r="3" fill="#19C9B5"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="151" y="70" fill="#edf5f6" font-family="Arial,sans-serif" font-size="31" font-weight="750" letter-spacing="2">CONTRIBUTION GAME</text>
-<text x="153" y="98" fill="#9bb3be" font-family="Consolas,monospace" font-size="12" letter-spacing="2.6">A LITTLE PLAYFUL TAKE ON MY CONTRIBUTION GRAPH</text>
-<path d="M805 75h45l14-14h48l13 14h45l16-17h65l12 17h95" fill="none" stroke="url(#brand)" stroke-width="2" opacity=".66"/>
-<circle cx="875" cy="61" r="3" fill="#19C9B5"/><circle cx="1038" cy="61" r="3" fill="#2FBF71"/>
-<rect x="-240" width="240" height="148" fill="url(#shine)" opacity=".8"><animate attributeName="x" values="-240;1200;-240" dur="12s" repeatCount="indefinite"/></rect>
-<text x="1148" y="127" text-anchor="end" fill="#55717a" font-family="Consolas,monospace" font-size="9" letter-spacing="2">CONTRIBUTION-SNAKE // 01</text>
+<rect width="1200" height="150" rx="20" fill="url(#wash)"/><rect width="1200" height="150" rx="20" fill="url(#grid)" opacity=".78"/>
+<ellipse cx="970" cy="75" rx="175" ry="110" fill="#0d665b" opacity=".2" filter="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="148" rx="19" fill="none" stroke="#28515a" stroke-width="2"/>
+<path d="M0 124h22m0 0h90l18-18h29m822-31h55l14-14h42l14 14h52l14-14h38l14 14h72" fill="none" stroke="url(#brand)" stroke-width="2" opacity=".82"/>
+<rect x="36" y="36" width="78" height="78" rx="21" fill="#08151a" stroke="#28616a" stroke-width="1.5"/>
+<path d="M9 35h9V25h9v10h9V15h9v20h7" transform="translate(56 55)" fill="none" stroke="url(#brand)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="75" cy="36" r="3" fill="#19C9B5"><animate attributeName="r" values="2;4;2" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="148" y="67" fill="#f0f7f8" font-family="Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="2.3">CONTRIBUTIONS</text>
+<text x="150" y="96" fill="#a7c0c8" font-family="Consolas,monospace" font-size="12" letter-spacing="2.2">CONSISTENCY  ·  COLLABORATION  ·  BUILT IN PUBLIC</text>
+<rect x="148" y="118" width="390" height="2" rx="1" fill="#1c333a"/><rect x="148" y="118" width="90" height="2" rx="1" fill="url(#brand)"><animate attributeName="x" values="148;448;148" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="-220" y="2" width="220" height="146" fill="url(#scan)"><animate attributeName="x" values="-220;1200;-220" dur="13s" repeatCount="indefinite"/></rect>
+<text x="1150" y="128" text-anchor="end" fill="#67818a" font-family="Consolas,monospace" font-size="9" letter-spacing="2">ACTIVITY / CONTRIBUTIONS  /  01</text>
 </svg>
