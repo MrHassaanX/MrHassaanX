@@ -3,9 +3,9 @@
 <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Hassaan — Developer, Programmer, Gamer">
 
 <p align="center">
-<a href="https://nothassan.com"><img src="https://cdn.simpleicons.org/GoogleChrome/19C9B5" width="22" height="22" alt=""/> Portfolio</a>&nbsp;&nbsp;
-<a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://cdn.simpleicons.org/Github/2AA5E0" width="22" height="22" alt=""/> Projects</a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://skillicons.dev/icons?i=linkedin" width="22" height="22" alt=""/> LinkedIn</a>
+<a href="https://nothassan.com" aria-label="Portfolio"><img src="https://cdn.simpleicons.org/GoogleChrome/19C9B5" width="30" height="30" alt="Portfolio"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/MrHassaanX?tab=repositories" aria-label="Projects"><img src="https://cdn.simpleicons.org/GitHub/2AA5E0" width="30" height="30" alt="Projects"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mrstax" aria-label="LinkedIn"><img src="https://cdn.simpleicons.org/LinkedIn/19C9B5" width="30" height="30" alt="LinkedIn"></a>
 </p>
 
 </div>
