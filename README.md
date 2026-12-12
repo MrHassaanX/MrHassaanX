@@ -50,7 +50,7 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity">
 
-<p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=kgnio&theme=midnight" width="100%" alt="GitHub profile stats card"></p>
+<p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&theme=midnight" width="100%" alt="GitHub profile stats card"></p>
 
 <h3 align="center">GitHub Stars</h3>
 <p align="center"><img src="./assets/glancecard-stars.svg" width="70%" alt="Total GitHub stars, refreshed daily with Glancecard"></p>
