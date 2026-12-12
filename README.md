@@ -61,7 +61,7 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 </p>
 
 <div align="center"><strong>TOP LANGUAGES</strong></div>
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MrHassaanX&theme=github_dark" width="560" alt="Top languages across public repositories"></p>
+<p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
 
 <h3 align="center">STATS &amp; CONTRIBUTIONS</h3>
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&amp;theme=github_dark" width="49%" alt="GitHub statistics"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="49%" alt="Productive time"></p>
