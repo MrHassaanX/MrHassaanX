@@ -24,9 +24,12 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity">
 
+<div align="center"><strong>TOP LANGUAGES</strong></div>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MrHassaanX&theme=github_dark" width="49%" alt="Top languages across public repositories"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&theme=midnight" width="49%" alt="GitHub profile stats card"></p>
+
+<h3 align="center">STATS & CONTRIBUTIONS</h3>
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&theme=github_dark" width="49%" alt="GitHub stats"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive time"></p>
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MrHassaanX&theme=github_dark" width="49%" alt="Top languages"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&theme=midnight" width="49%" alt="GitHub profile stats card"></p>
-<p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&theme=github-dark-blue&hide_border=true&ring=19C9B5&fire=2FBF71" width="70%" alt="GitHub streak"></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&theme=github-dark-blue&hide_border=true&ring=19C9B5&fire=2FBF71" width="70%" alt="GitHub contribution streak"></p>
 
 <img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats">
 <p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?theme=dark&font=Baloo&ext=contest" width="70%" alt="LeetCode stats"></a></p>
