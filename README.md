@@ -50,26 +50,32 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity">
 
-<p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&theme=midnight" width="100%" alt="GitHub profile stats card"></p>
-
+<table>
+<tr>
+<td width="50%" valign="top">
 <h3 align="center">GitHub Stars</h3>
-<p align="center"><img src="./assets/glancecard-stars.svg" width="70%" alt="Total GitHub stars, refreshed daily with Glancecard"></p>
+<p align="center"><img src="./assets/glancecard-stars.svg" width="100%" alt="Total GitHub stars from Glancecard"></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">COMMITS</h3>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MrHassaanX&amp;bg_color=0C141A&amp;color=E8F1F2&amp;line=19C9B5&amp;point=2FBF71&amp;area=true&amp;hide_border=true&amp;custom_title=Commit%20Activity" width="100%" alt="Commit activity"></p>
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&amp;theme=midnight" width="100%" alt="Mohammed Hassaan's GitHub profile stats card"></p>
 
 <div align="center"><strong>TOP LANGUAGES</strong></div>
 <p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
 
-<h3 align="center">STATS &amp; CONTRIBUTIONS</h3>
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrHassaanX&amp;theme=github_dark" width="49%" alt="GitHub statistics"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="49%" alt="Productive time"></p>
-<p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="70%" alt="GitHub contribution streak"></p>
-
-<h3 align="center">COMMITS</h3>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MrHassaanX&amp;bg_color=0C141A&amp;color=E8F1F2&amp;line=19C9B5&amp;point=2FBF71&amp;area=true&amp;hide_border=true&amp;custom_title=Commit%20Activity" width="100%" alt="Commit activity"></p>
+<h3 align="center">PRODUCTIVE TIME &amp; STREAK</h3>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="49%" alt="Productive time"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="49%" alt="GitHub contribution streak"></p>
 
 <img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats">
 <p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="LeetCode stats in the blue, teal, and green brand palette"></a></p>
 
 <h3 align="center">GitHub Trophies</h3>
-<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&column=7&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Commits&column=7&row=2&margin-w=10&margin-h=8&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
 
 <img src="./assets/contribution-snake.svg" width="100%" alt="Contribution game">
 <p align="center"><img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Night green 3D contribution calendar"></p>
