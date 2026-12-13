@@ -2,17 +2,25 @@
 
 <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Hassaan — Developer, Programmer, Gamer">
 
+<p align="center"><em>Creative mind. Clean code. Better experiences.</em></p>
+
 <p align="center">
-<a href="https://nothassan.com" aria-label="Portfolio"><img src="https://cdn.simpleicons.org/GoogleChrome/19C9B5" width="30" height="30" alt="Portfolio"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/MrHassaanX?tab=repositories" aria-label="Projects"><img src="https://cdn.simpleicons.org/GitHub/2AA5E0" width="30" height="30" alt="Projects"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="30" height="30" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mrstax">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://instagram.com/_ha.zzy__">Instagram</a>
 </p>
 
 </div>
 
 <img src="./assets/about-me.svg" width="100%" alt="About me">
 
-I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new technologies, and learning by shipping projects. I work across Java, Python, PHP, and the web, and I’m growing my skills in backend systems, cloud-native tools, and product development. When I’m away from the keyboard, I’m probably gaming.
+<p align="center">
+I’m <strong>Mohammed Hassaan</strong>, also known as <strong>Mr.Stax</strong>.
+<br><br>
+I enjoy working with cloud technologies, building cloud-based projects, and understanding how things work behind the scenes. I’m currently learning Rust to build new applications, while also working with Java, Python, PHP, and web technologies.
+</p>
+
+<p align="center"><em>Fun fact: I’m usually the funny one in the room. 😄</em></p>
 
 ---
 
@@ -21,27 +29,27 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <table>
 <tr><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/Drive-Sentry"><strong>🛡️ DRIVE-SENTRY ↗</strong></a><br><sub>FILE SAFETY · DESKTOP TOOL</sub>
+🛡️ <a href="https://github.com/MrHassaanX/Drive-Sentry"><strong>DRIVE-SENTRY</strong></a><br><sub>FILE SAFETY · DESKTOP TOOL</sub>
 <p>Monitors file system changes and helps protect important files.</p>
-<a href="https://github.com/MrHassaanX/Drive-Sentry"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Drive-Sentry repository"></a>
+<a href="https://github.com/MrHassaanX/Drive-Sentry"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Drive-Sentry repository"></a>
 
 </td><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/QuackDesk"><strong>🦆 QUACKDESK ↗</strong></a><br><sub>DESKTOP APP · PRODUCTIVITY</sub>
+🦆 <a href="https://github.com/MrHassaanX/QuackDesk"><strong>QUACKDESK</strong></a><br><sub>DESKTOP APP · PRODUCTIVITY</sub>
 <p>A desktop workspace designed around a clean, productive workflow.</p>
-<a href="https://github.com/MrHassaanX/QuackDesk"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View QuackDesk repository"></a>
+<a href="https://github.com/MrHassaanX/QuackDesk"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View QuackDesk repository"></a>
 
 </td></tr><tr><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/SolaceRanks"><strong>⚔️ SOLACERANKS ↗</strong></a><br><sub>MINECRAFT · LUCKPERMS</sub>
+⚔️ <a href="https://github.com/MrHassaanX/SolaceRanks"><strong>SOLACERANKS</strong></a><br><sub>MINECRAFT · LUCKPERMS</sub>
 <p>Configurable rank progression for Minecraft servers with LuckPerms integration.</p>
-<a href="https://github.com/MrHassaanX/SolaceRanks"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View SolaceRanks repository"></a>
+<a href="https://github.com/MrHassaanX/SolaceRanks"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View SolaceRanks repository"></a>
 
 </td><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/Basic-Server-Setup"><strong>⚙️ BASIC SERVER SETUP ↗</strong></a><br><sub>MINECRAFT · SERVER TOOLING</sub>
+⚙️ <a href="https://github.com/MrHassaanX/Basic-Server-Setup"><strong>BASIC SERVER SETUP</strong></a><br><sub>MINECRAFT · SERVER TOOLING</sub>
 <p>Starter configurations and resources for setting up Minecraft servers.</p>
-<a href="https://github.com/MrHassaanX/Basic-Server-Setup"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Basic Server Setup repository"></a>
+<a href="https://github.com/MrHassaanX/Basic-Server-Setup"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Basic Server Setup repository"></a>
 
 </td></tr></table>
 
@@ -49,7 +57,9 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack">
 
-<p align="center"><img src="https://skillicons.dev/icons?i=java,py,php,html,css,js,ts,react,nextjs,nodejs,mysql,docker,fastapi,supabase,kubernetes&theme=dark" alt="Java, Python, PHP, HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, MySQL, Docker, FastAPI, Supabase, and Kubernetes"></p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,py,php,go,rust,html,css,js,ts,nodejs,nextjs,express,fastapi,tailwind,mysql,postgres,sqlite,supabase,docker,kubernetes,gradle,figma&amp;perline=11&amp;theme=dark" alt="Java, Python, PHP, Go, Rust, HTML, CSS, JavaScript, TypeScript, Node.js, Next.js, Express.js, FastAPI, Tailwind CSS, MySQL, PostgreSQL, SQLite, Supabase, Docker, Kubernetes, Gradle, Figma">
+</p>
 
 ---
 
@@ -58,39 +68,40 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <table border="1" bordercolor="#29434B" cellpadding="12" cellspacing="0" width="100%">
 <tr>
 <td width="50%" valign="top" style="border-right:2px solid #19C9B5">
-<h3 align="center">GitHub Stars</h3>
+<div align="center"><strong>GITHUB STARS</strong></div>
+<br>
 <p align="center"><img src="./assets/glancecard-stars.svg" width="100%" alt="Total GitHub stars from Glancecard"></p>
 </td>
 <td width="50%" valign="top" style="border-left:2px solid #19C9B5">
-<h3 align="center">COMMITS (UTC +5:30)</h3>
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour in UTC plus 5:30"></p>
+<div align="center"><strong>COMMITS</strong></div>
+<br>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour"></p>
 </td>
 </tr>
 </table>
 
 <p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&amp;theme=midnight" width="100%" alt="Mohammed Hassaan's GitHub profile stats card"></p>
 
+<div align="center"><strong>GITHUB TROPHIES</strong></div>
+<br>
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Issues,-Reviews&column=7&row=1&margin-w=16&margin-h=10&no-frame=true&no-bg=true" width="100%" alt="GitHub Trophies"></p>
+
 ---
 
 <div align="center"><strong>TOP LANGUAGES</strong></div>
+<br>
 <p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
-
-<hr>
-<h3 align="center">GITHUB STREAK</h3>
-<p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="70%" alt="GitHub contribution streak"></p>
 
 ---
 
 <div align="center">
 <img src="./assets/leetcode-stats.svg" width="100%" alt="Leetcode stats">
 <p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="Leetcode stats in the blue, teal, and green brand palette"></a></p>
-<h3 align="center">GitHub Trophies</h3>
-<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Issues,-Reviews&column=7&row=1&margin-w=16&margin-h=10&no-frame=true&no-bg=true" width="100%" alt="GitHub Trophies"></p>
 </div>
 
 ---
 
-<img src="./assets/contribution-snake.svg" width="100%" alt="Contributions">
+<img src="./assets/github-contributions.svg" width="100%" alt="GitHub contributions">
 <hr>
 <p align="center"><img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Night green 3D contribution calendar"></p>
 <p align="center"><img src="./assets/github-space-shooter.gif" width="100%" alt="GitHub contribution space shooter game"></p>
