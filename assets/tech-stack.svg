@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
-<title id="title">TECH STACK</title><desc id="desc">LANGUAGES · FRAMEWORKS · INFRASTRUCTURE</desc><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc"><title id="title">TECH STACK</title><desc id="desc">LANGUAGES · FRAMEWORKS · INFRASTRUCTURE</desc><defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131B"/><stop offset=".55" stop-color="#0D1C24"/><stop offset="1" stop-color="#071A19"/></linearGradient>
 <linearGradient id="brand"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#10313A"/><stop offset="1" stop-color="#0A1A21"/></linearGradient>
 <linearGradient id="shine"><stop stop-color="#2AA5E0" stop-opacity="0"/><stop offset=".5" stop-color="#19C9B5" stop-opacity=".25"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#17313B" stroke-width=".7"/></pattern>
 <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
 <style>
-@keyframes dash{to{stroke-dashoffset:-64}}
-@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-72}}
+@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}
 @keyframes sweep{from{transform:translateX(-220px)}to{transform:translateX(1500px)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-.flow{stroke-dasharray:6 9;animation:dash 5s linear infinite}
-.pulse{animation:pulse 2.4s ease-in-out infinite}
+.flow{stroke-dasharray:7 10;animation:dash 5s linear infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
 .float{transform-box:fill-box;transform-origin:center;animation:bob 5s ease-in-out infinite}
 .scan{animation:sweep 12s linear infinite}
 @media(prefers-reduced-motion:reduce){.flow,.pulse,.float,.scan{animation:none!important}}
@@ -21,27 +21,18 @@
 <rect width="1300" height="128" rx="18" fill="url(#grid)" opacity=".8"/>
 <rect x="1" y="1" width="1298" height="126" rx="17" fill="none" stroke="#25434B" stroke-width="2"/>
 <rect class="scan" x="-220" y="2" width="220" height="124" fill="url(#shine)" opacity=".7"/>
-
 <text x="58" y="28" fill="#55DEC9" font-family="Consolas,monospace" font-size="10" letter-spacing="1.8">ENGINEERING / TOOLKIT</text>
 <text x="56" y="68" fill="#F5FAFB" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1.6">TECH STACK</text>
 <text x="59" y="96" fill="#D7E5E9" font-family="Consolas,monospace" font-size="12.5" letter-spacing="1.2">LANGUAGES · FRAMEWORKS · INFRASTRUCTURE</text>
-<path d="M56 111H470" stroke="#29434B" stroke-width="1.5"/><path class="flow" d="M56 111H470" stroke="url(#brand)" stroke-width="2"/>
+<path d="M56 111H465" stroke="#29434B" stroke-width="1.5"/><path class="flow" d="M56 111H465" stroke="url(#brand)" stroke-width="2"/><ellipse cx="985" cy="100" rx="248" ry="15" fill="#19C9B5" opacity=".11" filter="url(#glow)"/>
 <g class="float">
-<rect x="650" y="20" width="174" height="88" rx="16" fill="#0A1920" stroke="#28505A" stroke-width="1.4"/>
-<path d="M674 46l18-10 18 10v22l-18 10-18-10z" fill="#102A32" stroke="#2AA5E0" stroke-width="1.5"/>
-<path d="M692 36v20m-18-10l18 10 18-10" fill="none" stroke="#2AA5E0" stroke-width="1.5"/>
-<text x="727" y="57" fill="#F1F7F8" font-family="Consolas,monospace" font-size="12" font-weight="700">&lt;/&gt;</text>
-<path d="M676 90h120" stroke="#19343D" stroke-width="3" stroke-linecap="round"/><path d="M676 90h78" stroke="#2AA5E0" stroke-width="3" stroke-linecap="round"/>
+<path d="M764 74l183-46 176 36-185 51z" fill="#0A1D24" stroke="#2AA5E0" stroke-width="1.8"/>
+<path d="M764 74v15l174 34V104M938 104v19M938 104l185-40v15l-185 40" fill="#0C252C" stroke="#1E5360" stroke-width="1.4"/>
+<path d="M786 76l161-40 149 31-160 41z" fill="#0E2831" stroke="#19C9B5" stroke-width="1.8"/>
+<path d="M808 76l139-33 123 26-139 34z" fill="#12313A" stroke="#2FBF71" stroke-width="1.8"/>
+<path d="M830 76l117-28 98 21-117 28z" fill="#0B1D24" stroke="#61D9C8" stroke-width="1.6"/>
+<text x="926" y="78" text-anchor="middle" fill="#F3FAFB" font-family="Consolas,monospace" font-size="19" font-weight="700">&lt;/&gt;</text>
+<path class="flow" d="M802 88l145-35 128 27" fill="none" stroke="url(#brand)" stroke-width="2.2"/>
 </g>
-<g class="float" style="animation-delay:-1.8s">
-<rect x="850" y="20" width="174" height="88" rx="16" fill="#0A1920" stroke="#28505A" stroke-width="1.4"/>
-<path d="M876 52l19-11 19 11-19 11zM876 52v22l19 11 19-11V52M895 63v22" fill="none" stroke="#19C9B5" stroke-width="1.8" stroke-linejoin="round"/>
-<circle cx="895" cy="52" r="3" fill="#19C9B5"/><circle cx="876" cy="74" r="3" fill="#2AA5E0"/><circle cx="914" cy="74" r="3" fill="#2FBF71"/>
-<path d="M936 49h68M936 61h54M936 73h61M936 85h44" stroke="#31525C" stroke-width="3" stroke-linecap="round"/>
-</g>
-<g class="float" style="animation-delay:-3.5s">
-<rect x="1050" y="20" width="174" height="88" rx="16" fill="#0A1920" stroke="#28505A" stroke-width="1.4"/>
-<path d="M1082 49c0-9 7-16 16-16 7 0 12 4 14 10 9-2 17 4 17 13 0 8-6 14-15 14h-28c-8 0-14-5-14-12 0-5 4-9 10-9z" fill="#102A32" stroke="#2FBF71" stroke-width="1.7"/>
-<path d="M1083 82h100M1083 91h72" stroke="#31525C" stroke-width="3" stroke-linecap="round"/><circle class="pulse" cx="1186" cy="82" r="3" fill="#2FBF71"/>
-</g>
-</svg>
+<circle class="pulse" cx="781" cy="57" r="3" fill="#2AA5E0"/><circle class="pulse" cx="1124" cy="43" r="3" fill="#2FBF71"/>
+<path d="M1170 36v49m12-49v49m12-49v49" stroke="#31545D" stroke-width="2"/><path class="flow" d="M1158 87h52" stroke="url(#brand)" stroke-width="2"/></svg>
