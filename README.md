@@ -72,8 +72,8 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 <p align="center"><img src="./assets/glancecard-stars.svg" width="100%" alt="Total GitHub stars from Glancecard"></p>
 </td>
 <td width="50%" valign="top" style="border-left:2px solid #19C9B5">
-<h3 align="center">COMMITS (UTC +5:30)</h3>
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour in UTC plus 5:30"></p>
+<h3 align="center">COMMITS</h3>
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour"></p>
 </td>
 </tr>
 </table>
