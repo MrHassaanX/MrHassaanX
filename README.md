@@ -3,11 +3,19 @@
 <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Hassaan — Developer, Programmer, Gamer">
 
 <p align="center">
-<a href="https://nothassan.com"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="34" height="34" alt="Google Chrome — Portfolio"><br><strong>Portfolio</strong></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="34" height="34" alt="GitHub — Projects"><br><strong>Projects</strong></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn"><br><strong>LinkedIn</strong></a>
+<a href="https://nothassan.com"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="32" height="32" alt="Portfolio"></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn"></a>
+&nbsp;&nbsp;
+<a href="https://instagram.com/_ha.zzy__"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>
+&nbsp;&nbsp;
+<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube"></a>
+&nbsp;&nbsp;
+<a href="mailto:asushassaan016@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"></a>
+&nbsp;&nbsp;
+<a href="https://buymeacoffee.com/mrstax"><img src="https://cdn.simpleicons.org/buymeacoffee/FFDD00" width="32" height="32" alt="Buy Me a Coffee"></a>
+&nbsp;&nbsp;
+<a href="https://discord.dog/761530359849812010"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord"></a>
 </p>
 
 </div>
