@@ -11,7 +11,7 @@
 <a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://camo.githubusercontent.com/31dea0f099611d2092149bc39368efb9bd0ebcd34630dbafb6b18850c4db346c/68747470733a2f2f63646e2e73696d706c6569636f6e732e6f72672f4769744875622f324141354530" width="28" height="28" alt="Projects icon"><br><strong>Projects</strong></a>
 </td>
 <td align="center" width="180">
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://camo.githubusercontent.com/f2a85e93d3fdbc286d130b42cd58ca108baa13796b69a25d90ccb2dc1ce94cd2/68747470733a2f2f63646e2e6a7364656c696vr2e6e6574/67682f676c696e636b65722f746865737667406d61696e2f7075626c69632f69636f6e732f6c696e6b6564696e2f64656661756c742e737667" width="28" height="28" alt="LinkedIn icon"><br><strong>LinkedIn</strong></a>
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://camo.githubusercontent.com/f2a85e93d3fdbc286d130b42cd58ca108baa13796b69a25d90ccb2dc1ce94cd2/68747470733a2f2f63646e2e6a7364656c6966722e6e6574/67682f676c696e636b65722f746865737667406d61696e2f7075626c69632f69636f6e732f6c696e6b6564696e2f64656661756c742e737667" width="28" height="28" alt="LinkedIn icon"><br><strong>LinkedIn</strong></a>
 </td>
 </tr>
 </table>
@@ -59,17 +59,17 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <div align="center">
 
-<strong>LANGUAGES</strong><br>
-<img src="https://skillicons.dev/icons?i=java,py,php,go,rust&amp;theme=dark" alt="Java, Python, PHP, Go, Rust"><br><br>
+<strong>PROGRAMMING LANGUAGES</strong><br>
+<img src="https://skillicons.dev/icons?i=java,py,php,js,ts,go,rust&amp;theme=dark" alt="Java, Python, PHP, JavaScript, TypeScript, Go, Rust"><br><br>
 
-<strong>WEB FUNDAMENTALS</strong><br>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript"><br><br>
+<strong>WEB &amp; STYLING</strong><br>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind&amp;theme=dark" alt="HTML, CSS, Tailwind CSS"><br><br>
 
-<strong>JAVASCRIPT ECOSYSTEM</strong><br>
-<img src="https://skillicons.dev/icons?i=nextjs,nodejs,express&amp;theme=dark" alt="Next.js, Node.js, Express.js"><br><br>
+<strong>JAVASCRIPT RUNTIME &amp; FRAMEWORKS</strong><br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nextjs&amp;theme=dark" alt="Node.js, Express.js, Next.js"><br><br>
 
-<strong>FRAMEWORKS &amp; STYLING</strong><br>
-<img src="https://skillicons.dev/icons?i=fastapi,tailwind&amp;theme=dark" alt="FastAPI, Tailwind CSS"><br><br>
+<strong>BACKEND FRAMEWORK</strong><br>
+<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI"><br><br>
 
 <strong>DATABASES &amp; BACKEND</strong><br>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase&amp;theme=dark" alt="MySQL, PostgreSQL, SQLite, Supabase"><br><br>
