@@ -90,7 +90,7 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 ---
 
-<img src="./assets/github-contributions.svg" width="100%" alt="GitHub contributions: 3D calendar and space shooter">
+<img src="./assets/contribution-snake.svg" width="100%" alt="Contributions">
 <hr>
 <p align="center"><img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Night green 3D contribution calendar"></p>
 <p align="center"><img src="./assets/github-space-shooter.gif" width="100%" alt="GitHub contribution space shooter game"></p>
