@@ -39,8 +39,8 @@
   <rect class="github-cursor" x="962" y="34" width="8" height="19" rx="1" fill="#15B8C0"/>
   <path d="M1083 26h70l10 10h78M1083 102h54l10-10h94" fill="none" stroke="#285761" stroke-width="1" opacity=".42"/>
   <rect x="1090" y="31" width="70" height="66" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.1"/>
-  <g transform="translate(1125 64)"><path d="M-23 18h46M-18 18V5h8v13m8 0V-7h8v25m8 0V-16h8v34" fill="none" stroke="url(#github-g)" stroke-width="2" stroke-linecap="round"/>
-<path d="M-14 1 2-11 18-20" fill="none" stroke="#DFFBF4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(1125 64)"><path d="M-23 18h46M-20 18V5h8v13m8 0V-7h8v25m8 0V-16h8v34" fill="none" stroke="url(#github-g)" stroke-width="2" stroke-linecap="round"/>
+<path d="M-16-7 0-19 16-28" fill="none" stroke="#DFFBF4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
   <path class="github-baseline" d="M70 111H1228" fill="none" stroke="url(#github-g)" stroke-width="1.2" opacity=".72"/>
 </g>
 </svg>

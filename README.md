@@ -75,10 +75,6 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 <div align="center"><strong>TOP LANGUAGES</strong></div>
 <p align="center"><img src="./assets/top-languages.svg" width="560" alt="Top languages across public repositories, updated daily"></p>
 
-<hr>
-<h3 align="center">GITHUB STREAK</h3>
-<p align="center"><img src="https://streak-stats.demolab.com?user=MrHassaanX&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=19C9B5&amp;fire=2FBF71" width="70%" alt="GitHub contribution streak"></p>
-
 ---
 
 <div align="center">

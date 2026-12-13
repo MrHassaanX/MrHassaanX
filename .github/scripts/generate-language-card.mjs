@@ -59,7 +59,7 @@ const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" vi
   '<rect x="1" y="1" width="558" height="228" rx="10" fill="#0C141A" stroke="#1E2B33"/>' +
   '<path d="M14 14h13M14 14v13M546 14h-13M546 14v13" stroke="#19C9B5" stroke-width="1.5"/>' +
   '<text x="28" y="35" fill="#9BB3BE" font-family="Consolas,monospace" font-size="12" letter-spacing="3">[ TOP LANGUAGES ]</text>' +
-  '<text x="532" y="35" text-anchor="end" fill="#55717a" font-family="Consolas,monospace" font-size="9" letter-spacing="1">PUBLIC REPOS / EN</text>' +
+  '<text x="532" y="35" text-anchor="end" fill="#55717a" font-family="Consolas,monospace" font-size="9" letter-spacing="1">FEB 2020 — 2023 TO PRESENT</text>' +
   '<rect x="' + barX + '" y="65" width="' + barWidth + '" height="14" rx="7" fill="#1E2B33"/>' +
   '<clipPath id="clip"><rect x="' + barX + '" y="65" width="' + barWidth + '" height="14" rx="7"/></clipPath><g clip-path="url(#clip)">' + segments + '</g>' +
   (languages.length ? rows : '<text x="28" y="115" fill="#e8f1f2" font-family="Arial,sans-serif" font-size="13">No public language data found.</text>') +
