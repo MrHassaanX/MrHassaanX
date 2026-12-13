@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
 
       - uses: Sagargupta16/leetcode-card-action@v1
         with:
@@ -49,4 +51,10 @@ jobs:
           git add assets/leetcode-heatmap.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: update LeetCode heatmap"
-          git push
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
