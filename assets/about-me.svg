@@ -1,54 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="150" viewBox="0 0 1300 150" role="img" aria-labelledby="t d">
-<title id="t">About Me</title>
-<desc id="d">A refined animated profile banner with a rotating technical orbit and flowing blue, turquoise and emerald light.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="160" viewBox="0 0 1300 160" role="img" aria-labelledby="title desc">
+<title id="title">About Me</title><desc id="desc">BUILD WITH CURIOSITY  /  SHIP WITH PURPOSE</desc>
 <defs>
-  <linearGradient id="a-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".56" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
-  <linearGradient id="a-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
-  <linearGradient id="a-sheen"><stop stop-color="#058EB9" stop-opacity="0"/><stop offset=".5" stop-color="#15B8C0" stop-opacity=".2"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
-  <radialGradient id="a-aura"><stop stop-color="#0B9A91" stop-opacity=".26"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
-  <pattern id="a-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1B3B43" stroke-width=".75"/></pattern>
-  <clipPath id="a-clip"><rect x="1" y="1" width="1298" height="148" rx="19"/></clipPath>
+<linearGradient id="about-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
+<linearGradient id="about-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+<linearGradient id="about-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#15B8C0" stop-opacity=".25"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
+<radialGradient id="about-aura"><stop stop-color="#0B8F88" stop-opacity=".22"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
+<pattern id="about-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
+<clipPath id="about-clip"><rect x="1" y="1" width="1298" height="158" rx="19"/></clipPath>
 </defs>
 <style>
-@keyframes a-dash{to{stroke-dashoffset:-180}}
-@keyframes a-sweep{0%{transform:translateX(-330px);opacity:0}15%{opacity:.8}85%{opacity:.5}100%{transform:translateX(1500px);opacity:0}}
-@keyframes a-breathe{0%,100%{opacity:.28}50%{opacity:.82}}
-@keyframes a-turn{to{transform:rotate(360deg)}}
-@keyframes a-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.a-orbit{transform-box:fill-box;transform-origin:center;animation:a-turn 28s linear infinite}
-.a-flow{stroke-dasharray:7 12;animation:a-dash 10s linear infinite}
-.a-sweep{animation:a-sweep 12s ease-in-out infinite}
-.a-pulse{animation:a-breathe 3.4s ease-in-out infinite}
-.a-float{animation:a-drift 6s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.a-orbit,.a-flow,.a-sweep,.a-pulse,.a-float{animation:none!important}}
+@keyframes about-dash{to{stroke-dashoffset:-180}}
+@keyframes about-pulse{0%,100%{opacity:.32}50%{opacity:.95}}
+@keyframes about-sweep{0%{transform:translateX(-250px);opacity:0}16%{opacity:.65}84%{opacity:.45}100%{transform:translateX(580px);opacity:0}}
+@keyframes about-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.about-dash{stroke-dasharray:7 11;animation:about-dash 10s linear infinite}
+.about-pulse{animation:about-pulse 3.2s ease-in-out infinite}
+.about-sweep{animation:about-sweep 10s ease-in-out infinite}
+.about-float{animation:about-float 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.about-dash,.about-pulse,.about-sweep,.about-float{animation:none!important}}
 </style>
-<g clip-path="url(#a-clip)">
-  <rect width="1300" height="150" rx="20" fill="url(#a-bg)"/>
-  <rect width="1300" height="150" fill="url(#a-grid)" opacity=".62"/>
-  <ellipse cx="1080" cy="74" rx="290" ry="145" fill="url(#a-aura)"/>
-  <rect x="1" y="1" width="1298" height="148" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
-  <path d="M24 43V22H58M1242 22h34v21M24 107v21H58M1242 128h34v-21" fill="none" stroke="url(#a-brand)" stroke-width="1.6" opacity=".78"/>
-  <rect x="48" y="34" width="3" height="82" rx="1.5" fill="url(#a-brand)"/>
-  <text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">PROFILE / 01</text>
-  <text x="68" y="91" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="1.2">ABOUT ME</text>
-  <text x="72" y="118" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.6">BUILD WITH CURIOSITY  /  SHIP WITH PURPOSE</text>
-  <path d="M570 105H830" stroke="#24454C" stroke-width="1.2"/>
-  <path class="a-flow" d="M570 105H830" stroke="url(#a-brand)" stroke-width="1.8" fill="none"/>
-  <g transform="translate(1075 75)">
-    <circle r="56" fill="none" stroke="#23474E" stroke-width="1.2"/>
-    <circle class="a-orbit" r="56" fill="none" stroke="url(#a-brand)" stroke-width="2" stroke-dasharray="42 16 8 45" stroke-linecap="round"/>
-    <circle r="39" fill="#081B21" stroke="#28535A" stroke-width="1.2"/>
-    <circle class="a-pulse" r="28" fill="none" stroke="#15B8C0" stroke-width="1.4" stroke-dasharray="2 6"/>
-    <path d="M-16 11 0-17 16 11 0 23Z" fill="none" stroke="url(#a-brand)" stroke-width="2.3" stroke-linejoin="round"/>
-    <path d="M-8 7 0-7 8 7 0 15Z" fill="#15B8C0" fill-opacity=".18"/>
-    <circle class="a-pulse" cx="55" cy="-10" r="4" fill="#00AC82"/>
-    <circle cx="-52" cy="24" r="3" fill="#058EB9"/>
-  </g>
-  <g class="a-float" opacity=".85">
-    <path d="M1170 37h46l12 12h34M1170 113h38l10-10h44" fill="none" stroke="url(#a-brand)" stroke-width="1.2" opacity=".7"/>
-    <circle cx="1170" cy="37" r="2.5" fill="#15B8C0"/><circle cx="1170" cy="113" r="2.5" fill="#00AC82"/>
-  </g>
-  <rect class="a-sweep" x="-330" y="2" width="230" height="146" fill="url(#a-sheen)"/>
-  <text x="1270" y="137" text-anchor="end" fill="#6F9298" font-family="Consolas,monospace" font-size="9" letter-spacing="1.7">CURIOSITY  /  CRAFT  /  CONTINUOUS GROWTH</text>
-</g>
-</svg>
+<g clip-path="url(#about-clip)">
+<rect width="1300" height="160" rx="20" fill="url(#about-bg)"/><rect width="1300" height="160" fill="url(#about-grid)" opacity=".56"/>
+<ellipse cx="1030" cy="80" rx="340" ry="155" fill="url(#about-aura)"/><rect x="1" y="1" width="1298" height="158" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
+<path d="M24 45V22H58M1242 22h34v23M24 115v23h34M1242 138h34v-23" fill="none" stroke="url(#about-brand)" stroke-width="1.6" opacity=".78"/>
+<rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#about-brand)"/>
+<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">PROFILE  /  01</text>
+<text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">ABOUT ME</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">BUILD WITH CURIOSITY  /  SHIP WITH PURPOSE</text>
+
+<g transform="translate(850 16)">
+<path d="M35 108C76 30 122 15 170 44C205 65 236 112 278 99C310 89 330 59 365 31" fill="none" stroke="#123F47" stroke-width="25" stroke-linecap="round" opacity=".7"/>
+<path d="M35 108C76 30 122 15 170 44C205 65 236 112 278 99C310 89 330 59 365 31" fill="none" stroke="url(#about-brand)" stroke-width="3.2" stroke-linecap="round"/>
+<path class="about-dash" d="M54 132C95 54 141 39 189 68C224 89 255 136 297 123C329 113 349 83 384 55" fill="none" stroke="#DDFBF4" stroke-width="1.2" stroke-dasharray="4 9" opacity=".65"/>
+<g fill="#081B21" stroke="url(#about-brand)" stroke-width="2"><circle cx="35" cy="108" r="6"/><circle cx="170" cy="44" r="6"/><circle cx="278" cy="99" r="6"/><circle cx="365" cy="31" r="6"/></g>
+<circle class="about-pulse" cx="170" cy="44" r="2.4" fill="#E0FFF8"/>
+<path d="M412 40h37l12 12h42M412 119h52l12-12h28" fill="none" stroke="#28616A" stroke-width="1.4"/>
+</g><rect class="about-sweep" x="790" y="4" width="170" height="150" fill="url(#about-aura)"/>
+</g></svg>

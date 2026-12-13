@@ -5,7 +5,7 @@
 <p align="center">
 <a href="https://nothassan.com" aria-label="Portfolio"><img src="https://cdn.simpleicons.org/GoogleChrome/19C9B5" width="30" height="30" alt="Portfolio"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/MrHassaanX?tab=repositories" aria-label="Projects"><img src="https://cdn.simpleicons.org/GitHub/2AA5E0" width="30" height="30" alt="Projects"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax" aria-label="LinkedIn"><img src="https://cdn.simpleicons.org/LinkedIn/19C9B5" width="30" height="30" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mrstax" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="30" height="30" alt="LinkedIn"></a>
 </p>
 
 </div>
@@ -99,5 +99,19 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/lets-connect.svg" width="100%" alt="Let's connect">
 <p align="center">
-<a href="https://nothassan.com">Portfolio</a> · <a href="https://www.linkedin.com/in/mrstax">LinkedIn</a> · <a href="https://instagram.com/_ha.zzy__">Instagram</a> · <a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w">YouTube</a> · <a href="https://discord.dog/761530359849812010">Discord</a>
+<a href="https://nothassan.com" aria-label="Portfolio"><img src="https://api.iconify.design/mdi/briefcase.svg?color=%2319C9B5" width="32" height="32" alt="Portfolio"></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mrstax" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="32" height="32" alt="LinkedIn"></a>
+&nbsp;&nbsp;
+<a href="https://instagram.com/_ha.zzy__" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>
+&nbsp;&nbsp;
+<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube"></a>
+&nbsp;&nbsp;
+<a href="mailto:asushassaan016@gmail.com" aria-label="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"></a>
+&nbsp;&nbsp;
+<a href="https://buymeacoffee.com/mrstax" aria-label="Buy Me a Coffee"><img src="https://cdn.simpleicons.org/buymeacoffee/FFDD00" width="32" height="32" alt="Buy Me a Coffee"></a>
+&nbsp;&nbsp;
+<a href="https://discord.dog/761530359849812010" aria-label="Discord"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord"></a>
 </p>
+<br><br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2AA5E0,50:19C9B5,100:2FBF71&height=100&section=footer" width="100%" alt="">

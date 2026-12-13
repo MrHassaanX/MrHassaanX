@@ -1,64 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="150" viewBox="0 0 1300 150" role="img" aria-labelledby="t d">
-<title id="t">Featured Projects</title>
-<desc id="d">An animated project constellation made of four distinct miniature product windows connected by a flowing gradient path.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="160" viewBox="0 0 1300 160" role="img" aria-labelledby="title desc">
+<title id="title">Featured Projects</title><desc id="desc">IDEAS BECOME TOOLS  /  TOOLS SOLVE PROBLEMS</desc>
 <defs>
-  <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
-  <linearGradient id="p-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
-  <linearGradient id="p-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102B34"/><stop offset="1" stop-color="#081920"/></linearGradient>
-  <radialGradient id="p-aura"><stop stop-color="#0C8F89" stop-opacity=".2"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
-  <pattern id="p-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
-  <clipPath id="p-clip"><rect x="1" y="1" width="1298" height="148" rx="19"/></clipPath>
+<linearGradient id="projects-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
+<linearGradient id="projects-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+<linearGradient id="projects-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#15B8C0" stop-opacity=".25"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
+<radialGradient id="projects-aura"><stop stop-color="#0B8F88" stop-opacity=".22"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
+<pattern id="projects-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
+<clipPath id="projects-clip"><rect x="1" y="1" width="1298" height="158" rx="19"/></clipPath>
 </defs>
 <style>
-@keyframes p-flow{to{stroke-dashoffset:-160}}
-@keyframes p-lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@keyframes p-glow{0%,100%{opacity:.42}50%{opacity:1}}
-@keyframes p-travel{0%{transform:translateX(-100px);opacity:0}20%{opacity:.9}85%{opacity:.8}100%{transform:translateX(700px);opacity:0}}
-.p-line{stroke-dasharray:6 10;animation:p-flow 8s linear infinite}
-.p-card{transform-box:fill-box;transform-origin:center;animation:p-lift 6s ease-in-out infinite}
-.p-card:nth-of-type(2){animation-delay:-1.2s}.p-card:nth-of-type(3){animation-delay:-2.4s}.p-card:nth-of-type(4){animation-delay:-3.6s}
-.p-dot{animation:p-glow 2.8s ease-in-out infinite}
-.p-trace{animation:p-travel 9s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.p-line,.p-card,.p-dot,.p-trace{animation:none!important}}
+@keyframes projects-dash{to{stroke-dashoffset:-180}}
+@keyframes projects-pulse{0%,100%{opacity:.32}50%{opacity:.95}}
+@keyframes projects-sweep{0%{transform:translateX(-250px);opacity:0}16%{opacity:.65}84%{opacity:.45}100%{transform:translateX(580px);opacity:0}}
+@keyframes projects-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.projects-dash{stroke-dasharray:7 11;animation:projects-dash 10s linear infinite}
+.projects-pulse{animation:projects-pulse 3.2s ease-in-out infinite}
+.projects-sweep{animation:projects-sweep 10s ease-in-out infinite}
+.projects-float{animation:projects-float 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.projects-dash,.projects-pulse,.projects-sweep,.projects-float{animation:none!important}}
 </style>
-<g clip-path="url(#p-clip)">
-  <rect width="1300" height="150" rx="20" fill="url(#p-bg)"/>
-  <rect width="1300" height="150" fill="url(#p-grid)" opacity=".58"/>
-  <ellipse cx="1010" cy="74" rx="390" ry="150" fill="url(#p-aura)"/>
-  <rect x="1" y="1" width="1298" height="148" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
-  <path d="M24 43V22H58M1242 22h34v21M24 107v21H58M1242 128h34v-21" fill="none" stroke="url(#p-brand)" stroke-width="1.6" opacity=".78"/>
-  <rect x="48" y="34" width="3" height="82" rx="1.5" fill="url(#p-brand)"/>
-  <text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">WORK / SELECTED BUILDS</text>
-  <text x="68" y="91" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing=".9">FEATURED PROJECTS</text>
-  <text x="72" y="118" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.4">IDEAS BECOME TOOLS  /  TOOLS SOLVE PROBLEMS</text>
-  <path d="M704 75H1240" stroke="#24464D" stroke-width="1.3"/>
-  <path class="p-line" d="M704 75H1240" fill="none" stroke="url(#p-brand)" stroke-width="1.8"/>
-  <g class="p-card">
-    <rect x="733" y="31" width="94" height="87" rx="12" fill="url(#p-panel)" stroke="#28616B" stroke-width="1.3"/>
-    <path d="M747 48h66" stroke="#254A52"/><circle cx="749" cy="40" r="2.4" fill="#058EB9"/><circle cx="757" cy="40" r="2.4" fill="#15B8C0"/><circle cx="765" cy="40" r="2.4" fill="#00AC82"/>
-    <path d="M780 59 766 83h28Z" fill="none" stroke="url(#p-brand)" stroke-width="2" stroke-linejoin="round"/><path d="M780 66v9m-5 0h10" stroke="#C7F2EA" stroke-width="1.4"/>
-    <text x="780" y="107" text-anchor="middle" fill="#8FB6BC" font-family="Consolas,monospace" font-size="8">01 / TOOL</text>
-  </g>
-  <g class="p-card">
-    <rect x="856" y="31" width="94" height="87" rx="12" fill="url(#p-panel)" stroke="#28616B" stroke-width="1.3"/>
-    <path d="M870 48h66" stroke="#254A52"/><circle cx="872" cy="40" r="2.4" fill="#058EB9"/><circle cx="880" cy="40" r="2.4" fill="#15B8C0"/><circle cx="888" cy="40" r="2.4" fill="#00AC82"/>
-    <rect x="872" y="58" width="26" height="28" rx="4" fill="#0D3038" stroke="#1E7580"/><rect x="903" y="58" width="32" height="12" rx="3" fill="#123D40"/><rect x="903" y="75" width="32" height="11" rx="3" fill="#123D40"/>
-    <text x="903" y="107" text-anchor="middle" fill="#8FB6BC" font-family="Consolas,monospace" font-size="8">02 / APP</text>
-  </g>
-  <g class="p-card">
-    <rect x="979" y="31" width="94" height="87" rx="12" fill="url(#p-panel)" stroke="#28616B" stroke-width="1.3"/>
-    <path d="M993 48h66" stroke="#254A52"/><circle cx="995" cy="40" r="2.4" fill="#058EB9"/><circle cx="1003" cy="40" r="2.4" fill="#15B8C0"/><circle cx="1011" cy="40" r="2.4" fill="#00AC82"/>
-    <path d="M1001 87V76h12V65h12V59h12" fill="none" stroke="url(#p-brand)" stroke-width="2.3" stroke-linejoin="round"/><circle cx="1013" cy="76" r="3" fill="#15B8C0"/><circle cx="1037" cy="59" r="3" fill="#00AC82"/>
-    <text x="1026" y="107" text-anchor="middle" fill="#8FB6BC" font-family="Consolas,monospace" font-size="8">03 / SYSTEM</text>
-  </g>
-  <g class="p-card">
-    <rect x="1102" y="31" width="94" height="87" rx="12" fill="url(#p-panel)" stroke="#28616B" stroke-width="1.3"/>
-    <path d="M1116 48h66" stroke="#254A52"/><circle cx="1118" cy="40" r="2.4" fill="#058EB9"/><circle cx="1126" cy="40" r="2.4" fill="#15B8C0"/><circle cx="1134" cy="40" r="2.4" fill="#00AC82"/>
-    <path d="m1140 61-10 12 10 12m18-24 10 12-10 12m-7-29-8 34" fill="none" stroke="url(#p-brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="1149" y="107" text-anchor="middle" fill="#8FB6BC" font-family="Consolas,monospace" font-size="8">04 / CODE</text>
-  </g>
-  <circle class="p-dot" cx="704" cy="75" r="4" fill="#15B8C0"/>
-  <circle class="p-dot" cx="1240" cy="75" r="4" fill="#00AC82"/>
-  <path class="p-trace" d="M700 18h180" stroke="url(#p-brand)" stroke-width="2" opacity=".45"/>
+<g clip-path="url(#projects-clip)">
+<rect width="1300" height="160" rx="20" fill="url(#projects-bg)"/><rect width="1300" height="160" fill="url(#projects-grid)" opacity=".56"/>
+<ellipse cx="1030" cy="80" rx="340" ry="155" fill="url(#projects-aura)"/><rect x="1" y="1" width="1298" height="158" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
+<path d="M24 45V22H58M1242 22h34v23M24 115v23h34M1242 138h34v-23" fill="none" stroke="url(#projects-brand)" stroke-width="1.6" opacity=".78"/>
+<rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#projects-brand)"/>
+<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">WORK  /  SELECTED BUILDS</text>
+<text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">FEATURED PROJECTS</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">IDEAS BECOME TOOLS  /  TOOLS SOLVE PROBLEMS</text>
+
+<g>
+<rect x="744" y="20" width="500" height="120" rx="14" fill="#081B22" stroke="#2A5962" stroke-width="1.5"/>
+<path d="M744 48H1244" stroke="#24464E" stroke-width="1.2"/>
+<circle cx="765" cy="34" r="3.2" fill="#058EB9"/><circle cx="778" cy="34" r="3.2" fill="#15B8C0"/><circle cx="791" cy="34" r="3.2" fill="#00AC82"/>
+<path d="M817 29h115" stroke="#24464E" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="762" y="61" width="91" height="62" rx="7" fill="#0C2931" stroke="#20515B"/>
+<path d="M777 77h55M777 88h42M777 99h48M777 110h32" stroke="#4B8790" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="866" y="61" width="222" height="62" rx="7" fill="#0A222A" stroke="#20515B"/>
+<path d="M882 78h52m-52 11h93m-93 11h74m-74 11h120" stroke="#2F646D" stroke-width="2.6" stroke-linecap="round"/>
+<path class="projects-dash" d="M882 78h52m-52 11h93m-93 11h74" stroke="url(#projects-brand)" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="12 14"/>
+<rect x="1102" y="61" width="124" height="62" rx="7" fill="#0C2931" stroke="#20515B"/>
+<path d="M1118 107l20-17 17 8 24-24 22 14 13-8" fill="none" stroke="url(#projects-brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1118 112h102" stroke="#234851" stroke-width="1.2"/><circle class="projects-pulse" cx="1180" cy="74" r="3.3" fill="#00AC82"/>
+<path class="projects-dash" d="M762 131H1226" stroke="url(#projects-brand)" stroke-width="1.5" fill="none"/>
+<rect class="projects-sweep" x="750" y="51" width="110" height="83" fill="url(#projects-aura)"/>
 </g>
-</svg>
+</g></svg>

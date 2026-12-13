@@ -1358,32 +1358,4 @@ YII=
 <path d="M510 280h528" stroke="#1e2b33" stroke-width="2"/><path d="M510 280h130" stroke="url(#brand)" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 528;130 398;0 528" dur="6s" repeatCount="indefinite"/></path>
 <rect x="-280" y="2" width="280" height="336" fill="url(#light)" opacity=".75"><animate attributeName="x" values="-280;1200;-280" dur="14s" repeatCount="indefinite"/></rect>
 <circle cx="1122" cy="57" r="4" fill="#19C9B5"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<defs>
-  <linearGradient id="hero-motion" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9" stop-opacity="0"/><stop offset=".5" stop-color="#15B8C0" stop-opacity=".58"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
-</defs>
-<style>
-@keyframes hero-orbit{to{stroke-dashoffset:-240}}
-@keyframes hero-breathe{0%,100%{opacity:.2}50%{opacity:.72}}
-@keyframes hero-glide{0%{transform:translateX(-250px);opacity:0}18%{opacity:.7}82%{opacity:.55}100%{transform:translateX(550px);opacity:0}}
-@keyframes hero-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.hero-orbit{stroke-dasharray:3 12;animation:hero-orbit 28s linear infinite}
-.hero-breathe{animation:hero-breathe 5s ease-in-out infinite}
-.hero-glide{animation:hero-glide 11s ease-in-out infinite}
-.hero-float{animation:hero-float 6s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.hero-orbit,.hero-breathe,.hero-glide,.hero-float{animation:none!important}}
-</style>
-<g pointer-events="none">
-  <ellipse class="hero-breathe" cx="186" cy="170" rx="151" ry="151" fill="none" stroke="#15B8C0" stroke-width="1.3" opacity=".4"/>
-  <circle class="hero-orbit" cx="186" cy="170" r="158" fill="none" stroke="url(#brand)" stroke-width="1.6" opacity=".75"/>
-  <path d="M372 301H1110" fill="none" stroke="#17434A" stroke-width="1" stroke-dasharray="2 9" opacity=".72"/>
-  <path d="M510 301H1110" fill="none" stroke="url(#brand)" stroke-width="1.3" stroke-dasharray="4 12" opacity=".65">
-    <animate attributeName="stroke-dashoffset" values="0;-160" dur="12s" repeatCount="indefinite"/>
-  </path>
-  <path class="hero-float" d="M1080 53h52l14 14h29m-95 202h37l13-13h57" fill="none" stroke="url(#brand)" stroke-width="1.4" opacity=".58"/>
-  <circle class="hero-breathe" cx="1080" cy="53" r="3" fill="#058EB9"/>
-  <circle class="hero-breathe" cx="1225" cy="67" r="3" fill="#00AC82" style="animation-delay:-2s"/>
-  <circle class="hero-breathe" cx="1100" cy="269" r="3" fill="#15B8C0" style="animation-delay:-1.2s"/>
-  <circle class="hero-breathe" cx="1188" cy="255" r="2" fill="#00AC82" style="animation-delay:-2.4s"/>
-  <rect class="hero-glide" x="480" y="2" width="180" height="336" fill="url(#hero-motion)" opacity=".18"/>
-</g>
 </svg>

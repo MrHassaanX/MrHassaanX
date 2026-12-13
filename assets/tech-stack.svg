@@ -1,52 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="150" viewBox="0 0 1300 150" role="img" aria-labelledby="t d">
-<title id="t">Tech Stack</title>
-<desc id="d">A custom animated circuit-board and processor illustration introduces the standard technology icons displayed below.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="160" viewBox="0 0 1300 160" role="img" aria-labelledby="title desc">
+<title id="title">Tech Stack</title><desc id="desc">LANGUAGES  /  FRAMEWORKS  /  SYSTEMS</desc>
 <defs>
-  <linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
-  <linearGradient id="s-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
-  <linearGradient id="s-chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12323B"/><stop offset="1" stop-color="#091A20"/></linearGradient>
-  <radialGradient id="s-aura"><stop stop-color="#0B8F88" stop-opacity=".22"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
-  <pattern id="s-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
+<linearGradient id="stack-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
+<linearGradient id="stack-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+<linearGradient id="stack-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#15B8C0" stop-opacity=".25"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
+<radialGradient id="stack-aura"><stop stop-color="#0B8F88" stop-opacity=".22"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
+<pattern id="stack-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
+<clipPath id="stack-clip"><rect x="1" y="1" width="1298" height="158" rx="19"/></clipPath>
 </defs>
 <style>
-@keyframes s-dash{to{stroke-dashoffset:-170}}
-@keyframes s-pulse{0%,100%{opacity:.28}50%{opacity:1}}
-@keyframes s-turn{to{transform:rotate(360deg)}}
-@keyframes s-scan{0%{transform:translateX(-220px);opacity:0}20%{opacity:.7}85%{opacity:.5}100%{transform:translateX(420px);opacity:0}}
-.s-route{stroke-dasharray:5 9;animation:s-dash 8s linear infinite}
-.s-pulse{animation:s-pulse 2.7s ease-in-out infinite}
-.s-turn{transform-box:fill-box;transform-origin:center;animation:s-turn 34s linear infinite}
-.s-scan{animation:s-scan 9s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.s-route,.s-pulse,.s-turn,.s-scan{animation:none!important}}
+@keyframes stack-dash{to{stroke-dashoffset:-180}}
+@keyframes stack-pulse{0%,100%{opacity:.32}50%{opacity:.95}}
+@keyframes stack-sweep{0%{transform:translateX(-250px);opacity:0}16%{opacity:.65}84%{opacity:.45}100%{transform:translateX(580px);opacity:0}}
+@keyframes stack-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.stack-dash{stroke-dasharray:7 11;animation:stack-dash 10s linear infinite}
+.stack-pulse{animation:stack-pulse 3.2s ease-in-out infinite}
+.stack-sweep{animation:stack-sweep 10s ease-in-out infinite}
+.stack-float{animation:stack-float 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.stack-dash,.stack-pulse,.stack-sweep,.stack-float{animation:none!important}}
 </style>
-<rect width="1300" height="150" rx="20" fill="url(#s-bg)"/>
-<rect width="1300" height="150" fill="url(#s-grid)" opacity=".58"/>
-<ellipse cx="1080" cy="75" rx="280" ry="135" fill="url(#s-aura)"/>
-<rect x="1" y="1" width="1298" height="148" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
-<path d="M24 43V22H58M1242 22h34v21M24 107v21H58M1242 128h34v-21" fill="none" stroke="url(#s-brand)" stroke-width="1.6" opacity=".78"/>
-<rect x="48" y="34" width="3" height="82" rx="1.5" fill="url(#s-brand)"/>
-<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">ENGINEERING / TOOLKIT</text>
-<text x="68" y="91" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="1.4">TECH STACK</text>
-<text x="72" y="118" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.4">LANGUAGES  /  FRAMEWORKS  /  SYSTEMS</text>
-<g opacity=".92">
-  <path d="M750 75H870m230 0h150M800 40h112v35m-112 35h112V75m250-35h-90v35m90 35h-90V75" fill="none" stroke="#28515A" stroke-width="1.4"/>
-  <path class="s-route" d="M750 75H870m230 0h150M800 40h112v35m-112 35h112V75m250-35h-90v35m90 35h-90V75" fill="none" stroke="url(#s-brand)" stroke-width="1.8"/>
-  <circle class="s-pulse" cx="750" cy="75" r="4" fill="#058EB9"/><circle class="s-pulse" cx="1250" cy="75" r="4" fill="#00AC82"/>
-  <circle cx="800" cy="40" r="3" fill="#15B8C0"/><circle cx="800" cy="110" r="3" fill="#058EB9"/><circle cx="1160" cy="40" r="3" fill="#15B8C0"/><circle cx="1160" cy="110" r="3" fill="#00AC82"/>
+<g clip-path="url(#stack-clip)">
+<rect width="1300" height="160" rx="20" fill="url(#stack-bg)"/><rect width="1300" height="160" fill="url(#stack-grid)" opacity=".56"/>
+<ellipse cx="1030" cy="80" rx="340" ry="155" fill="url(#stack-aura)"/><rect x="1" y="1" width="1298" height="158" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
+<path d="M24 45V22H58M1242 22h34v23M24 115v23h34M1242 138h34v-23" fill="none" stroke="url(#stack-brand)" stroke-width="1.6" opacity=".78"/>
+<rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#stack-brand)"/>
+<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">ENGINEERING  /  TOOLKIT</text>
+<text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">TECH STACK</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">LANGUAGES  /  FRAMEWORKS  /  SYSTEMS</text>
+
+<g>
+<path d="M752 80H885M1115 80h128M800 39h92v41m-92 41h92V80m223-41h-80v41m80 41h-80V80" fill="none" stroke="#254D56" stroke-width="1.5"/>
+<path class="stack-dash" d="M752 80H885M1115 80h128M800 39h92v41m-92 41h92V80m223-41h-80v41m80 41h-80V80" fill="none" stroke="url(#stack-brand)" stroke-width="1.8"/>
+<circle class="stack-pulse" cx="752" cy="80" r="3.5" fill="#058EB9"/><circle class="stack-pulse" cx="1243" cy="80" r="3.5" fill="#00AC82"/>
+<g transform="translate(1000 80)">
+<rect x="-63" y="-56" width="126" height="112" rx="15" fill="#0B222A" stroke="#28616A" stroke-width="1.5"/>
+<rect x="-49" y="-42" width="98" height="84" rx="10" fill="#071A20" stroke="#1D4650"/>
+<g stroke="url(#stack-brand)" stroke-width="2" stroke-linecap="round"><path d="M-35-65v9m-18-9v9m36-9v9m18-9v9m18-9v9M-35 56v9m-18-9v9m36-9v9m18-9v9m18-9v9M-72-35h9m-9 18h9m-9 18h9m-9 18h9m-9 18h9M63-35h9m-9 18h9m-9 18h9m-9 18h9m-9 18h9"/></g>
+<path d="M-27-15 0-30 27-15v30L0 30-27 15Z" fill="none" stroke="url(#stack-brand)" stroke-width="1.5" opacity=".55"/>
+<path d="m-24-8-13 9 13 9m48-18 13 9-13 9m-7-29L-7 21" fill="none" stroke="#E0F8F3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="stack-pulse" cx="42" cy="-35" r="3.5" fill="#00AC82"/>
 </g>
-<g transform="translate(1000 75)">
-  <rect x="-55" y="-48" width="110" height="96" rx="14" fill="url(#s-chip)" stroke="#2A6971" stroke-width="1.5"/>
-  <rect x="-43" y="-36" width="86" height="72" rx="9" fill="#08191F" stroke="#1F4E56"/>
-  <g stroke="url(#s-brand)" stroke-width="2" stroke-linecap="round">
-    <path d="M-28-57v9m18-9v9m18-9v9m18-9v9M-28 48v9m18-9v9m18-9v9m18-9v9M-64-25h9m-9 18h9m-9 18h9m-9 18h9M55-25h9m-9 18h9m-9 18h9m-9 18h9"/>
-  </g>
-  <g class="s-turn">
-    <circle r="27" fill="none" stroke="#1E5962" stroke-width="1.5" stroke-dasharray="3 6"/>
-    <circle r="19" fill="none" stroke="url(#s-brand)" stroke-width="2.1" stroke-dasharray="24 10 5 12" stroke-linecap="round"/>
-  </g>
-  <path d="m-10-8-11 8 11 8m20-16 11 8-11 8m-2-22L-5 22" fill="none" stroke="#D9F5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle class="s-pulse" cx="39" cy="-30" r="3.5" fill="#00AC82"/>
+<path d="M870 27h-34l-10 10h-38m82 96h-42l-10-10h-38m300-86h35l10-10h36m-81 106h42l10-10h38" fill="none" stroke="#285761" stroke-width="1.2"/>
 </g>
-<path class="s-scan" d="M825 13h150" stroke="url(#s-brand)" stroke-width="2" opacity=".65"/>
-<text x="1270" y="137" text-anchor="end" fill="#6F9298" font-family="Consolas,monospace" font-size="9" letter-spacing="1.7">THE RIGHT TOOLS FOR THE RIGHT PROBLEM</text>
-</svg>
+</g></svg>
