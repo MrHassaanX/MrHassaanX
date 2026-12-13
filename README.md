@@ -29,27 +29,27 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 <table>
 <tr><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/Drive-Sentry"><strong>🛡️ DRIVE-SENTRY ↗</strong></a><br><sub>FILE SAFETY · DESKTOP TOOL</sub>
+🛡️ <a href="https://github.com/MrHassaanX/Drive-Sentry"><strong>DRIVE-SENTRY</strong></a><br><sub>FILE SAFETY · DESKTOP TOOL</sub>
 <p>Monitors file system changes and helps protect important files.</p>
-<a href="https://github.com/MrHassaanX/Drive-Sentry"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Drive-Sentry repository"></a>
+<a href="https://github.com/MrHassaanX/Drive-Sentry"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Drive-Sentry repository"></a>
 
 </td><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/QuackDesk"><strong>🦆 QUACKDESK ↗</strong></a><br><sub>DESKTOP APP · PRODUCTIVITY</sub>
+🦆 <a href="https://github.com/MrHassaanX/QuackDesk"><strong>QUACKDESK</strong></a><br><sub>DESKTOP APP · PRODUCTIVITY</sub>
 <p>A desktop workspace designed around a clean, productive workflow.</p>
-<a href="https://github.com/MrHassaanX/QuackDesk"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View QuackDesk repository"></a>
+<a href="https://github.com/MrHassaanX/QuackDesk"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View QuackDesk repository"></a>
 
 </td></tr><tr><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/SolaceRanks"><strong>⚔️ SOLACERANKS ↗</strong></a><br><sub>MINECRAFT · LUCKPERMS</sub>
+⚔️ <a href="https://github.com/MrHassaanX/SolaceRanks"><strong>SOLACERANKS</strong></a><br><sub>MINECRAFT · LUCKPERMS</sub>
 <p>Configurable rank progression for Minecraft servers with LuckPerms integration.</p>
-<a href="https://github.com/MrHassaanX/SolaceRanks"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View SolaceRanks repository"></a>
+<a href="https://github.com/MrHassaanX/SolaceRanks"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View SolaceRanks repository"></a>
 
 </td><td width="50%" valign="top">
 
-<a href="https://github.com/MrHassaanX/Basic-Server-Setup"><strong>⚙️ BASIC SERVER SETUP ↗</strong></a><br><sub>MINECRAFT · SERVER TOOLING</sub>
+⚙️ <a href="https://github.com/MrHassaanX/Basic-Server-Setup"><strong>BASIC SERVER SETUP</strong></a><br><sub>MINECRAFT · SERVER TOOLING</sub>
 <p>Starter configurations and resources for setting up Minecraft servers.</p>
-<a href="https://github.com/MrHassaanX/Basic-Server-Setup"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Basic Server Setup repository"></a>
+<a href="https://github.com/MrHassaanX/Basic-Server-Setup"><img src="https://img.shields.io/badge/OPEN_PROJECT-0C141A?style=flat-square&logo=github&logoColor=19C9B5" alt="View Basic Server Setup repository"></a>
 
 </td></tr></table>
 
