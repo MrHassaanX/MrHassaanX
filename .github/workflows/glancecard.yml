@@ -8,7 +8,7 @@ on:
       - ".github/scripts/generate-language-card.mjs"
       - "README.md"
   schedule:
-    - cron: "30 5 * * *"
+    - cron: "27 * * * *"
   workflow_dispatch:
 
 permissions:

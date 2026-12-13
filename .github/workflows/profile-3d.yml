@@ -1,7 +1,7 @@
 name: Update 3D Contribution Calendar
 on:
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Match the 3D calendar background to the game
+      - name: Match the 3D calendar background to the profile theme
         run: |
           python - <<'PY'
           import re
@@ -26,16 +26,49 @@ jobs:
 
           path = Path("profile-3d-contrib/profile-night-green.svg")
           svg = path.read_text()
-          pattern = r'(<rect x="0" y="0" width="1280" height="850" fill=")#00000f("></rect>)'
-          svg, replacements = re.subn(pattern, r'\g<1>#0C141A\2', svg, count=1)
-          if replacements == 0 and 'width="1280" height="850" fill="#0C141A"' not in svg:
-              raise SystemExit("Expected 3D calendar background rectangle was not found")
+
+          # Handle generated SVGs that expose the background through a CSS class.
+          style_pattern = r'(\.fill-bg\s*\{\s*fill:\s*)#[0-9a-fA-F]{3,8}(\s*;?\s*\})'
+          svg, changed = re.subn(
+              style_pattern,
+              r'\g<1>#0C141A\2',
+              svg,
+              count=1,
+              flags=re.IGNORECASE,
+          )
+
+          # Some generator versions emit the background as a fill on the root rectangle.
+          if changed == 0:
+              root_rect = re.search(
+                  r'<rect\b(?=[^>]*\bx="0")(?=[^>]*\by="0")'
+                  r'(?=[^>]*\bwidth="[^"]+")(?=[^>]*\bheight="[^"]+")[^>]*>',
+                  svg,
+              )
+              if root_rect is None:
+                  raise SystemExit("Could not locate the 3D calendar background rectangle.")
+
+              rect = root_rect.group(0)
+              if re.search(r'\bfill="[^"]+"', rect):
+                  updated_rect = re.sub(
+                      r'\bfill="[^"]+"',
+                      'fill="#0C141A"',
+                      rect,
+                      count=1,
+                  )
+              else:
+                  updated_rect = rect[:-1] + ' fill="#0C141A">'
+
+              svg = svg[:root_rect.start()] + updated_rect + svg[root_rect.end():]
+
           path.write_text(svg)
+          if "#0C141A" not in svg:
+              raise SystemExit("3D calendar background was not updated to #0C141A.")
+          print("3D calendar background set to #0C141A.")
           PY
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile-3d-contrib/profile-night-green.svg
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "chore: match 3D calendar background to game"
+          git commit -m "chore: update 3D contribution calendar"
           git push
