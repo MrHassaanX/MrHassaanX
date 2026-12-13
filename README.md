@@ -15,7 +15,9 @@
 <img src="./assets/about-me.svg" width="100%" alt="About me">
 
 <p align="center">
-I’m <img src="./assets/mohammed-hassaan.svg" height="20" alt="Mohammed Hassaan">, also known as <img src="./assets/mr-stax.svg" height="20" alt="Mr.Stax">. I love working with cloud technologies, building cloud-based projects, and exploring how things work behind the scenes. I’m also learning Rust to build new applications, alongside working with Java, Python, PHP, and web technologies.
+I’m <strong>Mohammed Hassaan</strong>, also known as <strong>Mr.Stax</strong>.
+<br><br>
+I enjoy working with cloud technologies, building cloud-based projects, and understanding how things work behind the scenes. I’m currently learning Rust to build new applications, while also working with Java, Python, PHP, and web technologies.
 </p>
 
 <p align="center"><em>Fun fact: I’m usually the funny one in the room. 😄</em></p>
