@@ -69,10 +69,12 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 <tr>
 <td width="50%" valign="top" style="border-right:2px solid #19C9B5">
 <div align="center"><strong>GITHUB STARS</strong></div>
+<br>
 <p align="center"><img src="./assets/glancecard-stars.svg" width="100%" alt="Total GitHub stars from Glancecard"></p>
 </td>
 <td width="50%" valign="top" style="border-left:2px solid #19C9B5">
 <div align="center"><strong>COMMITS</strong></div>
+<br>
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrHassaanX&amp;theme=github_dark&amp;utcOffset=5.5" width="100%" alt="Commit activity by hour"></p>
 </td>
 </tr>
@@ -81,6 +83,7 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 <p align="center"><img src="https://kgnio-profile-card.vercel.app/api/card?user=MrHassaanX&amp;theme=midnight" width="100%" alt="Mohammed Hassaan's GitHub profile stats card"></p>
 
 <div align="center"><strong>GITHUB TROPHIES</strong></div>
+<br>
 <p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Issues,-Reviews&column=7&row=1&margin-w=16&margin-h=10&no-frame=true&no-bg=true" width="100%" alt="GitHub Trophies"></p>
 
 ---
