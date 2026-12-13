@@ -14,7 +14,7 @@
 
 <img src="./assets/about-me.svg" width="100%" alt="About me">
 
-I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new technologies, and learning by shipping projects. I work across Java, Python, PHP, and the web, and I’m growing my skills in backend systems, cloud-native tools, and product development. When I’m away from the keyboard, I’m probably gaming.
+I love working with cloud technologies, building cloud-based projects, and exploring how things work behind the scenes. I’m also learning Rust to create new applications, alongside working with Java, Python, PHP, and web technologies.
 
 ---
 
