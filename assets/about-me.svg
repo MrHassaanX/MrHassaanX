@@ -41,7 +41,7 @@
   <rect x="1090" y="31" width="70" height="66" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.1"/>
   <g transform="translate(1125 64)"><circle cx="0" cy="-10" r="8" fill="none" stroke="url(#about-g)" stroke-width="2"/>
 <path d="M-17 17c2-12 8-18 17-18s15 6 17 18" fill="none" stroke="url(#about-g)" stroke-width="2.2" stroke-linecap="round"/>
-<path d="M-10 5h20" stroke="#DDFBF4" stroke-opacity=".35"/></g>
+</g>
   <path class="about-baseline" d="M70 111H1228" fill="none" stroke="url(#about-g)" stroke-width="1.2" opacity=".72"/>
 </g>
 </svg>
