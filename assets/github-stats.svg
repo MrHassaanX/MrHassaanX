@@ -37,10 +37,21 @@
   <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">ACTIVITY &#183; STREAKS &#183; MILESTONES</text>
   <text x="834" y="69" fill="#B7D3D5" font-family="Consolas,monospace" font-size="15">$ git status</text>
   <rect class="github-cursor" x="948" y="55" width="8" height="19" rx="1" fill="#15B8C0"/>
-  <path d="M1083 26h70l10 10h78M1083 102h54l10-10h94" fill="none" stroke="#285761" stroke-width="1" opacity=".42"/>
-  <rect x="1090" y="29" width="70" height="70" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.1"/>
-  <g transform="translate(1125 64)"><path d="M-23 18h46M-18 18V5h8v13m8 0V-7h8v25m8 0V-16h8v34" fill="none" stroke="url(#github-g)" stroke-width="2" stroke-linecap="round"/>
-<path d="M-18 0-2-9 7-2 18-18" fill="none" stroke="#DFFBF4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="1080" y="24" width="148" height="80" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.2"/>
+  <g transform="translate(1154 64)">
+    <path d="M-53 25H53M-53-23H53" fill="none" stroke="#285761" stroke-width="1" stroke-dasharray="2 5" opacity=".75"/>
+    <g fill="#0D4851" stroke="url(#github-g)" stroke-width="1.2">
+      <rect x="-45" y="2" width="12" height="23" rx="2"/>
+      <rect x="-27" y="-7" width="12" height="32" rx="2" fill="#0E6366"/>
+      <rect x="-9" y="-17" width="12" height="42" rx="2" fill="#107B73"/>
+      <rect x="9" y="-1" width="12" height="26" rx="2" fill="#0E6366"/>
+      <rect x="27" y="-13" width="12" height="38" rx="2" fill="#128B79"/>
+    </g>
+    <path d="M-39-5 -21-14 -3-23 15-10 33-29" fill="none" stroke="#DFFBF4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25-29h8v8" fill="none" stroke="#15B8C0" stroke-width="1.8" stroke-linecap="round"/>
+    <circle class="github-cursor" cx="33" cy="-29" r="3.5" fill="#00AC82"/>
+  </g>
+  <path d="M1070 40h10m-10 48h10m148-48h9m-9 48h9" stroke="#285761" stroke-width="1.2"/>
   <path class="github-baseline" d="M70 111H1228" fill="none" stroke="url(#github-g)" stroke-width="1.2" opacity=".72"/>
 </g>
 </svg>
