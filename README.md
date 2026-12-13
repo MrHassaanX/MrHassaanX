@@ -14,7 +14,7 @@
 
 <img src="./assets/about-me.svg" width="100%" alt="About me">
 
-I’m **Mohammed Hassaan**. I love working with cloud technologies, building cloud-based projects, and exploring how things work behind the scenes. I’m also learning Rust to build new applications, alongside working with Java, Python, PHP, and web technologies.
+I’m **Mohammed Hassaan**, also known as **Mr.Stax**. I enjoy working with cloud technologies, building cloud-based projects, and learning Rust to create new applications. I also work with Java, Python, PHP, and web technologies. **Fun fact:** I’m usually the funny one in the room. 😄
 
 ---
 
