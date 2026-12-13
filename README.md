@@ -11,7 +11,7 @@
 <a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://camo.githubusercontent.com/31dea0f099611d2092149bc39368efb9bd0ebcd34630dbafb6b18850c4db346c/68747470733a2f2f63646e2e73696d706c6569636f6e732e6f72672f4769744875622f324141354530" width="28" height="28" alt="Projects icon"><br><strong>Projects</strong></a>
 </td>
 <td align="center" width="180">
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://camo.githubusercontent.com/f2a85e93d3fdbc286d130b42cd58ca108baa13796b69a25d90ccb2dc1ce94cd2/68747470733a2f2f63646e2e6a7364656c6966722e6e6574/67682f676c696e636b65722f746865737667406d61696e2f7075626c69632f69636f6e732f6c696e6b6564696e2f64656661756c742e737667" width="28" height="28" alt="LinkedIn icon"><br><strong>LinkedIn</strong></a>
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://camo.githubusercontent.com/f2a85e93d3fdbc286d130b42cd58ca108baa13796b69a25d90ccb2dc1ce94cd2/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f676c696e636b65722f746865737667406d61696e2f7075626c69632f69636f6e732f6c696e6b6564696e2f64656661756c742e737667" width="28" height="28" alt="LinkedIn icon"><br><strong>LinkedIn</strong></a>
 </td>
 </tr>
 </table>
