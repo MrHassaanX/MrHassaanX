@@ -2,11 +2,19 @@
 
 <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Hassaan — Developer, Programmer, Gamer">
 
-<p align="center">
-<a href="https://nothassan.com" aria-label="Portfolio"><img src="https://camo.githubusercontent.com/c41cb5a5918edfc2313630998d0e91fb2c813b8e0557c7ad62974ca3c073bf9c/68747470733a2f2f63646e2e73696d706c6569636f6e732e6f72672f476f6f676c654368726f6d652f313943394235" width="30" height="30" alt="Portfolio icon" style="vertical-align:middle"> Portfolio</a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/MrHassaanX?tab=repositories" aria-label="Projects"><img src="https://camo.githubusercontent.com/31dea0f099611d2092149bc39368efb9bd0ebcd34630dbafb6b18850c4db346c/68747470733a2f2f63646e2e73696d706c6569636f6e732e6f72672f4769744875622f324141354530" width="30" height="30" alt="Projects icon" style="vertical-align:middle"> Projects</a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax" aria-label="LinkedIn"><img src="https://camo.githubusercontent.com/f2a85e93d3fdbc286d130b42cd58ca108baa13796b69a25d90ccb2dc1ce94cd2/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f676c696e636b65722f746865737667406d61696e2f7075626c69632f69636f6e732f6c696e6b6564696e2f64656661756c742e737667" width="30" height="30" alt="LinkedIn icon" style="vertical-align:middle"> LinkedIn</a>
-</p>
+<table align="center" border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center" width="180">
+<a href="https://nothassan.com"><img src="https://camo.githubusercontent.com/c41cb5a5918edfc2313630998d0e91fb2c813b8e0557c7ad62974ca3c073bf9c/68747470733a2f2f63646e2e73696d706c6569636f6e732e6f72672f476f6f676c654368726f6d652f313943394235" width="28" height="28" alt="Portfolio icon"><br><strong>Portfolio</strong></a>
+</td>
+<td align="center" width="180">
+<a href="https://github.com/MrHassaanX?tab=repositories"><img src="https://camo.githubusercontent.com/31dea0f099611d2092149bc39368efb9bd0ebcd34630dbafb6b18850c4db346c/68747470733a2f2f63646e2e73696d706c6569636f6e732e6f72672f4769744875622f324141354530" width="28" height="28" alt="Projects icon"><br><strong>Projects</strong></a>
+</td>
+<td align="center" width="180">
+<a href="https://www.linkedin.com/in/mrstax"><img src="https://camo.githubusercontent.com/f2a85e93d3fdbc286d130b42cd58ca108baa13796b69a25d90ccb2dc1ce94cd2/68747470733a2f2f63646e2e6a7364656c6976722e6e6574/gh/glincker/thesvg@main/public/icons/linkedin/default.svg" width="28" height="28" alt="LinkedIn icon"><br><strong>LinkedIn</strong></a>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -49,7 +57,30 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack">
 
-<p align="center"><img src="https://skillicons.dev/icons?i=java,py,php,html,css,js,ts,nextjs,nodejs,mysql,docker,kubernetes,fastapi,supabase,tailwind,gradle,rust,express,postgres,sqlite,figma,go&amp;perline=11&amp;theme=dark" alt="Java, Python, PHP, HTML, CSS, JavaScript, TypeScript, Next.js, Node.js, MySQL, Docker, Kubernetes, FastAPI, Supabase, Tailwind CSS, Gradle, Rust, Express.js, PostgreSQL, SQLite, Figma, and Go"></p>
+<div align="center">
+
+<strong>LANGUAGES</strong><br>
+<img src="https://skillicons.dev/icons?i=java,py,php,go,rust&amp;theme=dark" alt="Java, Python, PHP, Go, Rust"><br><br>
+
+<strong>WEB FUNDAMENTALS</strong><br>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript"><br><br>
+
+<strong>JAVASCRIPT ECOSYSTEM</strong><br>
+<img src="https://skillicons.dev/icons?i=nextjs,nodejs,express&amp;theme=dark" alt="Next.js, Node.js, Express.js"><br><br>
+
+<strong>FRAMEWORKS &amp; STYLING</strong><br>
+<img src="https://skillicons.dev/icons?i=fastapi,tailwind&amp;theme=dark" alt="FastAPI, Tailwind CSS"><br><br>
+
+<strong>DATABASES &amp; BACKEND</strong><br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase&amp;theme=dark" alt="MySQL, PostgreSQL, SQLite, Supabase"><br><br>
+
+<strong>DEVOPS &amp; BUILD TOOLS</strong><br>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,gradle&amp;theme=dark" alt="Docker, Kubernetes, Gradle"><br><br>
+
+<strong>DESIGN</strong><br>
+<img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" alt="Figma">
+
+</div>
 
 ---
 
