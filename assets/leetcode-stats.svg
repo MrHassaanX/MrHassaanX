@@ -1,43 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
-<title id="title">LEETCODE</title><desc id="desc">THINK · TRACE · SOLVE</desc><defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131B"/><stop offset=".55" stop-color="#0D1C24"/><stop offset="1" stop-color="#071A19"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="t d"><title id="t">Leetcode</title><desc id="d">THINK · TRACE · SOLVE</desc><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131B"/><stop offset=".58" stop-color="#0D1C24"/><stop offset="1" stop-color="#071A19"/></linearGradient>
 <linearGradient id="brand"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
-<linearGradient id="shine"><stop stop-color="#2AA5E0" stop-opacity="0"/><stop offset=".5" stop-color="#19C9B5" stop-opacity=".25"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#17313B" stroke-width=".7"/></pattern>
-<filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+<filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
-<style>
-@keyframes dash{to{stroke-dashoffset:-64}}
-@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
-@keyframes sweep{from{transform:translateX(-220px)}to{transform:translateX(1500px)}}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-.flow{stroke-dasharray:6 9;animation:dash 5s linear infinite}
-.pulse{animation:pulse 2.4s ease-in-out infinite}
-.float{transform-box:fill-box;transform-origin:center;animation:bob 5s ease-in-out infinite}
-.scan{animation:sweep 12s linear infinite}
-@media(prefers-reduced-motion:reduce){.flow,.pulse,.float,.scan{animation:none!important}}
-</style>
-<rect width="1300" height="128" rx="18" fill="url(#bg)"/>
-<rect width="1300" height="128" rx="18" fill="url(#grid)" opacity=".8"/>
-<rect x="1" y="1" width="1298" height="126" rx="17" fill="none" stroke="#25434B" stroke-width="2"/>
-<rect class="scan" x="-220" y="2" width="220" height="124" fill="url(#shine)" opacity=".7"/>
-
-<text x="58" y="28" fill="#55DEC9" font-family="Consolas,monospace" font-size="10" letter-spacing="1.8">PROBLEM SOLVING / 01</text>
-<text x="56" y="68" fill="#F5FAFB" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1.6">LEETCODE</text>
-<text x="59" y="96" fill="#D7E5E9" font-family="Consolas,monospace" font-size="12.5" letter-spacing="1.2">THINK · TRACE · SOLVE</text>
-<path d="M56 111H470" stroke="#29434B" stroke-width="1.5"/><path class="flow" d="M56 111H470" stroke="url(#brand)" stroke-width="2"/>
-<rect x="650" y="18" width="372" height="92" rx="13" fill="#08161D" stroke="#2B505A" stroke-width="1.5"/>
-<circle cx="670" cy="34" r="3" fill="#2AA5E0"/><circle cx="682" cy="34" r="3" fill="#19C9B5"/><circle cx="694" cy="34" r="3" fill="#2FBF71"/>
-<text x="714" y="39" fill="#7E9AA4" font-family="Consolas,monospace" font-size="10" letter-spacing="1">SOLUTION.TS</text>
-<path d="M668 49h336" stroke="#19343D" stroke-width="1"/>
-<text x="669" y="68" fill="#19C9B5" font-family="Consolas,monospace" font-size="13">function solve(input) {</text>
-<text x="686" y="86" fill="#B6CBD1" font-family="Consolas,monospace" font-size="12">  choose the pattern</text>
-<text x="686" y="102" fill="#B6CBD1" font-family="Consolas,monospace" font-size="12">  return the solution;</text>
-<text x="1002" y="102" text-anchor="end" fill="#19C9B5" font-family="Consolas,monospace" font-size="13">}</text>
-<rect class="pulse" x="986" y="91" width="2.5" height="12" rx="1" fill="#2FBF71"/>
-<rect x="1044" y="18" width="180" height="92" rx="13" fill="#0A1920" stroke="#2B505A" stroke-width="1.5"/>
-<circle cx="1134" cy="64" r="31" fill="none" stroke="#19343D" stroke-width="7"/>
-<path d="M1134 33a31 31 0 0 1 28 18" fill="none" stroke="url(#brand)" stroke-width="7" stroke-linecap="round" stroke-dasharray="34 160"><animate attributeName="stroke-dashoffset" values="0;-194" dur="5s" repeatCount="indefinite"/></path>
-<path d="M1124 61l-9 8 9 8M1144 61l9 8-9 8" fill="none" stroke="#D7E5E9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle class="pulse" cx="1134" cy="64" r="3" fill="#2FBF71"/>
-</svg>
+<style>@keyframes dash{to{stroke-dashoffset:-90}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}@keyframes sweep{from{transform:translateX(-130px)}to{transform:translateX(340px)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}.flow{stroke-dasharray:8 11;animation:dash 5s linear infinite}.spin{transform-box:fill-box;transform-origin:center;animation:spin 10s linear infinite}.pulse{animation:pulse 2s ease-in-out infinite}.scan{animation:sweep 4s ease-in-out infinite}.float{transform-box:fill-box;transform-origin:center;animation:bob 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.flow,.spin,.pulse,.scan,.float{animation:none!important}}</style>
+<rect width="1300" height="128" rx="18" fill="url(#bg)"/><rect width="1300" height="128" rx="18" fill="url(#grid)" opacity=".78"/><rect x="1" y="1" width="1298" height="126" rx="17" fill="none" stroke="#25434B" stroke-width="2"/>
+<rect x="42" y="31" width="66" height="66" rx="17" fill="#08171E" stroke="#2B5963" stroke-width="1.5"/>
+<path d="M58 54l17-11 17 11v23L75 88 58 77zM58 54l17 10 17-10M75 64v24" fill="none" stroke="url(#brand)" stroke-width="2" stroke-linejoin="round"/>
+<text x="136" y="39" fill="#55DEC9" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="2">PROBLEM SOLVING / 01</text>
+<text x="134" y="72" fill="#F5FAFB" font-family="Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="1.3">Leetcode</text>
+<text x="138" y="97" fill="#D7E5E9" font-family="Consolas,monospace" font-size="12" letter-spacing="1.2">THINK · TRACE · SOLVE</text>
+<rect x="692" y="18" width="535" height="92" rx="13" fill="#08171E" stroke="#28505A" stroke-width="1.5"/>
+<circle cx="712" cy="34" r="3" fill="#2AA5E0"/><circle cx="724" cy="34" r="3" fill="#19C9B5"/><circle cx="736" cy="34" r="3" fill="#2FBF71"/>
+<text x="758" y="38" fill="#8CA8B0" font-family="Consolas,monospace" font-size="9" letter-spacing="1.7">SOLUTION / ACTIVE</text>
+<path d="M708 47h500" stroke="#1B353D" stroke-width="1"/>
+<text x="712" y="68" fill="#19C9B5" font-family="Consolas,monospace" font-size="13">function solve(input) {</text>
+<text x="730" y="87" fill="#C8D9DE" font-family="Consolas,monospace" font-size="12">find the pattern · build the answer</text>
+<text x="712" y="103" fill="#8CA8B0" font-family="Consolas,monospace" font-size="12">return result;</text>
+<rect class="pulse" x="811" y="94" width="2.5" height="12" rx="1" fill="#2FBF71"/>
+<path d="M1188 97l10-10 10 10" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
