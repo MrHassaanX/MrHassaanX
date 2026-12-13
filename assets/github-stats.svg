@@ -1,57 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
 <title id="title">GITHUB ACTIVITY</title>
-<desc id="desc">ACTIVITY   STREAKS   MILESTONES — $ git status</desc>
+<desc id="desc">A wide animated commit graph with connected branches and active contribution nodes.</desc>
 <defs>
-  <linearGradient id="github-bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/>
-  </linearGradient>
-  <linearGradient id="github-g" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/>
-  </linearGradient>
-  <pattern id="github-dots" width="10" height="10" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.05" fill="#75DCD2" opacity=".28"/>
-  </pattern>
+  <linearGradient id="github-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/></linearGradient>
+  <linearGradient id="github-g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+  <linearGradient id="github-line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9" stop-opacity=".2"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82" stop-opacity=".35"/></linearGradient>
+  <pattern id="github-dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#75DCD2" opacity=".2"/></pattern>
   <clipPath id="github-frame"><rect x="1" y="1" width="1298" height="126" rx="16"/></clipPath>
 </defs>
 <style>
-  @keyframes github-slide { 0%,100% { transform:translateX(0);opacity:.24 } 50% { transform:translateX(-22px);opacity:.56 } }
-  @keyframes github-blink { 0%,48% {opacity:1} 50%,100% {opacity:.12} }
-  @keyframes github-dash { to { stroke-dashoffset:-128 } }
-  .github-texture { animation:github-slide 9s ease-in-out infinite }
-  .github-cursor { animation:github-blink 1.05s steps(2,end) infinite }
-  .github-baseline { stroke-dasharray:12 16; animation:github-dash 8s linear infinite }
-  @media(prefers-reduced-motion:reduce) {
-    .github-texture,.github-cursor,.github-baseline { animation:none!important }
-  }
+@keyframes github-dash{to{stroke-dashoffset:-180}}
+@keyframes github-pulse{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes github-flow{0%{transform:translateX(-150px);opacity:0}15%{opacity:.8}85%{opacity:.7}100%{transform:translateX(300px);opacity:0}}
+.github-path{stroke-dasharray:8 12;animation:github-dash 8s linear infinite}
+.github-node{animation:github-pulse 2.8s ease-in-out infinite}
+.github-packet{animation:github-flow 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.github-path,.github-node,.github-packet{animation:none!important}}
 </style>
 <g clip-path="url(#github-frame)">
   <rect width="1300" height="128" rx="16" fill="url(#github-bg)"/>
   <rect x="2" y="2" width="1296" height="124" rx="15" fill="none" stroke="#31515A" stroke-width="1.5"/>
+  <rect x="748" y="2" width="450" height="124" fill="url(#github-dots)" opacity=".45"/>
   <path d="M18 42V18h36M1246 18h36v24M18 86v24h36M1246 110h36V86" fill="none" stroke="url(#github-g)" stroke-width="1.7" opacity=".85"/>
-  <rect class="github-texture" x="748" y="2" width="450" height="124" fill="url(#github-dots)"/>
-  <path d="M744 2 670 126M792 2 718 126" stroke="#2D7E87" stroke-width="1" opacity=".22"/>
   <rect x="40" y="35" width="4" height="58" rx="2" fill="url(#github-g)"/>
   <rect x="67" y="31" width="64" height="64" rx="15" fill="#101F26" stroke="url(#github-g)" stroke-opacity=".72" stroke-width="1.25"/>
   <text x="99" y="70" text-anchor="middle" fill="url(#github-g)" font-family="Consolas,monospace" font-size="16" font-weight="700">004</text>
   <text x="160" y="61" fill="#F3F7F8" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.7">GITHUB ACTIVITY</text>
   <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">ACTIVITY &#183; STREAKS &#183; MILESTONES</text>
-  <text x="834" y="69" fill="#B7D3D5" font-family="Consolas,monospace" font-size="15">$ git status</text>
-  <rect class="github-cursor" x="948" y="55" width="8" height="19" rx="1" fill="#15B8C0"/>
-  <rect x="1080" y="24" width="148" height="80" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.2"/>
-  <g transform="translate(1154 64)">
-    <path d="M-53 25H53M-53-23H53" fill="none" stroke="#285761" stroke-width="1" stroke-dasharray="2 5" opacity=".75"/>
-    <g fill="#0D4851" stroke="url(#github-g)" stroke-width="1.2">
-      <rect x="-45" y="2" width="12" height="23" rx="2"/>
-      <rect x="-27" y="-7" width="12" height="32" rx="2" fill="#0E6366"/>
-      <rect x="-9" y="-17" width="12" height="42" rx="2" fill="#107B73"/>
-      <rect x="9" y="-1" width="12" height="26" rx="2" fill="#0E6366"/>
-      <rect x="27" y="-13" width="12" height="38" rx="2" fill="#128B79"/>
+
+  <g transform="translate(780 0)">
+    <text x="0" y="24" fill="#B7D3D5" font-family="Consolas,monospace" font-size="12" letter-spacing=".6">$ git log --graph</text>
+    <rect class="github-node" x="151" y="11" width="7" height="14" rx="1" fill="#15B8C0" opacity=".85"/>
+    <path d="M0 95H452" stroke="#20414A" stroke-width="1" opacity=".8"/>
+    <path d="M26 84C65 84 66 53 110 53S151 84 196 84 245 47 285 47s42 28 82 28 42-30 85-30" fill="none" stroke="#20414A" stroke-width="8" stroke-linecap="round" opacity=".3"/>
+    <path d="M26 84C65 84 66 53 110 53S151 84 196 84 245 47 285 47s42 28 82 28 42-30 85-30" fill="none" stroke="url(#github-g)" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="github-path" d="M26 84C65 84 66 53 110 53S151 84 196 84 245 47 285 47s42 28 82 28 42-30 85-30" fill="none" stroke="#DDFBF4" stroke-width="1.1" opacity=".8"/>
+    <path d="M110 53C132 53 136 32 161 32s31 15 49 15M285 47C307 47 314 23 338 23s26 14 43 14" fill="none" stroke="#1D7F83" stroke-width="1.8" stroke-linecap="round"/>
+    <g fill="#071B22" stroke="url(#github-g)" stroke-width="2">
+      <circle cx="26" cy="84" r="6.5"/><circle cx="110" cy="53" r="7"/><circle cx="196" cy="84" r="6.5"/>
+      <circle cx="285" cy="47" r="7"/><circle cx="367" cy="75" r="6.5"/><circle cx="452" cy="45" r="7"/>
     </g>
-    <path d="M-39-5 -21-14 -3-23 15-10 33-29" fill="none" stroke="#DFFBF4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M25-29h8v8" fill="none" stroke="#15B8C0" stroke-width="1.8" stroke-linecap="round"/>
-    <circle class="github-cursor" cx="33" cy="-29" r="3.5" fill="#00AC82"/>
+    <g class="github-node" fill="#DDFBF4">
+      <circle cx="110" cy="53" r="2.2"/><circle cx="285" cy="47" r="2.2"/><circle cx="452" cy="45" r="2.2"/>
+    </g>
+    <g fill="#0C3B43" stroke="#187B80" stroke-width="1">
+      <rect x="48" y="101" width="12" height="5" rx="1"/><rect x="66" y="96" width="12" height="10" rx="1"/>
+      <rect x="84" y="98" width="12" height="8" rx="1"/><rect x="102" y="91" width="12" height="15" rx="1"/>
+      <rect x="120" y="96" width="12" height="10" rx="1"/><rect x="138" y="89" width="12" height="17" rx="1"/>
+      <rect x="156" y="93" width="12" height="13" rx="1"/><rect x="174" y="86" width="12" height="20" rx="1"/>
+    </g>
+    <rect class="github-packet" x="20" y="40" width="90" height="2" rx="1" fill="url(#github-g)"/>
   </g>
-  <path d="M1070 40h10m-10 48h10m148-48h9m-9 48h9" stroke="#285761" stroke-width="1.2"/>
-  <path class="github-baseline" d="M70 111H1228" fill="none" stroke="url(#github-g)" stroke-width="1.2" opacity=".72"/>
+  <path d="M70 111H1228" fill="none" stroke="#254A52" stroke-width="1" opacity=".55"/>
 </g>
 </svg>

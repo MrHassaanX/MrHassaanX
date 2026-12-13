@@ -1,54 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
 <title id="title">TECH STACK</title>
-<desc id="desc">TOOLS I USE TO SHIP — $ tools --list</desc>
+<desc id="desc">Four equally weighted animated technology categories: code, web, data and cloud infrastructure.</desc>
 <defs>
-  <linearGradient id="stack-bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/>
-  </linearGradient>
-  <linearGradient id="stack-g" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/>
-  </linearGradient>
-  <pattern id="stack-dots" width="10" height="10" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.05" fill="#75DCD2" opacity=".28"/>
-  </pattern>
+  <linearGradient id="stack-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/></linearGradient>
+  <linearGradient id="stack-g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+  <linearGradient id="stack-tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102F39"/><stop offset="1" stop-color="#091B23"/></linearGradient>
+  <pattern id="stack-dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#75DCD2" opacity=".2"/></pattern>
   <clipPath id="stack-frame"><rect x="1" y="1" width="1298" height="126" rx="16"/></clipPath>
 </defs>
 <style>
-  @keyframes stack-slide { 0%,100% { transform:translateX(0);opacity:.24 } 50% { transform:translateX(-22px);opacity:.56 } }
-  @keyframes stack-blink { 0%,48% {opacity:1} 50%,100% {opacity:.12} }
-  @keyframes stack-dash { to { stroke-dashoffset:-128 } }
-  .stack-texture { animation:stack-slide 9s ease-in-out infinite }
-  .stack-cursor { animation:stack-blink 1.05s steps(2,end) infinite }
-  .stack-baseline { stroke-dasharray:12 16; animation:stack-dash 8s linear infinite }
-  @media(prefers-reduced-motion:reduce) {
-    .stack-texture,.stack-cursor,.stack-baseline { animation:none!important }
-  }
+@keyframes stack-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes stack-glow{0%,100%{opacity:.6}50%{opacity:1}}
+@keyframes stack-sweep{0%{transform:translateX(-130px);opacity:0}20%{opacity:.8}80%{opacity:.65}100%{transform:translateX(500px);opacity:0}}
+.stack-tile{animation:stack-float 4.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.stack-tile:nth-of-type(2){animation-delay:-1.1s}
+.stack-tile:nth-of-type(3){animation-delay:-2.2s}
+.stack-tile:nth-of-type(4){animation-delay:-3.3s}
+.stack-icon{animation:stack-glow 3.1s ease-in-out infinite}
+.stack-sweep{animation:stack-sweep 9s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.stack-tile,.stack-icon,.stack-sweep{animation:none!important}}
 </style>
 <g clip-path="url(#stack-frame)">
   <rect width="1300" height="128" rx="16" fill="url(#stack-bg)"/>
   <rect x="2" y="2" width="1296" height="124" rx="15" fill="none" stroke="#31515A" stroke-width="1.5"/>
+  <rect x="748" y="2" width="450" height="124" fill="url(#stack-dots)" opacity=".42"/>
   <path d="M18 42V18h36M1246 18h36v24M18 86v24h36M1246 110h36V86" fill="none" stroke="url(#stack-g)" stroke-width="1.7" opacity=".85"/>
-  <rect class="stack-texture" x="748" y="2" width="450" height="124" fill="url(#stack-dots)"/>
-  <path d="M744 2 670 126M792 2 718 126" stroke="#2D7E87" stroke-width="1" opacity=".22"/>
   <rect x="40" y="35" width="4" height="58" rx="2" fill="url(#stack-g)"/>
   <rect x="67" y="31" width="64" height="64" rx="15" fill="#101F26" stroke="url(#stack-g)" stroke-opacity=".72" stroke-width="1.25"/>
   <text x="99" y="70" text-anchor="middle" fill="url(#stack-g)" font-family="Consolas,monospace" font-size="16" font-weight="700">003</text>
   <text x="160" y="61" fill="#F3F7F8" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.7">TECH STACK</text>
   <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">TOOLS I USE TO SHIP</text>
-  <text x="834" y="69" fill="#B7D3D5" font-family="Consolas,monospace" font-size="15">$ tools --list</text>
-  <rect class="stack-cursor" x="966" y="55" width="8" height="19" rx="1" fill="#15B8C0"/>
-  <rect x="1080" y="24" width="148" height="80" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.2"/>
-  <g transform="translate(1154 64)">
-    <rect x="-38" y="-27" width="76" height="54" rx="9" fill="#0D2B34" stroke="url(#stack-g)" stroke-width="1.8"/>
-    <rect x="-29" y="-19" width="58" height="38" rx="5" fill="#071A20" stroke="#2A6870" stroke-width="1"/>
-    <g stroke="url(#stack-g)" stroke-width="2" stroke-linecap="round">
-      <path d="M-25-35v8m16-8v8m16-8v8m16-8v8M-25 27v8m16-8v8m16-8v8m16-8v8"/>
-      <path d="M-47-18h9m-9 12h9m-9 12h9m-9 12h9M38-18h9m-9 12h9m-9 12h9m-9 12h9"/>
-    </g>
-    <path d="m-16-8-11 8 11 8m32-16 11 8-11 8m-2-26L-5 26" fill="none" stroke="#E5FBF7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle class="stack-cursor" cx="25" cy="-15" r="3" fill="#00AC82"/>
+  <text x="770" y="19" fill="#B7D3D5" font-family="Consolas,monospace" font-size="10" letter-spacing="1.2">$ stack --overview</text>
+  <g class="stack-tile">
+    <rect x="770" y="28" width="100" height="78" rx="10" fill="url(#stack-tile)" stroke="#267888" stroke-width="1.25"/>
+    <path d="M770 48h100" stroke="#285761" stroke-width="1"/>
+    <path class="stack-icon" d="m810 61-12 9 12 9m20-18 12 9-12 9m-4-25-12 32" fill="none" stroke="url(#stack-g)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="820" y="96" text-anchor="middle" fill="#9CC6C8" font-family="Consolas,monospace" font-size="8.5" letter-spacing="1.1">CODE</text>
   </g>
-  <path d="M1070 40h10m-10 48h10m148-48h9m-9 48h9" stroke="#285761" stroke-width="1.2"/>
-  <path class="stack-baseline" d="M70 111H1228" fill="none" stroke="url(#stack-g)" stroke-width="1.2" opacity=".72"/>
+  <g class="stack-tile">
+    <rect x="884" y="28" width="100" height="78" rx="10" fill="url(#stack-tile)" stroke="#267888" stroke-width="1.25"/>
+    <path d="M884 48h100" stroke="#285761" stroke-width="1"/>
+    <g class="stack-icon" stroke="url(#stack-g)" fill="none" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="909" y="57" width="50" height="25" rx="3"/>
+      <path d="M909 64h50M918 61h2m5 0h2m5 0h2M914 70h39m-39 6h28"/>
+    </g>
+    <text x="934" y="96" text-anchor="middle" fill="#9CC6C8" font-family="Consolas,monospace" font-size="8.5" letter-spacing="1.1">WEB</text>
+  </g>
+  <g class="stack-tile">
+    <rect x="998" y="28" width="100" height="78" rx="10" fill="url(#stack-tile)" stroke="#267888" stroke-width="1.25"/>
+    <path d="M998 48h100" stroke="#285761" stroke-width="1"/>
+    <g class="stack-icon" stroke="url(#stack-g)" fill="none" stroke-width="1.8">
+      <ellipse cx="1048" cy="60" rx="22" ry="7"/>
+      <path d="M1026 60v18c0 4 10 7 22 7s22-3 22-7V60M1026 69c0 4 10 7 22 7s22-3 22-7"/>
+    </g>
+    <text x="1048" y="96" text-anchor="middle" fill="#9CC6C8" font-family="Consolas,monospace" font-size="8.5" letter-spacing="1.1">DATA</text>
+  </g>
+  <g class="stack-tile">
+    <rect x="1112" y="28" width="100" height="78" rx="10" fill="url(#stack-tile)" stroke="#267888" stroke-width="1.25"/>
+    <path d="M1112 48h100" stroke="#285761" stroke-width="1"/>
+    <path class="stack-icon" d="M1145 79h33a10 10 0 0 0 1-20 15 15 0 0 0-28-2 11 11 0 0 0-6 22Z" fill="none" stroke="url(#stack-g)" stroke-width="2" stroke-linejoin="round"/>
+    <text x="1162" y="96" text-anchor="middle" fill="#9CC6C8" font-family="Consolas,monospace" font-size="8.5" letter-spacing="1.1">CLOUD</text>
+  </g>
+  <rect class="stack-sweep" x="760" y="27" width="100" height="80" rx="10" fill="url(#stack-g)" opacity=".12"/>
+  <path d="M70 111H1228" fill="none" stroke="#254A52" stroke-width="1" opacity=".55"/>
 </g>
 </svg>

@@ -1,62 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
 <title id="title">GITHUB CONTRIBUTIONS</title>
-<desc id="desc">3D contribution calendar and space-shooter game — $ calendar --show</desc>
+<desc id="desc">An animated isometric contribution calendar with a small space shooter moving across the same scene.</desc>
 <defs>
-  <linearGradient id="contrib-bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/>
-  </linearGradient>
-  <linearGradient id="contrib-g" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/>
-  </linearGradient>
-  <pattern id="contrib-dots" width="10" height="10" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.05" fill="#75DCD2" opacity=".28"/>
-  </pattern>
+  <linearGradient id="contrib-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/></linearGradient>
+  <linearGradient id="contrib-g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+  <linearGradient id="contrib-face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C5360"/><stop offset="1" stop-color="#08232E"/></linearGradient>
+  <pattern id="contrib-dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#75DCD2" opacity=".2"/></pattern>
   <clipPath id="contrib-frame"><rect x="1" y="1" width="1298" height="126" rx="16"/></clipPath>
 </defs>
 <style>
-  @keyframes contrib-slide { 0%,100% { transform:translateX(0);opacity:.24 } 50% { transform:translateX(-22px);opacity:.56 } }
-  @keyframes contrib-blink { 0%,48% {opacity:1} 50%,100% {opacity:.12} }
-  @keyframes contrib-dash { to { stroke-dashoffset:-128 } }
-  .contrib-texture { animation:contrib-slide 9s ease-in-out infinite }
-  .contrib-cursor { animation:contrib-blink 1.05s steps(2,end) infinite }
-  .contrib-baseline { stroke-dasharray:12 16; animation:contrib-dash 8s linear infinite }
-  @media(prefers-reduced-motion:reduce) {
-    .contrib-texture,.contrib-cursor,.contrib-baseline { animation:none!important }
-  }
+@keyframes contrib-dash{to{stroke-dashoffset:-150}}
+@keyframes contrib-pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes contrib-ship{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-4px)}}
+@keyframes contrib-streak{0%{opacity:0;transform:translateX(-18px)}30%,80%{opacity:.85}100%{opacity:0;transform:translateX(18px)}}
+.contrib-tiles{animation:contrib-dash 12s linear infinite}
+.contrib-pulse{animation:contrib-pulse 2.5s ease-in-out infinite}
+.contrib-ship{animation:contrib-ship 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.contrib-streak{animation:contrib-streak 2.2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.contrib-tiles,.contrib-pulse,.contrib-ship,.contrib-streak{animation:none!important}}
 </style>
 <g clip-path="url(#contrib-frame)">
   <rect width="1300" height="128" rx="16" fill="url(#contrib-bg)"/>
   <rect x="2" y="2" width="1296" height="124" rx="15" fill="none" stroke="#31515A" stroke-width="1.5"/>
+  <rect x="748" y="2" width="450" height="124" fill="url(#contrib-dots)" opacity=".42"/>
   <path d="M18 42V18h36M1246 18h36v24M18 86v24h36M1246 110h36V86" fill="none" stroke="url(#contrib-g)" stroke-width="1.7" opacity=".85"/>
-  <rect class="contrib-texture" x="748" y="2" width="450" height="124" fill="url(#contrib-dots)"/>
-  <path d="M744 2 670 126M792 2 718 126" stroke="#2D7E87" stroke-width="1" opacity=".22"/>
   <rect x="40" y="35" width="4" height="58" rx="2" fill="url(#contrib-g)"/>
   <rect x="67" y="31" width="64" height="64" rx="15" fill="#101F26" stroke="url(#contrib-g)" stroke-opacity=".72" stroke-width="1.25"/>
   <text x="99" y="70" text-anchor="middle" fill="url(#contrib-g)" font-family="Consolas,monospace" font-size="16" font-weight="700">006</text>
   <text x="160" y="61" fill="#F3F7F8" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.7">GITHUB CONTRIBUTIONS</text>
-  <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">3D CONTRIBUTION CALENDAR · SPACE SHOOTER</text>
-  <text x="834" y="69" fill="#B7D3D5" font-family="Consolas,monospace" font-size="15">$ calendar --show</text>
-  <rect class="contrib-cursor" x="993" y="55" width="8" height="19" rx="1" fill="#15B8C0"/>
-  <rect x="1080" y="24" width="148" height="80" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.2"/>
-  <g transform="translate(1151 64)">
-    <path d="M-49-12-13-32 23-12-13 9Z" fill="#123E47" stroke="url(#contrib-g)" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M-49-12-13 9v39l-36-21Z" fill="#0A2A34" stroke="#26717A" stroke-width="1.4" stroke-linejoin="round"/>
-    <path d="M-13 9 23-12v39l-36 21Z" fill="#0D3540" stroke="#26717A" stroke-width="1.4" stroke-linejoin="round"/>
-    <g fill="#15B8C0" stroke="#76E5D5" stroke-width=".7">
-      <path d="m-40-12 8-5 8 5-8 5Z"/>
-      <path d="m-22-22 8-5 8 5-8 5Z" fill="#0B7F7B"/>
-      <path d="m-22-1 8-5 8 5-8 5Z" fill="#0C9181"/>
-      <path d="m-40 1 8-5 8 5-8 5Z" fill="#0C666A"/>
-      <path d="m-22 20 8-5 8 5-8 5Z" fill="#0C9181"/>
+  <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">3D CONTRIBUTION CALENDAR &#183; SPACE SHOOTER</text>
+
+  <g transform="translate(810 0)">
+    <text x="0" y="24" fill="#B7D3D5" font-family="Consolas,monospace" font-size="12">$ calendar --show</text>
+    <path d="M12 104H430" stroke="#21464D" stroke-width="1" opacity=".8"/>
+    <g transform="translate(990 46)">
+      <path d="M-66 5-7 38 87-15 29-49Z" fill="#061B24" stroke="#1F7680" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M-66 5-7 38v24l-59-33Z" fill="#092631" stroke="#1C6770" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M-7 38 87-15V9L-7 62Z" fill="url(#contrib-face)" stroke="#1C6770" stroke-width="1.2" stroke-linejoin="round"/>
+      <path class="contrib-tiles" d="M-66 5-7 38 87-15 29-49Z" fill="none" stroke="url(#contrib-g)" stroke-width="1.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+      <g><polygon points="-10,-16 0,-22 10,-16 0,-10" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="2,-11 12,-17 22,-11 12,-5" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="14,-6 24,-12 34,-6 24,0" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="26,-1 36,-7 46,-1 36,5" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="38,4 48,-2 58,4 48,10" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="50,9 60,3 70,9 60,15" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="62,14 72,8 82,14 72,20" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="74,19 84,13 94,19 84,25" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-22,-11 -12,-17 -2,-11 -12,-5" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-10,-6 0,-12 10,-6 0,0" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="2,-1 12,-7 22,-1 12,5" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="14,4 24,-2 34,4 24,10" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="26,9 36,3 46,9 36,15" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="38,14 48,8 58,14 48,20" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="50,19 60,13 70,19 60,25" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="62,24 72,18 82,24 72,30" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-34,-6 -24,-12 -14,-6 -24,0" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-22,-1 -12,-7 -2,-1 -12,5" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-10,4 0,-2 10,4 0,10" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="2,9 12,3 22,9 12,15" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="14,14 24,8 34,14 24,20" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="26,19 36,13 46,19 36,25" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="38,24 48,18 58,24 48,30" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="50,29 60,23 70,29 60,35" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-46,-1 -36,-7 -26,-1 -36,5" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-34,4 -24,-2 -14,4 -24,10" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-22,9 -12,3 -2,9 -12,15" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-10,14 0,8 10,14 0,20" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="2,19 12,13 22,19 12,25" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="14,24 24,18 34,24 24,30" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="26,29 36,23 46,29 36,35" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="38,34 48,28 58,34 48,40" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-58,4 -48,-2 -38,4 -48,10" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-46,9 -36,3 -26,9 -36,15" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-34,14 -24,8 -14,14 -24,20" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-22,19 -12,13 -2,19 -12,25" fill="#16A58F" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="-10,24 0,18 10,24 0,30" fill="#0B4852" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="2,29 12,23 22,29 12,35" fill="#11877D" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="14,34 24,28 34,34 24,40" fill="#0B3642" stroke="#49B9AE" stroke-width=".65" opacity=".96"/><polygon points="26,39 36,33 46,39 36,45" fill="#0D6870" stroke="#49B9AE" stroke-width=".65" opacity=".96"/></g>
+      <path d="M-66 5-7 38v24" fill="none" stroke="#45B8B0" stroke-width="1.4"/>
     </g>
-    <g transform="translate(44 -14)">
-      <path d="M0-22 13 16 1 9-11 16Z" fill="#0B2932" stroke="url(#contrib-g)" stroke-width="1.8" stroke-linejoin="round"/>
-      <path d="M0-13V8" stroke="#E0FAF4" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M-4 17 0 27 4 17" fill="none" stroke="#15B8C0" stroke-width="1.7" stroke-linecap="round"/>
-      <circle class="contrib-cursor" cx="0" cy="-17" r="2.8" fill="#00AC82"/>
+    <g class="contrib-ship" transform="translate(1164 61)">
+      <path d="M0-25 15 17 1 9-13 17Z" fill="#0C2D37" stroke="url(#contrib-g)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M0-17 5 6 0 2-5 6Z" fill="#DDFBF4"/>
+      <path d="M-10 9-17 22-5 17M10 9 17 22 5 17" fill="none" stroke="#15B8C0" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="contrib-streak" d="M0 22v17m-5-12 5 13 5-13" fill="none" stroke="#00AC82" stroke-width="2" stroke-linecap="round"/>
+      <circle class="contrib-pulse" cx="0" cy="-29" r="3" fill="#00AC82"/>
     </g>
+    <g fill="#8EE8DA" opacity=".78">
+      <path d="m1090 18 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+      <circle cx="1210" cy="26" r="2"/><circle cx="1228" cy="87" r="1.7"/><circle cx="1084" cy="88" r="1.5"/>
+    </g>
+    <path d="M1112 85h22m-11-11v22" stroke="#15B8C0" stroke-width="1" opacity=".55"/>
   </g>
-  <path d="M1070 40h10m-10 48h10m148-48h9m-9 48h9" stroke="#285761" stroke-width="1.2"/>
-  <path class="contrib-baseline" d="M70 111H1228" fill="none" stroke="url(#contrib-g)" stroke-width="1.2" opacity=".72"/>
+  <path d="M70 111H1228" fill="none" stroke="#254A52" stroke-width="1" opacity=".55"/>
 </g>
 </svg>
