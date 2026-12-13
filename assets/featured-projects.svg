@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
-<title id="title">FEATURED PROJECTS</title><desc id="desc">IDEAS · BUILDS · OPEN SOURCE</desc><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc"><title id="title">FEATURED PROJECTS</title><desc id="desc">IDEAS · BUILDS · OPEN SOURCE</desc><defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131B"/><stop offset=".55" stop-color="#0D1C24"/><stop offset="1" stop-color="#071A19"/></linearGradient>
 <linearGradient id="brand"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#10313A"/><stop offset="1" stop-color="#0A1A21"/></linearGradient>
 <linearGradient id="shine"><stop stop-color="#2AA5E0" stop-opacity="0"/><stop offset=".5" stop-color="#19C9B5" stop-opacity=".25"/><stop offset="1" stop-color="#2FBF71" stop-opacity="0"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#17313B" stroke-width=".7"/></pattern>
 <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
 <style>
-@keyframes dash{to{stroke-dashoffset:-64}}
-@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-72}}
+@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}
 @keyframes sweep{from{transform:translateX(-220px)}to{transform:translateX(1500px)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-.flow{stroke-dasharray:6 9;animation:dash 5s linear infinite}
-.pulse{animation:pulse 2.4s ease-in-out infinite}
+.flow{stroke-dasharray:7 10;animation:dash 5s linear infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
 .float{transform-box:fill-box;transform-origin:center;animation:bob 5s ease-in-out infinite}
 .scan{animation:sweep 12s linear infinite}
 @media(prefers-reduced-motion:reduce){.flow,.pulse,.float,.scan{animation:none!important}}
@@ -21,26 +21,25 @@
 <rect width="1300" height="128" rx="18" fill="url(#grid)" opacity=".8"/>
 <rect x="1" y="1" width="1298" height="126" rx="17" fill="none" stroke="#25434B" stroke-width="2"/>
 <rect class="scan" x="-220" y="2" width="220" height="124" fill="url(#shine)" opacity=".7"/>
-
 <text x="58" y="28" fill="#55DEC9" font-family="Consolas,monospace" font-size="10" letter-spacing="1.8">WORK / SELECTED</text>
 <text x="56" y="68" fill="#F5FAFB" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1.6">FEATURED PROJECTS</text>
 <text x="59" y="96" fill="#D7E5E9" font-family="Consolas,monospace" font-size="12.5" letter-spacing="1.2">IDEAS · BUILDS · OPEN SOURCE</text>
-<path d="M56 111H470" stroke="#29434B" stroke-width="1.5"/><path class="flow" d="M56 111H470" stroke="url(#brand)" stroke-width="2"/>
+<path d="M56 111H465" stroke="#29434B" stroke-width="1.5"/><path class="flow" d="M56 111H465" stroke="url(#brand)" stroke-width="2"/><path d="M688 91l174-63 129 22-170 66z" fill="#091A21" stroke="#21434C" stroke-width="1.4"/>
+<path d="M688 91l133 25 170-66M821 116V92" fill="none" stroke="#1B3942" stroke-width="1.2"/>
 <g class="float">
-<rect x="648" y="24" width="166" height="80" rx="13" fill="#0A1920" stroke="#28505A" stroke-width="1.4"/>
-<circle cx="666" cy="38" r="3" fill="#2AA5E0"/><circle cx="677" cy="38" r="3" fill="#19C9B5"/><circle cx="688" cy="38" r="3" fill="#2FBF71"/>
-<rect x="663" y="51" width="48" height="39" rx="7" fill="#102730"/><path d="M673 78l10-16 9 12 7-8 6 12z" fill="none" stroke="#19C9B5" stroke-width="2"/><path d="M720 57h78M720 67h61M720 77h68M720 87h48" stroke="#46717C" stroke-width="3" stroke-linecap="round"/>
+<path d="M726 65l33-19 33 19v31l-33 18-33-18z" fill="url(#glass)" stroke="#2AA5E0" stroke-width="1.8"/>
+<path d="M726 65l33 20 33-20M759 85v29" fill="none" stroke="#2AA5E0" stroke-width="1.5"/>
+<path d="M743 64l16-9 16 9-16 10z" fill="#173945" stroke="#67D8DA" stroke-width="1.3"/>
 </g>
-<g class="float" style="animation-delay:-1.6s">
-<rect x="835" y="16" width="170" height="88" rx="13" fill="#0A1920" stroke="#28505A" stroke-width="1.4"/>
-<rect x="850" y="29" width="139" height="10" rx="5" fill="#112A32"/><circle cx="858" cy="34" r="2" fill="#19C9B5"/>
-<rect x="850" y="48" width="62" height="42" rx="7" fill="#102730"/><path d="M859 80l12-17 10 10 8-8 15 15" fill="none" stroke="url(#brand)" stroke-width="2"/>
-<rect x="921" y="48" width="68" height="18" rx="6" fill="#132D35"/><rect x="921" y="72" width="68" height="18" rx="6" fill="#132D35"/><circle cx="932" cy="57" r="4" fill="#2AA5E0"/><circle cx="932" cy="81" r="4" fill="#2FBF71"/><path d="M942 57h37M942 81h30" stroke="#89A6AF" stroke-width="2" stroke-linecap="round"/>
+<g class="float" style="animation-delay:-1.7s">
+<path d="M900 42l50-14 41 22-4 39-49 19-40-25z" fill="url(#glass)" stroke="#19C9B5" stroke-width="1.8"/>
+<path d="M900 42l39 21 52-13M939 63v45" fill="none" stroke="#19C9B5" stroke-width="1.5"/>
+<path d="M920 48l19 10 19-5" fill="none" stroke="#A7F1DF" stroke-width="2" stroke-linecap="round"/>
+<circle class="pulse" cx="992" cy="50" r="3" fill="#2FBF71"/>
 </g>
 <g class="float" style="animation-delay:-3s">
-<rect x="1026" y="24" width="176" height="80" rx="13" fill="#0A1920" stroke="#28505A" stroke-width="1.4"/>
-<path d="M1042 85h145M1042 50h145" stroke="#19343D" stroke-width="1"/>
-<path d="M1045 78l26-13 23 7 24-24 22 13 22-8 20 13" fill="none" stroke="url(#brand)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle class="pulse" cx="1118" cy="48" r="3" fill="#19C9B5"/><circle class="pulse" cx="1160" cy="53" r="3" fill="#2FBF71"/>
+<path d="M1061 58l47-26 77 15v39l-48 25-76-15z" fill="url(#glass)" stroke="#2FBF71" stroke-width="1.8"/>
+<path d="M1061 58l76 14 48-25M1137 72v39" fill="none" stroke="#2FBF71" stroke-width="1.5"/>
+<path d="M1083 64l23-13 19 4-22 13zM1090 82l23-12M1119 88l23-12" fill="none" stroke="#B2F5D6" stroke-width="1.8" stroke-linecap="round"/>
 </g>
-</svg>
+<circle class="pulse" cx="1110" cy="24" r="2.5" fill="#2AA5E0"/><circle class="pulse" cx="1200" cy="99" r="2.5" fill="#2FBF71"/></svg>
