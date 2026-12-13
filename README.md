@@ -96,7 +96,7 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 
 <div align="center">
 <img src="./assets/leetcode-stats.svg" width="100%" alt="Leetcode stats">
-<p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="Leetcode stats in the blue, teal, and green brand palette"></a></p>
+<p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="./assets/leetcode-heatmap.svg" width="100%" alt="LeetCode contest rating, problem-solving stats, and yearly submission heatmap"></a></p>
 </div>
 
 ---

@@ -1,0 +1,37 @@
+name: LeetCode Card
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/leetcode-card.yml"
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - uses: Sagargupta16/leetcode-card-action@v1
+        with:
+          username: MrHassaanX
+          theme: github-dark
+          accent: "#19C9B5"
+          heatmap: true
+          output: assets/leetcode-heatmap.svg
+
+      - name: Commit the card if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/leetcode-heatmap.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update LeetCode heatmap"
+          git push
