@@ -2,20 +2,12 @@
 
 <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Hassaan — Developer, Programmer, Gamer">
 
+<p align="center"><em>Creative mind. Clean code. Better experiences.</em></p>
+
 <p align="center">
-<a href="https://nothassan.com"><img src="https://img.shields.io/badge/PORTFOLIO-1677FF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mrstax"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-&nbsp;&nbsp;
-<a href="https://instagram.com/_ha.zzy__"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
-&nbsp;&nbsp;
-<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
-&nbsp;&nbsp;
-<a href="mailto:asushassaan016@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-&nbsp;&nbsp;
-<a href="https://buymeacoffee.com/mrstax"><img src="https://img.shields.io/badge/BUY_ME_A_COFFEE-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
-&nbsp;&nbsp;
-<a href="https://discord.dog/761530359849812010"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
+<a href="https://www.linkedin.com/in/mrstax">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://instagram.com/_ha.zzy__">Instagram</a>
 </p>
 
 </div>
