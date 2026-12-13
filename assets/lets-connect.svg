@@ -28,7 +28,9 @@
 <text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">LET'S CONNECT</text>
 <text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">GOOD IDEAS START WITH A CONVERSATION</text>
 
-<g transform="translate(820 80)">
+<text x="842" y="31" fill="#8EDFD4" font-family="Consolas,monospace" font-size="12" letter-spacing="1.1">$ ping mrstax.com</text>
+<rect x="978" y="20" width="6" height="13" rx="1" fill="#15B8C0"><animate attributeName="opacity" values="1;.15;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<g transform="translate(820 90)">
 <path d="M0 0C65-48 133-48 200 0S335 48 400 0" fill="none" stroke="#254C55" stroke-width="2"/>
 <path class="connect-dash" d="M0 0C65-48 133-48 200 0S335 48 400 0" fill="none" stroke="url(#connect-brand)" stroke-width="2.2"/>
 <path d="M0 0 95-33M200 0 295 33" fill="none" stroke="#285761" stroke-width="1.2" stroke-dasharray="3 7"/>
