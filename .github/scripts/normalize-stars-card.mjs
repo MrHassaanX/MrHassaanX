@@ -5,14 +5,14 @@ const targetRatio = 1.7;
 const marker = 'data-stars-height-normalized="true"';
 
 let svg = fs.readFileSync(file, "utf8");
-const rootMatch = /<svg\\b[^>]*>/.exec(svg);
+const rootMatch = /<svg\b[^>]*>/.exec(svg);
 if (!rootMatch) throw new Error("Could not find the root SVG element.");
 
 const rootStart = rootMatch.index;
 const root = rootMatch[0];
 const rootEnd = rootStart + root.length;
-const widthMatch = root.match(/\\bwidth="([0-9.]+)"/);
-const heightMatch = root.match(/\\bheight="([0-9.]+)"/);
+const widthMatch = root.match(/\bwidth="([0-9.]+)"/);
+const heightMatch = root.match(/\bheight="([0-9.]+)"/);
 if (!widthMatch || !heightMatch) throw new Error("The stars SVG has no numeric width/height.");
 
 const width = Number(widthMatch[1]);
@@ -42,8 +42,8 @@ if (!svg.includes(marker)) {
 }
 
 const updatedRoot = root
-  .replace(/\\bheight="[0-9.]+"/, 'height="' + targetHeight + '"')
-  .replace(/\\bviewBox="[^"]+"/, 'viewBox="0 0 ' + width + " " + targetHeight + '"');
+  .replace(/\bheight="[0-9.]+"/, 'height="' + targetHeight + '"')
+  .replace(/\bviewBox="[^"]+"/, 'viewBox="0 0 ' + width + " " + targetHeight + '"');
 
 svg = svg.slice(0, rootStart) + updatedRoot + svg.slice(rootEnd);
 fs.writeFileSync(file, svg, "utf8");
