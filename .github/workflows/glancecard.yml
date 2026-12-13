@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/glancecard.yml"
       - ".github/scripts/generate-language-card.mjs"
+      - ".github/scripts/normalize-stars-card.mjs"
       - "README.md"
   schedule:
     - cron: "27 * * * *"
@@ -28,6 +29,8 @@ jobs:
           sections: stars
           theme: both
           time-zone: Asia/Kolkata
+      - name: Normalize GitHub stars card dimensions
+        run: node .github/scripts/normalize-stars-card.mjs
       - name: Generate top-language SVG
         run: node .github/scripts/generate-language-card.mjs
         env:
