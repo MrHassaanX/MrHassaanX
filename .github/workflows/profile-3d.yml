@@ -21,16 +21,15 @@ jobs:
       - name: Match the 3D calendar background to the game
         run: |
           python - <<'PY'
+          import re
           from pathlib import Path
 
           path = Path("profile-3d-contrib/profile-night-green.svg")
           svg = path.read_text()
-          old = ".fill-bg { fill: #0D1117; }"
-          new = ".fill-bg { fill: #0C141A; }"
-          if old in svg:
-              svg = svg.replace(old, new, 1)
-          elif new not in svg:
-              raise SystemExit("Expected 3D calendar background rule was not found")
+          pattern = r'(<rect x="0" y="0" width="1280" height="850" fill=")#00000f("></rect>)'
+          svg, replacements = re.subn(pattern, r'\g<1>#0C141A\2', svg, count=1)
+          if replacements == 0 and 'width="1280" height="850" fill="#0C141A"' not in svg:
+              raise SystemExit("Expected 3D calendar background rectangle was not found")
           path.write_text(svg)
           PY
 
