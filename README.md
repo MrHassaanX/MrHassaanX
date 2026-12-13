@@ -14,9 +14,11 @@
 
 <img src="./assets/about-me.svg" width="100%" alt="About me">
 
-I’m <font color="#2AA5E0"><strong>Mohammed Hassaan</strong></font>, also known as <font color="#19C9B5"><strong>Mr.Stax</strong></font>. I love working with cloud technologies, building cloud-based projects, and exploring how things work behind the scenes. I’m also learning Rust to build new applications, alongside working with Java, Python, PHP, and web technologies.
+<p align="center">
+I’m <img src="./assets/mohammed-hassaan.svg" height="20" alt="Mohammed Hassaan">, also known as <img src="./assets/mr-stax.svg" height="20" alt="Mr.Stax">. I love working with cloud technologies, building cloud-based projects, and exploring how things work behind the scenes. I’m also learning Rust to build new applications, alongside working with Java, Python, PHP, and web technologies.
+</p>
 
-<p><code>FUN FACT · I’m usually the funny one in the room. 😄</code></p>
+<p align="center"><em>Fun fact: I’m usually the funny one in the room. 😄</em></p>
 
 ---
 
