@@ -26,7 +26,7 @@
 <rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#stack-brand)"/>
 <text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">ENGINEERING  /  TOOLKIT</text>
 <text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">TECH STACK</text>
-<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">LANGUAGES  /  FRAMEWORKS  /  SYSTEMS</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">LANGUAGES  /  FRAMEWORKS  /  SYSTEMS</text><svg x="740" y="20" width="500" height="120" viewBox="752 15 491 130" preserveAspectRatio="xMidYMid meet" overflow="hidden">
 
 <g>
 <path d="M752 80H885M1115 80h128M800 39h92v41m-92 41h92V80m223-41h-80v41m80 41h-80V80" fill="none" stroke="#254D56" stroke-width="1.5"/>
@@ -42,4 +42,4 @@
 </g>
 <path d="M870 27h-34l-10 10h-38m82 96h-42l-10-10h-38m300-86h35l10-10h36m-81 106h42l10-10h38" fill="none" stroke="#285761" stroke-width="1.2"/>
 </g>
-</g></svg>
+</svg></g></svg>

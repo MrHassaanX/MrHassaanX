@@ -26,7 +26,7 @@
 <rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#contrib-brand)"/>
 <text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">ACTIVITY  /  CONTRIBUTIONS</text>
 <text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">CONTRIBUTIONS</text>
-<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">SHOW UP  /  BUILD  /  KEEP MOVING</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">SHOW UP  /  BUILD  /  KEEP MOVING</text><svg x="740" y="20" width="500" height="120" viewBox="765 35 470 94" preserveAspectRatio="xMidYMid meet" overflow="hidden">
 
 <g transform="translate(765 35)">
 <path d="M0 94H470" stroke="#264B53" stroke-width="1.2"/>
@@ -34,4 +34,4 @@
 <path class="contrib-dash" d="M0 109C65 109 65 95 130 95S195 109 260 109 325 95 390 95 435 109 470 109" fill="none" stroke="url(#contrib-brand)" stroke-width="2"/>
 <circle class="contrib-pulse" cx="470" cy="109" r="3.5" fill="#00AC82"/>
 </g>
-</g></svg>
+</svg></g></svg>
