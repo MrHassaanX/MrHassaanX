@@ -1,49 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
-<title id="title">LET'S CONNECT</title>
-<desc id="desc">OPEN TO IDEAS   COLLABORATION   BUILDS — $ ping mrstax.com</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="160" viewBox="0 0 1300 160" role="img" aria-labelledby="title desc">
+<title id="title">Let's Connect</title><desc id="desc">GOOD IDEAS START WITH A CONVERSATION</desc>
 <defs>
-  <linearGradient id="connect-bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/>
-  </linearGradient>
-  <linearGradient id="connect-g" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/>
-  </linearGradient>
-  <pattern id="connect-dots" width="10" height="10" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.05" fill="#75DCD2" opacity=".28"/>
-  </pattern>
-  <clipPath id="connect-frame"><rect x="1" y="1" width="1298" height="126" rx="16"/></clipPath>
+<linearGradient id="connect-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
+<linearGradient id="connect-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+<linearGradient id="connect-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#15B8C0" stop-opacity=".25"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
+<radialGradient id="connect-aura"><stop stop-color="#0B8F88" stop-opacity=".22"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
+<pattern id="connect-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
+<clipPath id="connect-clip"><rect x="1" y="1" width="1298" height="158" rx="19"/></clipPath>
 </defs>
 <style>
-  @keyframes connect-slide { 0%,100% { transform:translateX(0);opacity:.24 } 50% { transform:translateX(-22px);opacity:.56 } }
-  @keyframes connect-blink { 0%,48% {opacity:1} 50%,100% {opacity:.12} }
-  @keyframes connect-dash { to { stroke-dashoffset:-128 } }
-  .connect-texture { animation:connect-slide 9s ease-in-out infinite }
-  .connect-cursor { animation:connect-blink 1.05s steps(2,end) infinite }
-  .connect-baseline { stroke-dasharray:12 16; animation:connect-dash 8s linear infinite }
-  @media(prefers-reduced-motion:reduce) {
-    .connect-texture,.connect-cursor,.connect-baseline { animation:none!important }
-  }
+@keyframes connect-dash{to{stroke-dashoffset:-180}}
+@keyframes connect-pulse{0%,100%{opacity:.32}50%{opacity:.95}}
+@keyframes connect-sweep{0%{transform:translateX(-250px);opacity:0}16%{opacity:.65}84%{opacity:.45}100%{transform:translateX(580px);opacity:0}}
+@keyframes connect-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.connect-dash{stroke-dasharray:7 11;animation:connect-dash 10s linear infinite}
+.connect-pulse{animation:connect-pulse 3.2s ease-in-out infinite}
+.connect-sweep{animation:connect-sweep 10s ease-in-out infinite}
+.connect-float{animation:connect-float 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.connect-dash,.connect-pulse,.connect-sweep,.connect-float{animation:none!important}}
 </style>
-<g clip-path="url(#connect-frame)">
-  <rect width="1300" height="128" rx="16" fill="url(#connect-bg)"/>
-  <rect x="2" y="2" width="1296" height="124" rx="15" fill="none" stroke="#31515A" stroke-width="1.5"/>
-  <path d="M18 42V18h36M1246 18h36v24M18 86v24h36M1246 110h36V86" fill="none" stroke="url(#connect-g)" stroke-width="1.7" opacity=".85"/>
-  <rect class="connect-texture" x="748" y="2" width="450" height="124" fill="url(#connect-dots)"/>
-  <path d="M744 2 670 126M792 2 718 126" stroke="#2D7E87" stroke-width="1" opacity=".22"/>
-  <rect x="40" y="35" width="4" height="58" rx="2" fill="url(#connect-g)"/>
-  <rect x="67" y="31" width="64" height="64" rx="15" fill="#101F26" stroke="url(#connect-g)" stroke-opacity=".72" stroke-width="1.25"/>
-  <text x="99" y="70" text-anchor="middle" fill="url(#connect-g)" font-family="Consolas,monospace" font-size="16" font-weight="700">007</text>
-  <text x="160" y="61" fill="#F3F7F8" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.7">LET'S CONNECT</text>
-  <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">OPEN TO IDEAS &#183; COLLABORATION &#183; BUILDS</text>
-  <text x="834" y="69" fill="#B7D3D5" font-family="Consolas,monospace" font-size="15">$ ping mrstax.com</text>
-  <rect class="connect-cursor" x="993" y="55" width="8" height="19" rx="1" fill="#15B8C0"/>
-  <path d="M1083 26h70l10 10h78M1083 102h54l10-10h94" fill="none" stroke="#285761" stroke-width="1" opacity=".42"/>
-  <rect x="1090" y="29" width="70" height="70" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.1"/>
-  <g transform="translate(1125 64)"><path d="M-16-12 13 11M-16 12 13-11" stroke="#2B5D66" stroke-width="1.8"/>
-<circle cx="-18" cy="-13" r="7" fill="#0A2028" stroke="#058EB9" stroke-width="2"/>
-<circle cx="-18" cy="13" r="7" fill="#0A2028" stroke="#15B8C0" stroke-width="2"/>
-<circle cx="17" cy="0" r="9" fill="#0A2028" stroke="#00AC82" stroke-width="2"/>
-<circle cx="17" cy="0" r="3" fill="#DFFBF4"/></g>
-  <path class="connect-baseline" d="M70 111H1228" fill="none" stroke="url(#connect-g)" stroke-width="1.2" opacity=".72"/>
+<g clip-path="url(#connect-clip)">
+<rect width="1300" height="160" rx="20" fill="url(#connect-bg)"/><rect width="1300" height="160" fill="url(#connect-grid)" opacity=".56"/>
+<ellipse cx="1030" cy="80" rx="340" ry="155" fill="url(#connect-aura)"/><rect x="1" y="1" width="1298" height="158" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
+<path d="M24 45V22H58M1242 22h34v23M24 115v23h34M1242 138h34v-23" fill="none" stroke="url(#connect-brand)" stroke-width="1.6" opacity=".78"/>
+<rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#connect-brand)"/>
+<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">OPEN CHANNEL  /  07</text>
+<text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">LET'S CONNECT</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">GOOD IDEAS START WITH A CONVERSATION</text>
+
+<g transform="translate(820 80)">
+<path d="M0 0C65-48 133-48 200 0S335 48 400 0" fill="none" stroke="#254C55" stroke-width="2"/>
+<path class="connect-dash" d="M0 0C65-48 133-48 200 0S335 48 400 0" fill="none" stroke="url(#connect-brand)" stroke-width="2.2"/>
+<path d="M0 0 95-33M200 0 295 33" fill="none" stroke="#285761" stroke-width="1.2" stroke-dasharray="3 7"/>
+<g transform="translate(0 0)"><circle r="22" fill="#081B21" stroke="#28646D" stroke-width="1.5"/><path d="M-10-7h20v15h-20zM-10-6l10 8 10-8" fill="none" stroke="url(#connect-brand)" stroke-width="1.8"/><circle class="connect-pulse" cx="20" cy="-17" r="3.5" fill="#058EB9"/></g>
+<g transform="translate(200 0)"><circle r="22" fill="#081B21" stroke="#28646D" stroke-width="1.5"/><circle class="connect-pulse" r="11" fill="none" stroke="#15B8C0" stroke-width="1.5"/><circle r="4" fill="#15B8C0"/></g>
+<g transform="translate(400 0)"><circle r="22" fill="#081B21" stroke="#28646D" stroke-width="1.5"/><path d="M-9-10h18v20h-18zM-5-5h10m-10 5h10m-10 5h10" fill="none" stroke="url(#connect-brand)" stroke-width="1.6" stroke-linecap="round"/><circle class="connect-pulse" cx="-20" cy="17" r="3.5" fill="#00AC82"/></g>
+<g><rect x="-8" y="-7" width="16" height="14" rx="2" fill="#0A1B21" stroke="#D7F7EF" stroke-width="1.2"/><path d="M-7-6 0 0 7-6" fill="none" stroke="#15B8C0" stroke-width="1.1"/><animateMotion dur="4.6s" repeatCount="indefinite" rotate="auto" path="M0 0C65-48 133-48 200 0S335 48 400 0"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.6s" repeatCount="indefinite"/></g>
 </g>
-</svg>
+</g></svg>

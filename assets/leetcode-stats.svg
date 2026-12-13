@@ -1,46 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="title desc">
-<title id="title">LEETCODE</title>
-<desc id="desc">THINK   OPTIMIZE   SOLVE — $ leetcode --solve</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="160" viewBox="0 0 1300 160" role="img" aria-labelledby="title desc">
+<title id="title">LeetCode</title><desc id="desc">REASON  /  TRACE  /  REFINE</desc>
 <defs>
-  <linearGradient id="leet-bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#06131A"/><stop offset=".55" stop-color="#0B1D25"/><stop offset="1" stop-color="#071A1B"/>
-  </linearGradient>
-  <linearGradient id="leet-g" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#058EB9"/><stop offset=".52" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/>
-  </linearGradient>
-  <pattern id="leet-dots" width="10" height="10" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.05" fill="#75DCD2" opacity=".28"/>
-  </pattern>
-  <clipPath id="leet-frame"><rect x="1" y="1" width="1298" height="126" rx="16"/></clipPath>
+<linearGradient id="leet-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
+<linearGradient id="leet-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+<linearGradient id="leet-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#15B8C0" stop-opacity=".25"/><stop offset="1" stop-color="#00AC82" stop-opacity="0"/></linearGradient>
+<radialGradient id="leet-aura"><stop stop-color="#0B8F88" stop-opacity=".22"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
+<pattern id="leet-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
+<clipPath id="leet-clip"><rect x="1" y="1" width="1298" height="158" rx="19"/></clipPath>
 </defs>
 <style>
-  @keyframes leet-slide { 0%,100% { transform:translateX(0);opacity:.24 } 50% { transform:translateX(-22px);opacity:.56 } }
-  @keyframes leet-blink { 0%,48% {opacity:1} 50%,100% {opacity:.12} }
-  @keyframes leet-dash { to { stroke-dashoffset:-128 } }
-  .leet-texture { animation:leet-slide 9s ease-in-out infinite }
-  .leet-cursor { animation:leet-blink 1.05s steps(2,end) infinite }
-  .leet-baseline { stroke-dasharray:12 16; animation:leet-dash 8s linear infinite }
-  @media(prefers-reduced-motion:reduce) {
-    .leet-texture,.leet-cursor,.leet-baseline { animation:none!important }
-  }
+@keyframes leet-dash{to{stroke-dashoffset:-180}}
+@keyframes leet-pulse{0%,100%{opacity:.32}50%{opacity:.95}}
+@keyframes leet-sweep{0%{transform:translateX(-250px);opacity:0}16%{opacity:.65}84%{opacity:.45}100%{transform:translateX(580px);opacity:0}}
+@keyframes leet-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.leet-dash{stroke-dasharray:7 11;animation:leet-dash 10s linear infinite}
+.leet-pulse{animation:leet-pulse 3.2s ease-in-out infinite}
+.leet-sweep{animation:leet-sweep 10s ease-in-out infinite}
+.leet-float{animation:leet-float 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.leet-dash,.leet-pulse,.leet-sweep,.leet-float{animation:none!important}}
 </style>
-<g clip-path="url(#leet-frame)">
-  <rect width="1300" height="128" rx="16" fill="url(#leet-bg)"/>
-  <rect x="2" y="2" width="1296" height="124" rx="15" fill="none" stroke="#31515A" stroke-width="1.5"/>
-  <path d="M18 42V18h36M1246 18h36v24M18 86v24h36M1246 110h36V86" fill="none" stroke="url(#leet-g)" stroke-width="1.7" opacity=".85"/>
-  <rect class="leet-texture" x="748" y="2" width="450" height="124" fill="url(#leet-dots)"/>
-  <path d="M744 2 670 126M792 2 718 126" stroke="#2D7E87" stroke-width="1" opacity=".22"/>
-  <rect x="40" y="35" width="4" height="58" rx="2" fill="url(#leet-g)"/>
-  <rect x="67" y="31" width="64" height="64" rx="15" fill="#101F26" stroke="url(#leet-g)" stroke-opacity=".72" stroke-width="1.25"/>
-  <text x="99" y="70" text-anchor="middle" fill="url(#leet-g)" font-family="Consolas,monospace" font-size="16" font-weight="700">005</text>
-  <text x="160" y="61" fill="#F3F7F8" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.7">LEETCODE</text>
-  <text x="163" y="89" fill="#8EDFD4" font-family="Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">THINK &#183; OPTIMIZE &#183; SOLVE</text>
-  <text x="834" y="69" fill="#B7D3D5" font-family="Consolas,monospace" font-size="15">$ leetcode --solve</text>
-  <rect class="leet-cursor" x="1002" y="55" width="8" height="19" rx="1" fill="#15B8C0"/>
-  <path d="M1083 26h70l10 10h78M1083 102h54l10-10h94" fill="none" stroke="#285761" stroke-width="1" opacity=".42"/>
-  <rect x="1090" y="29" width="70" height="70" rx="12" fill="#0B1B22" stroke="#315E67" stroke-width="1.1"/>
-  <g transform="translate(1125 64)"><path d="m-9-17-16 17 16 17M9-17 25 0 9 17" fill="none" stroke="url(#leet-g)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-3-5h6m-6 10h6" stroke="#DFFBF4" stroke-width="1.4" stroke-linecap="round"/></g>
-  <path class="leet-baseline" d="M70 111H1228" fill="none" stroke="url(#leet-g)" stroke-width="1.2" opacity=".72"/>
+<g clip-path="url(#leet-clip)">
+<rect width="1300" height="160" rx="20" fill="url(#leet-bg)"/><rect width="1300" height="160" fill="url(#leet-grid)" opacity=".56"/>
+<ellipse cx="1030" cy="80" rx="340" ry="155" fill="url(#leet-aura)"/><rect x="1" y="1" width="1298" height="158" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
+<path d="M24 45V22H58M1242 22h34v23M24 115v23h34M1242 138h34v-23" fill="none" stroke="url(#leet-brand)" stroke-width="1.6" opacity=".78"/>
+<rect x="48" y="37" width="3" height="86" rx="1.5" fill="url(#leet-brand)"/>
+<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">PROBLEM SOLVING  /  01</text>
+<text x="68" y="94" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="1">LEETCODE</text>
+<text x="72" y="122" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.35">REASON  /  TRACE  /  REFINE</text>
+
+<g>
+<rect x="710" y="18" width="535" height="124" rx="13" fill="#0A2028" stroke="#28545C" stroke-width="1.4"/>
+<path d="M710 47H1245" stroke="#24464E" stroke-width="1"/>
+<circle cx="730" cy="32" r="3" fill="#058EB9"/><circle cx="742" cy="32" r="3" fill="#15B8C0"/><circle cx="754" cy="32" r="3" fill="#00AC82"/>
+<text x="779" y="36" fill="#88ADB3" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">SOLUTION TRACE</text>
+<g font-family="Consolas,monospace" font-size="12">
+<text x="732" y="69" fill="#73949C">01</text><text x="761" y="69" fill="#15B8C0">function</text><text x="823" y="69" fill="#E2F2F0">solve(input) {</text>
+<text x="732" y="91" fill="#73949C">02</text><text x="761" y="91" fill="#C6DCDD">  find the pattern</text>
+<text x="732" y="113" fill="#73949C">03</text><text x="761" y="113" fill="#00AC82">  return</text><text x="819" y="113" fill="#E2F2F0">result;</text>
 </g>
-</svg>
+<rect class="leet-pulse" x="877" y="103" width="2.5" height="13" rx="1" fill="#DFFBF5"/>
+<g transform="translate(1120 83)">
+<path d="M-55 0H-25M-25 0 0-27M-25 0 0 27M0-27H39M0 27H39" fill="none" stroke="#28545D" stroke-width="1.5"/>
+<path class="leet-dash" d="M-55 0H-25M-25 0 0-27M-25 0 0 27M0-27H39M0 27H39" fill="none" stroke="url(#leet-brand)" stroke-width="1.8"/>
+<circle cx="-55" cy="0" r="5" fill="#0B252D" stroke="#058EB9" stroke-width="2"/><circle cx="-25" cy="0" r="5" fill="#0B252D" stroke="#15B8C0" stroke-width="2"/>
+<circle class="leet-pulse" cx="0" cy="-27" r="5" fill="#0B252D" stroke="#15B8C0" stroke-width="2"/><circle class="leet-pulse" cx="0" cy="27" r="5" fill="#0B252D" stroke="#00AC82" stroke-width="2"/>
+<circle cx="39" cy="-27" r="4" fill="#00AC82"/><circle cx="39" cy="27" r="4" fill="#058EB9"/>
+</g>
+</g>
+</g></svg>
