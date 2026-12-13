@@ -1,22 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="128" viewBox="0 0 1300 128" role="img" aria-labelledby="t d"><title id="t">Leetcode</title><desc id="d">THINK · TRACE · SOLVE</desc><defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131B"/><stop offset=".58" stop-color="#0D1C24"/><stop offset="1" stop-color="#071A19"/></linearGradient>
-<linearGradient id="brand"><stop stop-color="#2AA5E0"/><stop offset=".52" stop-color="#19C9B5"/><stop offset="1" stop-color="#2FBF71"/></linearGradient>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#17313B" stroke-width=".7"/></pattern>
-<filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="150" viewBox="0 0 1300 150" role="img" aria-labelledby="t d">
+<title id="t">LeetCode</title>
+<desc id="d">An animated algorithm workspace with code, a solution trace, and connected nodes.</desc>
+<defs>
+  <linearGradient id="l-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131A"/><stop offset=".58" stop-color="#0B2028"/><stop offset="1" stop-color="#061A19"/></linearGradient>
+  <linearGradient id="l-brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#058EB9"/><stop offset=".5" stop-color="#15B8C0"/><stop offset="1" stop-color="#00AC82"/></linearGradient>
+  <linearGradient id="l-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0D2931"/><stop offset="1" stop-color="#081920"/></linearGradient>
+  <radialGradient id="l-aura"><stop stop-color="#0B8F88" stop-opacity=".2"/><stop offset="1" stop-color="#06131A" stop-opacity="0"/></radialGradient>
+  <pattern id="l-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1A3941" stroke-width=".7"/></pattern>
 </defs>
-<style>@keyframes dash{to{stroke-dashoffset:-90}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}@keyframes sweep{from{transform:translateX(-130px)}to{transform:translateX(340px)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}.flow{stroke-dasharray:8 11;animation:dash 5s linear infinite}.spin{transform-box:fill-box;transform-origin:center;animation:spin 10s linear infinite}.pulse{animation:pulse 2s ease-in-out infinite}.scan{animation:sweep 4s ease-in-out infinite}.float{transform-box:fill-box;transform-origin:center;animation:bob 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.flow,.spin,.pulse,.scan,.float{animation:none!important}}</style>
-<rect width="1300" height="128" rx="18" fill="url(#bg)"/><rect width="1300" height="128" rx="18" fill="url(#grid)" opacity=".78"/><rect x="1" y="1" width="1298" height="126" rx="17" fill="none" stroke="#25434B" stroke-width="2"/>
-<rect x="42" y="31" width="66" height="66" rx="17" fill="#08171E" stroke="#2B5963" stroke-width="1.5"/>
-<path d="M58 54l17-11 17 11v23L75 88 58 77zM58 54l17 10 17-10M75 64v24" fill="none" stroke="url(#brand)" stroke-width="2" stroke-linejoin="round"/>
-<text x="136" y="39" fill="#55DEC9" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="2">PROBLEM SOLVING / 01</text>
-<text x="134" y="72" fill="#F5FAFB" font-family="Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="1.3">Leetcode</text>
-<text x="138" y="97" fill="#D7E5E9" font-family="Consolas,monospace" font-size="12" letter-spacing="1.2">THINK · TRACE · SOLVE</text>
-<rect x="692" y="18" width="535" height="92" rx="13" fill="#08171E" stroke="#28505A" stroke-width="1.5"/>
-<circle cx="712" cy="34" r="3" fill="#2AA5E0"/><circle cx="724" cy="34" r="3" fill="#19C9B5"/><circle cx="736" cy="34" r="3" fill="#2FBF71"/>
-<text x="758" y="38" fill="#8CA8B0" font-family="Consolas,monospace" font-size="9" letter-spacing="1.7">SOLUTION / ACTIVE</text>
-<path d="M708 47h500" stroke="#1B353D" stroke-width="1"/>
-<text x="712" y="68" fill="#19C9B5" font-family="Consolas,monospace" font-size="13">function solve(input) {</text>
-<text x="730" y="87" fill="#C8D9DE" font-family="Consolas,monospace" font-size="12">find the pattern · build the answer</text>
-<text x="712" y="103" fill="#8CA8B0" font-family="Consolas,monospace" font-size="12">return result;</text>
-<rect class="pulse" x="811" y="94" width="2.5" height="12" rx="1" fill="#2FBF71"/>
-<path d="M1188 97l10-10 10 10" fill="none" stroke="#2FBF71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<style>
+@keyframes l-cursor{0%,48%{opacity:1}49%,100%{opacity:0}}
+@keyframes l-path{to{stroke-dashoffset:-90}}
+@keyframes l-pulse{0%,100%{opacity:.32}50%{opacity:1}}
+@keyframes l-sweep{0%{transform:translateX(-180px);opacity:0}18%{opacity:.65}85%{opacity:.4}100%{transform:translateX(540px);opacity:0}}
+.l-cursor{animation:l-cursor 1.1s steps(2,end) infinite}
+.l-path{stroke-dasharray:5 7;animation:l-path 7s linear infinite}
+.l-pulse{animation:l-pulse 2.5s ease-in-out infinite}
+.l-sweep{animation:l-sweep 8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.l-cursor,.l-path,.l-pulse,.l-sweep{animation:none!important}}
+</style>
+<rect width="1300" height="150" rx="20" fill="url(#l-bg)"/>
+<rect width="1300" height="150" fill="url(#l-grid)" opacity=".55"/>
+<ellipse cx="1030" cy="72" rx="380" ry="155" fill="url(#l-aura)"/>
+<rect x="1" y="1" width="1298" height="148" rx="19" fill="none" stroke="#25464D" stroke-width="1.7"/>
+<path d="M24 43V22H58M1242 22h34v21M24 107v21H58M1242 128h34v-21" fill="none" stroke="url(#l-brand)" stroke-width="1.6" opacity=".78"/>
+<rect x="48" y="34" width="3" height="82" rx="1.5" fill="url(#l-brand)"/>
+<text x="70" y="47" fill="#73DED1" font-family="Consolas,monospace" font-size="10" font-weight="700" letter-spacing="3">PROBLEM SOLVING / 01</text>
+<text x="68" y="91" fill="#F2FAF9" font-family="Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="1.1">LEETCODE</text>
+<text x="72" y="118" fill="#B1C9CC" font-family="Consolas,monospace" font-size="12" letter-spacing="1.6">REASON  /  TRACE  /  REFINE</text>
+<rect x="700" y="18" width="535" height="114" rx="13" fill="url(#l-panel)" stroke="#28545C" stroke-width="1.4"/>
+<path d="M700 45H1235" stroke="#24464E" stroke-width="1"/>
+<circle cx="720" cy="32" r="3" fill="#058EB9"/><circle cx="732" cy="32" r="3" fill="#15B8C0"/><circle cx="744" cy="32" r="3" fill="#00AC82"/>
+<text x="768" y="36" fill="#88ADB3" font-family="Consolas,monospace" font-size="9" letter-spacing="1.6">SOLUTION TRACE  /  JAVA</text>
+<g font-family="Consolas,monospace" font-size="12">
+  <text x="724" y="68" fill="#7A9BA2">01</text><text x="754" y="68" fill="#15B8C0">function</text><text x="818" y="68" fill="#E2F2F0">solve(input) {</text>
+  <text x="724" y="88" fill="#7A9BA2">02</text><text x="754" y="88" fill="#B9D1D2">  find the pattern</text>
+  <text x="724" y="108" fill="#7A9BA2">03</text><text x="754" y="108" fill="#00AC82">  return</text><text x="812" y="108" fill="#E2F2F0">result;</text>
+</g>
+<rect class="l-cursor" x="874" y="98" width="2.5" height="13" rx="1" fill="#DFFBF5"/>
+<g transform="translate(1103 79)">
+  <path d="M-58 0H-24M-24 0 0-29M-24 0 0 29M0-29H36M0 29H36" fill="none" stroke="#28545D" stroke-width="1.3"/>
+  <path class="l-path" d="M-58 0H-24M-24 0 0-29M-24 0 0 29M0-29H36M0 29H36" fill="none" stroke="url(#l-brand)" stroke-width="1.8"/>
+  <circle cx="-58" cy="0" r="5" fill="#0B252D" stroke="#058EB9" stroke-width="2"/>
+  <circle cx="-24" cy="0" r="5" fill="#0B252D" stroke="#15B8C0" stroke-width="2"/>
+  <circle class="l-pulse" cx="0" cy="-29" r="5" fill="#0B252D" stroke="#15B8C0" stroke-width="2"/>
+  <circle class="l-pulse" cx="0" cy="29" r="5" fill="#0B252D" stroke="#00AC82" stroke-width="2"/>
+  <circle cx="36" cy="-29" r="4" fill="#00AC82"/><circle cx="36" cy="29" r="4" fill="#058EB9"/>
+</g>
+<path class="l-sweep" d="M700 16h190" stroke="url(#l-brand)" stroke-width="2" opacity=".65"/>
+</svg>
