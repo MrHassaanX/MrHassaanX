@@ -1,7 +1,7 @@
 name: Update Space Shooter
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -22,3 +22,59 @@ jobs:
           username: MrHassaanX
           output-path: assets/github-space-shooter.gif
           strategy: random
+          no-commit: "true"
+      - name: Match the game background to the 3D calendar
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageSequence
+
+          path = Path("assets/github-space-shooter.gif")
+          old_background = (13, 17, 23)
+          new_background = (12, 20, 26)
+          frames = []
+          durations = []
+          replaced_pixels = 0
+
+          with Image.open(path) as source:
+              loop = source.info.get("loop", 0)
+              default_duration = source.info.get("duration", 100)
+
+              for frame in ImageSequence.Iterator(source):
+                  duration = frame.info.get("duration", default_duration)
+                  rgb = frame.convert("RGB")
+                  pixels = list(rgb.getdata())
+                  replaced_pixels += pixels.count(old_background)
+
+                  if old_background in pixels:
+                      rgb.putdata([
+                          new_background if pixel == old_background else pixel
+                          for pixel in pixels
+                      ])
+
+                  frames.append(rgb)
+                  durations.append(duration)
+
+          if replaced_pixels == 0:
+              raise SystemExit("The expected game background color was not found.")
+
+          frames[0].save(
+              path,
+              format="GIF",
+              save_all=True,
+              append_images=frames[1:],
+              duration=durations,
+              loop=loop,
+              optimize=True,
+              disposal=2,
+          )
+          print(f"Updated {replaced_pixels:,} background pixels to #0C141A.")
+          PY
+      - name: Commit the updated game GIF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-space-shooter.gif
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update space shooter game"
+          git push
