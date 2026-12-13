@@ -81,13 +81,13 @@ I’m **Mohammed Hassaan** — I enjoy building useful tools, exploring new tech
 
 ---
 
-<img src="./assets/leetcode-stats.svg" width="100%" alt="LeetCode stats">
-<p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="LeetCode stats in the blue, teal, and green brand palette"></a></p>
+<img src="./assets/leetcode-stats.svg" width="100%" alt="Leetcode stats">
+<p align="center"><a href="https://leetcode.com/MrHassaanX/"><img src="https://leetcard.jacoblin.cool/MrHassaanX?colors=0C141A,1E2B33,E8F1F2,9BB3BE,2AA5E0,19C9B5,2FBF71,6FE6CA&font=Baloo&ext=contest" width="70%" alt="Leetcode stats in the blue, teal, and green brand palette"></a></p>
 
 ---
 
 <h3 align="center">GitHub Trophies</h3>
-<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Issues,-Reviews&column=7&row=1&margin-w=16&margin-h=10&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies"></p>
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrHassaanX&theme=darkhub&title=-Issues,-Reviews&column=7&row=1&margin-w=16&margin-h=10&no-frame=true&no-bg=true" width="100%" alt="GitHub Trophies"></p>
 
 ---
 
