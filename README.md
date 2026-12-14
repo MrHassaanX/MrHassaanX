@@ -116,7 +116,7 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 &nbsp;&nbsp;
 <a href="https://instagram.com/_ha.zzy__" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>
 &nbsp;&nbsp;
-<a href="https://youtube.com/@UCVlWxM5kqNCNmCF8gVpRW2w" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube"></a>
+<a href="https://youtube.com/@StaxGaming69" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube"></a>
 &nbsp;&nbsp;
 <a href="mailto:asushassaan016@gmail.com" aria-label="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email"></a>
 &nbsp;&nbsp;
