@@ -58,7 +58,7 @@ I enjoy working with cloud technologies, building cloud-based projects, and unde
 <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack">
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,py,php,go,rust,html,css,js,ts,nodejs,nextjs,express,fastapi,tailwind,mysql,postgres,sqlite,supabase,docker,kubernetes,gradle,figma&amp;perline=11&amp;theme=dark" alt="Java, Python, PHP, Go, Rust, HTML, CSS, JavaScript, TypeScript, Node.js, Next.js, Express.js, FastAPI, Tailwind CSS, MySQL, PostgreSQL, SQLite, Supabase, Docker, Kubernetes, Gradle, Figma">
+<img src="https://skillicons.dev/icons?i=java,py,php,go,rust,html,css,js,ts,nodejs,nextjs,express,fastapi,tailwind,leaflet,mysql,postgres,sqlite,supabase,docker,kubernetes,gradle,androidstudio,figma&amp;perline=12&amp;theme=dark" alt="Java, Python, PHP, Go, Rust, HTML, CSS, JavaScript, TypeScript, Node.js, Next.js, Express.js, FastAPI, Tailwind CSS, Leaflet, MySQL, PostgreSQL, SQLite, Supabase, Docker, Kubernetes, Gradle, Android Studio, Figma">
 </p>
 
 ---
